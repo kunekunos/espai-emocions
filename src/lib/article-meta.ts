@@ -13,6 +13,18 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "tu-pareja-tu-unica-amistad",
+    "categoryCA": "Parella",
+    "categoryES": "Pareja",
+    "titleCA": "Quan la teva parella és la teva única amistat",
+    "titleES": "Cuando tu pareja es tu única amistad: el amor no basta",
+    "excerptCA": "Quan la teva parella és la teva única amistat, l'amor carrega tot el pes: per què la vida social s'estreny i com tornar a obrir el mapa.",
+    "excerptES": "Cuando tu pareja es tu única amistad, el amor carga con todo el peso. Por qué la vida social se estrecha y cómo abrir de nuevo el mapa.",
+    "datePublished": "2026-11-29"
+  },
+
+
+  {
     "slug": "propositos-de-ano-nuevo",
     "categoryCA": "Identitat",
     "categoryES": "Identidad",

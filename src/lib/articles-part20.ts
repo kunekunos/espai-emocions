@@ -1581,4 +1581,235 @@ export const articlesPart20: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 8. tu-pareja-tu-unica-amistad (Parella, 2026-11-29)
+  // --------------------------------------------------------------------------
+  {
+    slug: "tu-pareja-tu-unica-amistad",
+    categoryCA: "Parella",
+    categoryES: "Pareja",
+    titleCA: "Quan la teva parella és la teva única amistat",
+    titleES: "Cuando tu pareja es tu única amistad: el amor no basta",
+    excerptCA:
+      "Quan la teva parella és la teva única amistat, l'amor carrega tot el pes: per què la vida social s'estreny i com tornar a obrir el mapa.",
+    excerptES:
+      "Cuando tu pareja es tu única amistad, el amor carga con todo el peso. Por qué la vida social se estrecha y cómo abrir de nuevo el mapa.",
+    datePublished: "2026-11-29",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "És divendres al vespre. La setmana ha estat llarga i, al sofà de casa, apareix la pregunta de sempre: sortim? Un segon després arriba la resposta de sempre: «uf, estem fets pols». Mentrestant, el vespre es queda allà: la tele encesa, el mòbil a la mà. Escrius en un grup de WhatsApp que no organitza cap trobada real de fa mesos. Ningú no avisa del moment exacte en què passa. Però un dia ho mires i ho entens: la teva parella és la teva única amistat. A la consulta de psicologia per a adults de Barcelona ho veig cada setmana. Gairebé sempre arriba explicat amb culpa: «tinc quaranta-dos anys i ja no tinc vida pròpia».",
+      },
+      {
+        type: "paragraph",
+        text: "T'avanço la meva postura abans de començar: que la teva parella sigui la teva millor amiga és una sort. Que la teva parella sigui la teva única amistat, en canvi, ja és un problema, i no és un problema d'amor. El problema viu en un altre lloc, al mapa social que es va apagar sense que ningú el defensés. En aquest article vull mirar com s'arriba fins aquí i què li passa a una parella quan concentra l'únic víncle del món. També com es torna a obrir aquest mapa sense decrets heroics.",
+      },
+      {
+        type: "heading",
+        text: "Quan la teva parella és la teva única amistat: un patró que entra sense soroll",
+      },
+      {
+        type: "paragraph",
+        text: "Primer, una mica de calma: això no passa per mandra ni per caràcter. Passa per acumulació. La parella es converteix en el lloc on descansas, on rius, on esmorzes. Mentrestant, la resta del món va quedant en el «ja ens trobarem». Les amistats, en canvi, no es trenquen: se suspenen. Aquí hi ha el detall. Una baralla amb una amiga fa mal i es tanca. Una amistat suspesa, en canvi, no avisa, no té data, no envia cap condol. Un dia repasses la llista. Descobreixes que portes dos anys sense veure ningú. Al final, només la teva parella, la teva família, els teus companys de feina.",
+      },
+      {
+        type: "paragraph",
+        text: "De fet, a consulta ho escolto quasi sempre amb culpa, en veu baixa. «Amb qui havia de quedar, si ja no tinc ningú?», em va preguntar fa poc un pacient. Ho va dir com si la solitud fos un informe del seu rendiment. Ara bé, convé canviar el focus: la pregunta útil és una altra. No què et va passar. Quina infraestructura vas perdre. Perquè l'amistat adulta, com una casa, es manté amb obres petites; si ningú no la mira, goteja.",
+      },
+      {
+        type: "heading",
+        text: "La infraestructura invisible de l'amistat adulta",
+      },
+      {
+        type: "paragraph",
+        text: "Et recordes de com es feien amics abans? A veure, no era màgia: era proximitat. La universitat, el pis compartit, l'equip del barri, la primera feina amb sopars de divendres. L'amistat adulta sempre ha necessitat una infraestructura: llocs compartits, temps que coincideixen, excuses per repetir. Els vint anys te la donaven feta. Els quaranta, en canvi, te la cobren. Els amics es muden; l'agenda s'omple; la ciutat, mentrestant, segueix sent enorme. A Barcelona ho veig cada setmana: gent que estima molt els seus amics i fa anys que no els veu. El motiu, quasi sempre: «queda lluny». Vivim a vint minuts i ens separen tres canvis de plans.",
+      },
+      {
+        type: "paragraph",
+        text: "Mentrestant, la parella té un avantatge injust: viu a casa i no necessita quedar. Aquest és el mecanisme. Ningú no planifica res i, tanmateix, un dia constates que la teva parella és la teva única amistat. És l'única relació que no exigeix gestió. De fet, cada pla que cau converteix la parella en el teu oci, el teu confessionari, el teu públic. I un dia, sense adonar-te'n, la conversa més fonda de la teva setmana l'has tinguda amb l'única persona que dorm al teu costat.",
+      },
+      {
+        type: "heading",
+        text: "L'amor no substitueix l'amistat",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí arriba la postura incòmoda: quan la teva parella és la teva única amistat, l'amor acaba carregant un pes que no li toca. Confident, família, oci, fins i tot testimoni de les teves obsessions. Cap amor no aguanta tant sense ressentir-se'n.",
+      },
+      {
+        type: "paragraph",
+        text: "I saps com es nota? En símptomes estranys: t'irrites amb la teva parella per no res. T'avorreixes quan esteu sols. Discutiu per foteses de calendari. La paradoxa és cruel: moltes parelles no estan malament per un problema entre elles. Estan malament perquè els sobra món a sobre. En aquest sentit, l'amor no substitueix l'amistat: la necessita al costat. Un víncle madur respira millor quan cadascú té aire propi.",
+      },
+      {
+        type: "paragraph",
+        text: "A més, hi ha una asimetria que convé anomenar: a vegades a un dels dos li va bé així. Té l'oci resolt i la xerrada resolta. No sent cap pressa per reactivar amistats que li costaven feina. L'altre, en canvi, nota una gana estranya: li falten altres converses, una altra taula, altres versions de si mateix. Si això et sona, una pregunta honesta: qui dels dos sóc jo, en aquesta pel·lícula? La resposta, normalment, decideix si el tema arriba o no a la taula.",
+      },
+      {
+        type: "heading",
+        text: "Com es torna a obrir el mapa quan la teva parella és la teva única amistat",
+      },
+      {
+        type: "paragraph",
+        text: "A teràpia, quan arriba una parella amb aquest mapa, el primer que fem és treure la culpa del centre. Recuperar amistats no és un projecte d'autoajuda amb llista d'objectius. És una obra de lampisteria social: restaurar canonades, no fingir entusiasme. Després, la feina és discreta. Identifica tres relacions que et facin mal quan les recordes. Llavors, tria la menys rovellada. Escriu-li avui, en veu baixa: «m'he recordat de tu, la setmana que ve un cafè?». L'amistat adulta tolera silencis llargs; quasi mai no interpreta dos anys de distància com un abandonament.",
+      },
+      {
+        type: "paragraph",
+        text: "A la parella, en canvi, el gest és més simple i més seriós: parlar-ne com un tema del «nosaltres». Per exemple: «trobo a faltar tenir vida pròpia, i no és una queixa». Anomenar-ho canvia les regles, perquè deixa de ser un retret amagat i passa a ser un projecte compartit. Un exercici que funciona a consulta: revisar plegats l'agenda del mes. Cadascú protegeix dos plans propis que no es negocien. Aquesta autonomia petita alimenta el víncle en comptes de buidar-lo. La primera reacció, normalment, és alleujament. Ningú no volia ser el món sencer de ningú.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: la parella i les amistats",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És un problema que la meva parella sigui la meva millor amiga?",
+            answer: "No, és una sort. La dificultat comença quan la teva parella és la teva única amistat: l'amor respira millor si no ha de donar ell sol tot el que altres víncles donen per separat.",
+          },
+          {
+            question: "Això vol dir dependència emocional?",
+            answer: "No necessàriament. L'indicador és un altre: la manca d'alternatives. Si la sola idea d'un pla sense la teva parella et desestabilza o et fa mandra, aquí hi ha material de feina.",
+          },
+          {
+            question: "Fa anys que no veig els meus amics, m'hauran oblidat?",
+            answer: "Normalment, no. L'amistat adulta aguanta silencis llargs perquè tothom va igual de desbordat. El primer missatge quasi sempre cau bé. El difícil, de fet, no és recuperar ningú: és escriure el missatge.",
+          },
+          {
+            question: "Quan convé consultar?",
+            answer: "Quan el mapa estret ja dona símptomes. Discussions per no res, silenci llarg, la sensació d'existir només dins de la parella. I també quan la vida social de l'un creix i la de l'altre no: aquesta asimetria, si no es parla, acaba sent el tema.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "La conversa que us espera",
+      },
+      {
+        type: "paragraph",
+        text: "Una acció per a aquesta setmana, sense llistes ni decrets. Escriu avui mateix un missatge a algú amb qui hagis compartit rialles. Per exemple: «un cafè aviat?». I si tens parella, digues-ho en veu alta: «m'he recordat de la Marta i vull quedar amb ella». Només això. La parella seguirà sent la teva millor amiga, amb la diferència que ja no haurà de ser-ho en exclusiva.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centre de psicologia de Barcelona, acompanyem adults i parelles amb psicòlegs col·legiats, en sessió presencial o online. Si la teva parella és la teva única amistat i vols mirar-ho amb calma, demana una primera visita. La trobaràs a la pàgina de contacte, o escriu-nos per WhatsApp. El mapa no es va tancar: només cal algú que el torni a desplegar amb tu.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hacer-amigos-adulto", label: "«Fer amics d'adult», l'article" },
+          { url: "/blog/soledad-en-la-pareja", label: "«Solitud a la parella», l'article" },
+          { url: "/terapia-de-pareja-barcelona", label: "Teràpia de parella a Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Es viernes por la noche. La semana ha sido larga y, en el sofá de casa, aparece la pregunta de siempre: ¿salimos? Un segundo después llega la respuesta de siempre: «uf, estamos hechos polvo». Mientras, la tarde se queda ahí: la tele encendida, el móvil en la mano. Escribes en un grupo de WhatsApp que no organiza una quedada real desde hace meses. Nadie avisa del momento exacto en que pasa. Pero un día lo miras y lo entiendes: tu pareja es tu única amistad. En la consulta de psicología para adultos de Barcelona lo veo cada semana. Casi siempre llega contado con culpa: «tengo cuarenta y dos años y ya no tengo vida propia».",
+      },
+      {
+        type: "paragraph",
+        text: "Te adelanto mi postura antes de empezar: que tu pareja sea tu mejor amiga es una suerte. Que tu pareja sea tu única amistad, en cambio, ya es un problema, y no es un problema de amor. El problema vive en otra parte, en el mapa social que se fue apagando sin que nadie lo defendiera. En este artículo quiero mirar cómo se llega hasta aquí y qué le ocurre a una pareja cuando concentra el único vínculo del mundo. También cómo se vuelve a abrir ese mapa sin decretos heroicos.",
+      },
+      {
+        type: "heading",
+        text: "Cuando tu pareja es tu única amistad: un patrón que entra sin ruido",
+      },
+      {
+        type: "paragraph",
+        text: "Primero, un poco de calma: esto no ocurre por flojedad ni por carácter. Ocurre por acumulación. La pareja se convierte en el lugar donde descansas, donde te ríes, donde desayunas. Mientras tanto, el resto del mundo va quedando en «ya quedaremos». Las amistades, en cambio, no se rompen: se suspenden. Ahí está el detalle. Una pelea con una amiga duele y se cierra. Una amistad suspendida, en cambio, no avisa, no tiene fecha, no envía pésame. Un día pasas la lista. Descubres que llevas dos años sin ver a nadie. Al final, solo tu pareja, tu familia, tus compañeros de oficina.",
+      },
+      {
+        type: "paragraph",
+        text: "De hecho, en consulta lo escucho casi siempre con culpa, en voz baja. «¿Con quién iba a quedar, si ya no tengo a nadie?», me preguntó hace poco un paciente. Lo dijo como si la soledad fuera un informe de su rendimiento. Ahora bien, conviene cambiar el enfoque: la pregunta útil es otra. No qué te pasó. Qué infraestructura perdiste. Porque la amistad adulta, como una casa, se mantiene con pequeñas obras; si nadie la mira, gotea.",
+      },
+      {
+        type: "heading",
+        text: "La infraestructura invisible de la amistad adulta",
+      },
+      {
+        type: "paragraph",
+        text: "¿Te acuerdas de cómo se hacían los amigos antes? A ver, no era magia: era proximidad. La universidad, el piso compartido, el equipo del barrio, el primer trabajo con cenas los viernes. La amistad adulta siempre ha necesitado una infraestructura: lugares compartidos, tiempos que coinciden, excusas para repetir. Los veinte años te la daban hecha. Los cuarenta, en cambio, te la cobran. Los amigos se mudan; la agenda se llena; la ciudad, mientras tanto, sigue siendo enorme. En Barcelona lo veo cada semana: gente que quiere mucho a sus amigos y hace años que no los ve. El motivo, casi siempre: «queda lejos». Vivimos a veinte minutos y nos separan tres cambios de planes.",
+      },
+      {
+        type: "paragraph",
+        text: "Mientras tanto, la pareja tiene una ventaja injusta: vive en casa y no necesita quedar. Ese es el mecanismo. Nadie planifica nada y, sin embargo, un día compruebas que tu pareja es tu única amistad. Es la única relación que no exige gestión. De hecho, cada plan que cae entrena a tu pareja para ser tu ocio, tu confesionario, tu público. Y un día, sin darte cuenta, la conversación más honda de tu semana la has tenido con la única persona que duerme a tu lado.",
+      },
+      {
+        type: "heading",
+        text: "El amor no sustituye a la amistad",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí llega la postura incómoda: cuando tu pareja es tu única amistad, el amor acaba cargando peso que no le toca. Confidente, familia, ocio, incluso testigo de tus obsesiones. Ningún amor aguanta tanto sin resentirse.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y sabes cómo se nota? En síntomas raros: te irritas con tu pareja por nada. Te aburres cuando estáis solos. Discutís por tonterías de calendario. La paradoja es cruel: muchas parejas no están mal por un problema entre ellas. Están mal porque les sobra mundo encima. En este sentido, el amor no sustituye a la amistad: la necesita al lado. Un vínculo maduro respira mejor cuando cada uno tiene aire propio.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, hay una asimetría que conviene nombrar: a veces a uno de los dos le va bien así. Tiene el ocio resuelto y la charla resuelta. No siente ninguna prisa por reactivar amistades que le costaban esfuerzo. El otro, en cambio, nota un hambre rara: le faltan otras conversaciones, otra mesa, otras versiones de sí mismo. Si esto te suena, una pregunta honesta: ¿quién de los dos soy yo en esta película? La respuesta, normalmente, decide si el tema llega o no a la mesa.",
+      },
+      {
+        type: "heading",
+        text: "Cómo se abre el mapa cuando tu pareja es tu única amistad",
+      },
+      {
+        type: "paragraph",
+        text: "En terapia, cuando llega una pareja con este mapa, lo primero que hacemos es quitar la culpa del centro. Retomar amistades no es un proyecto de autoayuda con lista de metas. Es una obra de fontanería social: restaurar tuberías, no fingir entusiasmo. Después, el trabajo es discreto. Identifica tres relaciones que te duelan al recordarlas. Entonces, elige la menos oxidada. Escríbele hoy, en voz baja: «me acordé de ti, ¿un café la semana que viene?». La amistad adulta tolera silencios largos; casi nunca interpreta dos años de distancia como un abandono.",
+      },
+      {
+        type: "paragraph",
+        text: "En la pareja, en cambio, el gesto es más simple y más serio: hablarlo como un tema de nosotros. Por ejemplo: «echo de menos tener vida propia, y no es una queja». Nombrarlo cambia las reglas, porque deja de ser un reproche escondido y pasa a ser un proyecto compartido. Un ejercicio que funciona en consulta: revisar juntos la agenda del mes. Cada uno protege dos planes propios que no se negocian. Esa autonomía pequeña alimenta el vínculo en lugar de vaciarlo. La primera reacción, normalmente, es alivio. Nadie quería ser el mundo entero de nadie.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: la pareja y las amistades",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es un problema que mi pareja sea mi mejor amiga?",
+            answer: "No, es una suerte. La dificultad empieza cuando tu pareja es tu única amistad: el amor respira mejor si no tiene que dar él solo lo que otros vínculos dan por separado.",
+          },
+          {
+            question: "¿Esto significa dependencia emocional?",
+            answer: "No necesariamente. El indicador es otro: la falta de alternativas. Si la sola idea de un plan sin tu pareja te desestabiliza o te da pereza, ahí hay material de trabajo.",
+          },
+          {
+            question: "Llevo años sin ver a mis amigos, ¿me habrán olvidado?",
+            answer: "Normalmente, no. La amistad adulta aguanta silencios largos porque todos van igual de desbordados. El primer mensaje casi siempre cae bien. Lo difícil, de hecho, no es recuperar a nadie: es escribir el mensaje.",
+          },
+          {
+            question: "¿Cuándo conviene consultar?",
+            answer: "Cuando el mapa estrecho ya da síntomas. Discusiones por nada, silencio largo, la sensación de existir solo dentro de la pareja. Y también cuando la vida social de uno crece y la del otro no: esa asimetría, si no se habla, acaba siendo el tema.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "La conversación que os espera",
+      },
+      {
+        type: "paragraph",
+        text: "Una acción para esta semana, sin listas ni decretos. Escribe hoy mismo un mensaje a alguien con quien hayas compartido risas. Por ejemplo: «¿un café pronto?». Y si tienes pareja, dilo en voz alta: «me he acordado de Lucía y quiero quedar con ella». Solo eso. La pareja seguirá siendo tu mejor amiga, con la diferencia de que ya no tendrá que serlo en exclusiva.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, acompañamos a adultos y parejas con psicólogos colegiados, en sesión presencial u online. Si tu pareja es tu única amistad y quieres mirarlo con calma, pide una primera visita. La encontrarás en la página de contacto, o escríbenos por WhatsApp. El mapa no se cerró: solo hace falta alguien que lo vuelva a desplegar contigo.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hacer-amigos-adulto", label: "«Hacer amigos de adulto», el artículo" },
+          { url: "/blog/soledad-en-la-pareja", label: "«Soledad en la pareja», el artículo" },
+          { url: "/terapia-de-pareja-barcelona", label: "Terapia de pareja en Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
