@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "miedo-al-silencio",
+    "categoryCA": "Ansietat",
+    "categoryES": "Ansiedad",
+    "titleCA": "Por al silenci: quan necessites soroll de fons",
+    "titleES": "Miedo al silencio: cuando necesitas ruido de fondo",
+    "excerptCA": "La por al silenci es nota quan necessites soroll de fons per a tot: per què la tele t'acompanya a dormir i què tapa aquell brunzit que et calma.",
+    "excerptES": "El miedo al silencio se nota cuando necesitas ruido de fondo para todo: por qué la tele te acompaña a dormir y qué tapa ese zumbido que te calma.",
+    "datePublished": "2026-11-30"
+  },
+
+  {
     "slug": "tu-pareja-tu-unica-amistad",
     "categoryCA": "Parella",
     "categoryES": "Pareja",

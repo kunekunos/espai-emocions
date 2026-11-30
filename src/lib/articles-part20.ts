@@ -1812,4 +1812,251 @@ export const articlesPart20: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 9. miedo-al-silencio (Ansietat, 2026-11-30)
+  // --------------------------------------------------------------------------
+  {
+    slug: "miedo-al-silencio",
+    categoryCA: "Ansietat",
+    categoryES: "Ansiedad",
+    titleCA: "Por al silenci: quan necessites soroll de fons",
+    titleES: "Miedo al silencio: cuando necesitas ruido de fondo",
+    excerptCA:
+      "La por al silenci es nota quan necessites soroll de fons per a tot: per què la tele t'acompanya a dormir i què tapa aquell brunzit que et calma.",
+    excerptES:
+      "El miedo al silencio se nota cuando necesitas ruido de fondo para todo: por qué la tele te acompaña a dormir y qué tapa ese zumbido que te calma.",
+    datePublished: "2026-11-30",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Hi ha adults que fa anys que no senten la seva pròpia casa. Encenen la ràdio en despertar, un podcast pel trajecte, la tele en arribar i, quan es fa fosc, deixen alguna pantalla encesa per agafar el son. Si el pis es queda callat, apareix una inquietud que molesta més que el propi cansament. De fet, en psicologia li hem posat un nom honest: por al silenci. A la consulta de Barcelona el veig cada cop més, sobretot en persones actives que viuen soles o que tornen a casa quan ja no hi queda ningú despert.",
+      },
+      {
+        type: "paragraph",
+        text: "T'avanço la meva postura, com m'agrada fer: el soroll de fons no és cap vici ni cap senyal que estiguis malament. A vegades és simple companyia, i una casa amb música sona millor. Ara bé, quan ja no en pots passar, la pregunta canvia: quin silenci concret estàs evitant? En aquest article vull separar el soroll que acompanya del que tapa. També vull mirar per què la ment demana volum i explicar-te com es treballa a consulta. Avís: ningú no et mandarà a meditar a trencar d'alba.",
+      },
+      {
+        type: "heading",
+        text: "Por al silenci: què és exactament",
+      },
+      {
+        type: "paragraph",
+        text: "La por al silenci és la incomoditat intensa que apareix quan l'entorn es queda sense estímuls i et quedes a soles amb la teva pròpia ment. Es manifesta com una necessitat gairebé automàtica de so: música, sèries o veus, qualsevol cosa que ompli l'aire. A més, la seva importància rau en la funció que compleix, perquè aquell brunzit constant fa de termòmetre: marca la temperatura del que hi ha a sota.",
+      },
+      {
+        type: "paragraph",
+        text: "Fa poc, una pacient m'ho va descriure millor que cap manual. «Si tot es calla, el meu cap se'n va sol», em va dir, i va riure com qui reconeix una entremaliadura pròpia. Apagava la tele i en tres minuts ja repassava la conversa amb la seva germana, la cara del seu cap, la frase que s'havia quedat sense dir. Encenia una altra cosa. Curiosament, la tele no li agradava; la necessitava. Et sona, el mecanisme?",
+      },
+      {
+        type: "paragraph",
+        text: "Pensa en l'última estona que vas passar sense auriculars ni pantalla, sense ningú al costat. Aquí a Barcelona, als pisos vells de l'Eixample amb les parets primes, molta gent descobreix aquest malestar de matinada, quan la ciutat abaixa el volum. Només queden la nevera i el veí de dalt. Normalment no és el silenci el que fa por. És el que hi arriba amb ell.",
+      },
+      {
+        type: "heading",
+        text: "El soroll que acompanya i el soroll que tapa",
+      },
+      {
+        type: "paragraph",
+        text: "Anem a distingir dues funcions: per fora s'assemblen i per dins són diferents. El soroll que acompanya és el que tries amb gust: la ràdio mentre menges perquè t'agrada la ràdio, el vinil d'un diumenge. L'apagues quan acaba. I no passa res. En canvi, el soroll que tapa és el que poses amb presses, el que no escoltes: la tele com a cortina, el podcast de fons del qual no recordes cap dada. Aquest no s'apaga; fa por apagar-lo.",
+      },
+      {
+        type: "paragraph",
+        text: "La meva postura, aquí, es desvia del consell de moda. La recepta habitual diu apaga-ho tot, fes silenci, medita vint minuts. De fet, he vist què passa quan algú s'obliga a mitja hora de quietud sense més: apareix angoixa, es frustra i conclou que està pitjor que abans. Jo no començo traient el soroll, perquè el soroll no és el problema. Començo preguntant quina feina fa per tu. És a dir, miro la funció abans que el costum.",
+      },
+      {
+        type: "paragraph",
+        text: "I com se'n nota la diferència, al teu dia a dia? A veure, amb una pregunta senzilla: si aquesta nit no poguessis encendre res, què sentiries? Si la resposta és «tranquil·litat, m'és igual», el soroll t'acompanya. Si la resposta és una punxada al pit o la sensació de quedar-te despert mirant el sostre, el soroll està tapant alguna cosa. No cal endevinar què: per això hi ha el pas següent.",
+      },
+      {
+        type: "heading",
+        text: "Què apareix quan tot es calla",
+      },
+      {
+        type: "paragraph",
+        text: "A consulta proposo un experiment petit: dos minuts de silenci en sessió, amb mi al davant. No és cap prova de foc ni cap examen de meditació; és a dir, una mostra gratuïta del teu món interior. Algunes persones hi troben música interior, imatges, records agradables. Altres, en canvi, hi troben el motor que no para mai: la llista de pendents, la conversa del dimarts, el «i això és tot?». Aquell material val or, perquè és exactament el que el soroll tenia aparcat.",
+      },
+      {
+        type: "paragraph",
+        text: "Quan aquell motor gira sempre al voltant del mateix, l'assumpte sol tenir nom. Si el que arriba és donar-hi voltes i més voltes a la mateixa escena, potser et reconeixes a l'article sobre la rumiació ansiosa. Si el que arriba és la matinada en vetlla, mira també el de les quatre del matí. Al final, el silenci no crea res nou; només retira la música i deixa passar el que ja hi era.",
+      },
+      {
+        type: "paragraph",
+        text: "Amb els pacients que treballen molt, a més, demano una auditoria del soroll: una setmana apuntant en quins moments del dia demanes so i quin pensament arriba just després d'apagar-lo. Resulta que la majoria espera trobar caos i troba patrons. Per exemple: tele sí en arribar a casa, no a l'esmorzar; podcast al trajecte, però mai a la dutxa. Aquell mapa diu molt de tu i de les hores que et costen més.",
+      },
+      {
+        type: "heading",
+        text: "Com es treballa en psicoteràpia",
+      },
+      {
+        type: "paragraph",
+        text: "La feina té tres temps, i cap no comença per la força. Primer, cartografiar: on, quan i amb què et protegeixes del silenci. Després, distingir la funció de cada soroll, perquè no tots fan la mateixa feina ni demanen el mateix. Finalment, quan la persona ja sap què hi ha a sota, tolerar el silenci en dosis petites: dos minuts, cinc, una cançó sencera de quietud. Així, en lloc d'imposar la calma, es va construint. La meta no és viure sense soroll; la meta és que el soroll sigui una elecció i no una armilla salvavides.",
+      },
+      {
+        type: "paragraph",
+        text: "I a sota, gairebé sempre, hi ha una conversa pendent amb tu mateix. Normalment no és cap monstre. És una pregunta senzilla que fa anys que no té resposta. Si això és el que vull. Si ho he de dir en veu alta. Si toca canviar alguna cosa i em fa mandra mirar-ho. En teràpia, aquella pregunta es sosté millor acompanyada; el soroll l'aparcava, però no la responia.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre la por al silenci",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És dolent adormir-se amb la tele encesa",
+            answer: "És la pregunta que més sento a consulta, i la resposta honesta és que no és dolent en si. El criteri que faig servir és un altre: podries passar-ne una nit sense que se et faci costerós? Si la tele és un plaer, perfecte. Si és una crossa sense la qual el sostre es fa insuportable, hi ha material per mirar.",
+          },
+          {
+            question: "Té relació amb l'ansietat",
+            answer: "Sí, i molta. La por al silenci sol ser la cara visible de l'ansietat: el soroll manté l'atenció fora i baixa la sensació de perill a curt termini. Per això les persones amb angoixa l'enyoren tot just s'apaga. És un mecanisme comprensible, no una raresa.",
+          },
+          {
+            question: "M'he de posar a meditar o fer retirs de silenci",
+            answer: "No, tret que et cridin per un altre motiu. Meditar no és cap requisit ni cap solució automàtica. Jo prefereixo les microdosis quotidianes i entendre abans què tapa cada soroll; si després vols afegir pràctica formal, millor terreny conegut.",
+          },
+          {
+            question: "Quan convé consultar",
+            answer: "Quan el soroll ja és obligatori i no opcional; quan el silenci activa una rumiació que no s'atura; quan el son depèn de pantalles enceses; o quan apareix la sensació de no reconeixe't a la teva pròpia vida. Si t'identifiques amb dues, una primera visita aclareix molt.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una frase a les fosques",
+      },
+      {
+        type: "paragraph",
+        text: "Una acció per a aquesta setmana, tinguis teràpia o no. Aquesta nit, apaga la tele cinc minuts abans de dormir i deixa una nota oberta al mòbil. Escriu la primera frase que arribi, només una, sense corregir-la. Si surt «quina pau», enhorabona: el soroll t'acompanya. Si en surt una altra cosa, ja tens la primera pista del que fa temps que t'espera a les fosques.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions, centre de psicologia de Barcelona, acompanyem adults i parelles amb psicòlegs col·legiats, en sessió presencial o online. Si la por al silenci t'incomoda més del que expliques als dinars, ho podem mirar plegats: demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Al final, la tele pot seguir al seu lloc; es tracta només que puguis triar quan encendre-la.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/rumiacion-ansiosa", label: "«La rumiació ansiosa», l'article" },
+          { url: "/blog/las-cuatro-de-la-manana", label: "«Les quatre del matí», l'article" },
+          { url: "/blog/el-aburrimiento-que-no-es-lo-que-parece", label: "«L'avorriment que no és el que sembla», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Hay adultos que llevan años sin escuchar su propia casa. Encienden la radio al despertar, un podcast en el trayecto, la tele al llegar y, cuando se hace de noche, dejan alguna pantalla encendida para dormirse. Si el piso se queda callado, aparece una inquietud que incomoda más que el propio cansancio. De hecho, en psicología le hemos dado un nombre honesto: miedo al silencio. En la consulta de Barcelona lo veo cada vez más, sobre todo en personas activas que viven solas o que llegan a casa cuando ya no queda nadie despierto.",
+      },
+      {
+        type: "paragraph",
+        text: "Te adelanto mi postura, como me gusta hacer: el ruido de fondo no es un vicio ni una señal de que estás mal. A veces es simple compañía, y una casa con música suena mejor. Ahora bien, cuando ya no puedes pasar sin él, la pregunta cambia: ¿qué silencio concreto estás evitando? En este artículo quiero separar el ruido que acompaña del que tapa. También quiero mirar por qué la mente pide volumen y contarte cómo se trabaja esto en consulta. Aviso: nadie te va a mandar meditar al amanecer.",
+      },
+      {
+        type: "heading",
+        text: "Miedo al silencio: qué es exactamente",
+      },
+      {
+        type: "paragraph",
+        text: "El miedo al silencio es la incomodidad intensa que aparece cuando el entorno se queda sin estímulos y te quedas a solas con tu propia mente. Se manifiesta como una necesidad casi automática de sonido: música, series o voces, cualquier cosa que llene el aire. Además, su importancia está en la función que cumple, porque ese zumbido constante hace de termómetro: marca la temperatura de lo que hay debajo.",
+      },
+      {
+        type: "paragraph",
+        text: "Hace poco, una paciente me lo describió mejor que cualquier manual. «Si todo se calla, mi cabeza se va sola», me dijo, y se rio como quien reconoce una travesura propia. Apagaba la tele y en tres minutos ya repasaba la conversación con su hermana, la cara de su jefe, la frase que se quedó sin decir. Encendía otra cosa. Curiosamente, la tele no le gustaba; la necesitaba. ¿Te suena el mecanismo?",
+      },
+      {
+        type: "paragraph",
+        text: "Piensa en el último rato que pasaste sin auriculares ni pantalla, sin nadie al lado. Aquí en Barcelona, en los pisos viejos del Eixample con las paredes finas, mucha gente descubre este malestar de madrugada, cuando la ciudad baja el volumen. Solo quedan la nevera y el vecino de arriba. Normalmente no es el silencio lo que da miedo. Es lo que llega con él.",
+      },
+      {
+        type: "heading",
+        text: "El ruido que acompaña y el ruido que tapa",
+      },
+      {
+        type: "paragraph",
+        text: "Vamos a distinguir dos funciones: por fuera se parecen y por dentro son distintas. El ruido que acompaña es el que eliges con gusto: la radio mientras comes porque te gusta la radio, el vinilo de un domingo. Lo apagas cuando termina. Y no pasa nada. En cambio, el ruido que tapa es el que pones con prisa, el que no escuchas: la tele como cortina, el podcast de fondo del que no recuerdas ni un dato. Ese no se apaga; da miedo apagarlo.",
+      },
+      {
+        type: "paragraph",
+        text: "Mi postura, aquí, se desvía del consejo de moda. La receta habitual dice apaga todo, haz silencio, medita veinte minutos. De hecho, he visto lo que pasa cuando alguien se obliga a media hora de quietud sin más: aparece ansiedad, se frustra y concluye que está peor que antes. Yo no empiezo quitando el ruido, porque el ruido no es el problema. Empiezo preguntando qué trabajo hace por ti. Es decir, miro la función antes que el hábito.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y cómo se nota la diferencia en tu día a día? A ver, con una pregunta sencilla: si esta noche no pudieras encender nada, ¿qué sentirías? Si la respuesta es «tranquilidad, me da igual», el ruido te acompaña. Si la respuesta es una punzada en el pecho o la sensación de quedarte despierto mirando el techo, el ruido está tapando algo. No hace falta adivinar qué: para eso está el paso siguiente.",
+      },
+      {
+        type: "heading",
+        text: "Qué aparece cuando todo se calla",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta propongo un experimento pequeño: dos minutos de silencio en sesión, conmigo delante. No es una prueba de fuego ni un examen de meditación; es decir, una muestra gratis de tu mundo interior. Algunas personas encuentran música interior, imágenes, recuerdos agradables. Otras, en cambio, encuentran el motor que nunca para: la lista de pendientes, la conversación del martes, el «¿y esto es todo?». Ese material vale oro, porque es exactamente lo que el ruido tenía aparcado.",
+      },
+      {
+        type: "paragraph",
+        text: "Cuando ese motor gira siempre en torno a lo mismo, el asunto suele tener nombre. Si lo que llega es darle vueltas y más vueltas a la misma escena, quizá te reconozcas en el artículo sobre la rumiación ansiosa. Si lo que llega es la madrugada en vela, mira también el de las cuatro de la mañana. Al final, el silencio no crea nada nuevo; solo retira la música y deja pasar lo que ya estaba.",
+      },
+      {
+        type: "paragraph",
+        text: "Con los pacientes que trabajan mucho, además, pido una auditoría del ruido: una semana apuntando en qué momentos del día pides sonido y qué pensamiento llega justo después de apagarlo. Resulta que la mayoría espera encontrar caos y encuentra patrones. Por ejemplo: tele sí al llegar a casa, no en el desayuno; podcast en el trayecto, pero nunca en la ducha. Ese mapa dice mucho de ti y de las horas que te cuestan más.",
+      },
+      {
+        type: "heading",
+        text: "Cómo se trabaja en psicoterapia",
+      },
+      {
+        type: "paragraph",
+        text: "El trabajo tiene tres tiempos, y ninguno empieza por la fuerza. Primero, cartografiar: dónde, cuándo y con qué te proteges del silencio. Después, distinguir la función de cada ruido, porque no todos hacen el mismo trabajo ni piden lo mismo. Finalmente, cuando la persona ya sabe qué hay debajo, tolerar el silencio en dosis pequeñas: dos minutos, cinco, una canción entera de quietud. Así, en vez de imponer la calma, se va construyendo. La meta no es vivir sin ruido; la meta es que el ruido sea una elección y no un chaleco salvavidas.",
+      },
+      {
+        type: "paragraph",
+        text: "Y debajo, casi siempre, hay una conversación pendiente contigo mismo. Normalmente no es un monstruo. Es una pregunta sencilla que lleva años sin respuesta. Si esto es lo que quiero. Si debo decirlo en voz alta. Si toca cambiar algo y me da pereza mirarlo. En terapia, esa pregunta se sostiene mejor acompañada; el ruido la aparcaba, pero no la respondía.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre el miedo al silencio",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es malo dormirse con la tele encendida",
+            answer: "Es la pregunta que más escucho en consulta, y la respuesta honesta es que no es malo en sí. El criterio que uso es otro: ¿podrías pasar una noche sin ella sin que se te haga cuesta arriba? Si la tele es un placer, pues perfecto. Si es una muleta sin la cual el techo se vuelve insoportable, hay material para mirar.",
+          },
+          {
+            question: "¿Tiene relación con la ansiedad",
+            answer: "Sí, y mucha. El miedo al silencio suele ser la cara visible de la ansiedad: el ruido mantiene la atención fuera y baja la sensación de peligro a corto plazo. Por eso las personas con angustia lo echan de menos en cuanto se apaga. Es un mecanismo comprensible, no una rareza.",
+          },
+          {
+            question: "¿Tengo que meditar o hacer retiros de silencio",
+            answer: "No, salvo que te llamen por otro motivo. Meditar no es un requisito ni una solución automática. Yo prefiero las microdosis cotidianas y entender antes qué tapa cada ruido; si luego quieres añadir práctica formal, mejor terreno ya conocido.",
+          },
+          {
+            question: "¿Cuándo conviene consultar",
+            answer: "Cuando el ruido ya es obligatorio y no opcional; cuando el silencio dispara una rumiación que no cesa; cuando el sueño depende de pantallas encendidas; o cuando aparece la sensación de no reconocerte en tu propia vida. Si te identificas con dos, una primera visita aclara mucho.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una frase a oscuras",
+      },
+      {
+        type: "paragraph",
+        text: "Una acción para esta semana, tengas terapia o no. Esta noche, apaga la tele cinco minutos antes de dormir y deja una nota abierta en el móvil. Escribe la primera frase que llegue, solo una, sin corregirla. Si sale «qué paz», enhorabuena: el ruido te acompaña. Si sale otra cosa, ya tienes la primera pista de lo que lleva tiempo esperándote a oscuras.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, acompañamos a adultos y parejas con psicólogos colegiados, en sesión presencial u online. Si el miedo al silencio te incomoda más de lo que cuentas en las comidas, lo podemos mirar juntos: pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Al final, la tele puede seguir en su sitio; solo se trata de que puedas elegir cuándo encenderla.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/rumiacion-ansiosa", label: "«La rumiación ansiosa», el artículo" },
+          { url: "/blog/las-cuatro-de-la-manana", label: "«Las cuatro de la mañana», el artículo" },
+          { url: "/blog/el-aburrimiento-que-no-es-lo-que-parece", label: "«El aburrimiento que no es lo que parece», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
