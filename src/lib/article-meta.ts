@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "alivio-cuando-cancelan-planes",
+    "categoryCA": "Relacions",
+    "categoryES": "Relaciones",
+    "titleCA": "Alleujament en cancel·lar plans: què et diu",
+    "titleES": "Alivio al cancelar planes: qué dice de ti",
+    "excerptCA": "Sentir alleujament en cancel·lar plans no et fa estrany: és informació sobre què et costava aquella cita. Què significa i com es llegeix a la consulta.",
+    "excerptES": "Sentir alivio al cancelar planes no te hace raro: es información sobre lo que esa cita te costaba. Qué significa y cómo se lee en psicoterapia.",
+    "datePublished": "2026-12-01"
+  },
+
+  {
     "slug": "miedo-al-silencio",
     "categoryCA": "Ansietat",
     "categoryES": "Ansiedad",

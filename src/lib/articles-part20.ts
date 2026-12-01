@@ -2059,4 +2059,283 @@ export const articlesPart20: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 10. alivio-cuando-cancelan-planes (Relacions, 2026-12-01)
+  // --------------------------------------------------------------------------
+  {
+    slug: "alivio-cuando-cancelan-planes",
+    categoryCA: "Relacions",
+    categoryES: "Relaciones",
+    titleCA: "Alleujament en cancel·lar plans: què et diu",
+    titleES: "Alivio al cancelar planes: qué dice de ti",
+    excerptCA:
+      "Sentir alleujament en cancel·lar plans no et fa estrany: és informació sobre què et costava aquella cita. Què significa i com es llegeix a la consulta.",
+    excerptES:
+      "Sentir alivio al cancelar planes no te hace raro: es información sobre lo que esa cita te costaba. Qué significa y cómo se lee en psicoterapia.",
+    datePublished: "2026-12-01",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Divendres, dos quarts de vuit del vespre. El mòbil vibra al braç del sofà: «Ho sento, avui no puc, ho deixem per un altre dia?». Portes el pijama mig posat i el sopar està a mig fer. I de cop, sense avisar, sents una cosa que no goses dir en veu alta: alleujament. És l'alleujament en cancel·lar plans, el mateix que molts adults de trenta i quaranta anys em descriuen a la consulta de Barcelona. No odiaves la persona; de fet, li tens afecte. Ara bé, el pla cau i, en lloc de pena, notes una alegria fugaç amb el seu punt de culpa.",
+      },
+      {
+        type: "paragraph",
+        text: "Avui vull agafar aquesta escena petita i tractar-la amb la seriositat que es mereix. De fet, a la consulta l'utilitzo com a porta d'entrada a temes més grossos: el cansament acumulat, la necessitat d'agradar o la relació que tens amb el teu temps lliure. Perquè, al capdavall, l'alleujament no és mai la notícia: és el titular.",
+      },
+      {
+        type: "paragraph",
+        text: "Abans de posar-te etiquetes, anem a llegir la senyal amb calma.",
+      },
+      {
+        type: "heading",
+        text: "Alleujament en cancel·lar plans: la senyal",
+      },
+      {
+        type: "paragraph",
+        text: "L'alleujament en cancel·lar plans és la sensació d'alleujament, i sovint d'alegria, que apareix quan un compromís social es desfà. No és cap trastorn, ni tampoc una raresa que s'hagi de corregir. En psicologia, en canvi, el llegim com una dada: informa del cost que aquella cita tenia per a tu. A més, la seva importància rau en el contrast, perquè el pla et semblava desitjable quan el vas acceptar. Així doncs, la pregunta honesta és quan va deixar de ser-ho. O si mai ho va ser.",
+      },
+      {
+        type: "paragraph",
+        text: "Fa un parell de mesos, una pacient em va portar el seu divendres sencer apuntat en una llibreta: un sopar, un aniversari i una classe de cuina, tot en fila. Quan el sopar es va caure, després em va confessar que ho va celebrar amb un got de vi i una estona de silenci a la cuina. «Soc un desastre social?», em va preguntar.",
+      },
+      {
+        type: "paragraph",
+        text: "No ho és. És una dona amb una feina exigent, amigues que estima i una agenda que fa temps que no li pregunta res abans d'omplir-se.",
+      },
+      {
+        type: "paragraph",
+        text: "A Barcelona, a més, hi ha tota una cultura que afavoreix aquest mecanisme: els afterworks que s'allarguen, els sopars que comencen a les deu i la sensació que, si no hi ets, et perds alguna cosa. Moltes persones accepten plans per no quedar fora, i després el cos passa la factura el divendres. Tu també dius que sí amb el calendari i te'n penedeixes amb el cos?",
+      },
+      {
+        type: "heading",
+        text: "El mite del caràcter",
+      },
+      {
+        type: "paragraph",
+        text: "L'explicació de moda té tres paraules: «és que soc així». Introvertit, casolà, cansat de gent. I a vegades és cert, per descomptat. Però mira el truc: quan t'expliques l'alleujament com a caràcter, la pregunta es tanca. Per tant, no queda res a mirar. L'etiqueta fa de tapa.",
+      },
+      {
+        type: "paragraph",
+        text: "La meva postura és una mica més lenta. Jo mateix soc introvertit de bateria curta, com ja t'he explicat altres vegades, i no tinc cap interès a convertir la teva vida en una agenda plena de sopars. Ara bé, l'alleujament no parla del teu caràcter: parla d'aquell pla concret i del moment que estaves vivint. El caràcter és el patró estable. L'alleujament, en canvi, és un vot: informa del que volies aquell dia, no del que ets.",
+      },
+      {
+        type: "paragraph",
+        text: "De fet, a consulta faig servir una prova senzilla per distingir. Recorda tres plans que s'hagin caigut aquest últim mes i tres que s'hagin mantingut. Del grup que es va mantenir, quins hauries cancel·lat tu de bon grat? Si la resposta és «tots», tanmateix, potser hi ha alguna cosa més que el caràcter a mirar. Si és «cap», l'alleujament d'ahir només era cansament. La diferència entre les dues respostes val or, perquè obre una porta que l'etiqueta tenia tancada.",
+      },
+      {
+        type: "heading",
+        text: "Què et costava aquell pla",
+      },
+      {
+        type: "paragraph",
+        text: "Quan un pla cau i el cos celebra, jo no miro el pla: miro el que t'allibera. La pregunta que faig a la sessió és directa: si el pla s'hagués mantingut, què hauries posat a l'agenda a canvi? Les respostes m'han après coses. Una és el descans, per exemple: la setmana ha estat llarga i aquesta persona necessitava el sofà, no una terrassa. Una altra és el rendiment, perquè hi ha sopars que es viuen com una reunió més: el discurs es porta preparat i la rialla surt a punt.",
+      },
+      {
+        type: "paragraph",
+        text: "Finalment, la més silenciosa és el desig: el pla es va acceptar per no decebre ningú i feia temps que no era teu.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquesta última feina és la que més es veu en persones competents, acostumades a dir que sí de pressa. Si et reconeixes aquí, llegeix l'article sobre la necessitat d'agradar, perquè la relació entre les dues coses és directa. En sessió, el que fem és senzill, gairebé avorrit, com tota la feina de fons: distingir entre els plans que tries i els plans que t'escullen. De fet, molta gent descobreix que porta anys acceptant els segons sense haver provat mai els primers.",
+      },
+      {
+        type: "paragraph",
+        text: "En aquest sentit, fes-te la pregunta amb calma: dels compromisos que tens aquesta setmana, quants has triat tu i quants han arribat amb la força de la costum? No responguis de pressa. A més, aquesta llista diu més del que sembla. Normalment, la gent descobreix que la segona columna és més llarga del que esperava. I això, en comptes d'amoïnar, sol tranquil·litzar: ara ja saps on mirar.",
+      },
+      {
+        type: "heading",
+        text: "El pla que sí vols",
+      },
+      {
+        type: "paragraph",
+        text: "L'alleujament també ensenya per contrast, i aquesta és la part que m'agrada. Pensa en l'últim pla que vas mantenir amb ganes de veritat: hi havia una mica d'il·lusió, el temps passava de pressa i, en acabar, quedava una satisfacció tranquil·la. En canvi, el pla que cancel·laries sense pensar-t'hi gaire es reconeix per una altra sensació: hi vas amb el rellotge a la mà i al final el que notes és llibertat, no plenitud.",
+      },
+      {
+        type: "paragraph",
+        text: "La diferència entre els dos no és la quantitat de gent ni l'hora: és desitjar o deure.",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, hi ha un alleujament que s'assembla més a una retirada que a una tria: quan tot el social pesa, quan cap pla fa ganes i quan, a més, el mateix alleujament arriba embolicat amb culpa. Aquesta combinació, sostinguda durant setmanes, no és caràcter ni cansament: és un senyal que val la pena mirar amb algú. Per això, molts pacients arriben a consulta: per la via del descans que mai no arriba; si vols entendre-ho millor, llegeix l'article sobre quan parar fa por.",
+      },
+      {
+        type: "paragraph",
+        text: "Al capdavall, el criteri que faig servir és simple: no és el mateix descansar que amagar-se. I per saber-ho no n'hi ha prou amb un divendres; fan falta setmanes de context i una mirada que no sigui la teva.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre l'alleujament en cancel·lar plans",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És el mateix que ser introvertit",
+            answer: "No, encara que es toquin. La introversió explica com et recarregues: amb estones tranquil·les o amb companyia. L'alleujament, en canvi, explica què et costava aquell pla concret. De fet, els introvertits també senten ganes de veure la gent que estimen. Si mai no en sents, en canvi, ja no parlem de caràcter.",
+          },
+          {
+            question: "He de començar a dir que no a tot",
+            answer: "No, la idea no és quedar-te sense plans: és tornar-los a triar. Per exemple, abans d'acceptar el proper, deixa passar una hora. Després respon-te una pregunta: hi aniria amb ganes? Si la resposta és no, ja tens el primer material per pensar.",
+          },
+          {
+            question: "Quan convé consultar",
+            answer: "Quan l'alleujament és crònic i arriba amb culpa; quan cap pla fa ganes, ni tan sols els que abans t'omplien; o quan la vida social s'ha encongit tant que ja no queda res que la mogui. Per tant, si dues d'aquestes tres coses et passen, una primera visita pot estalviar mesos de voltes.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "El divendres que ve",
+      },
+      {
+        type: "paragraph",
+        text: "Una acció petita i concreta per a aquesta setmana. Quan arribi el proper missatge de «quedem demà?», no responguis de seguida. Deixa't passar una hora i, mentrestant, fixa't en el primer pensament que arriba: és gana de veure aquesta persona o és l'hàbit de dir que sí? Respon des d'allà. A més, si dius que sí amb ganes, el pla t'esperarà millor. Si dius que no, el teu divendres acaba de recuperar una mica de coherència.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions acompanyem adults i parelles; som un centre de psicologia de Barcelona amb psicòlegs col·legiats, en sessió presencial o online. Així doncs, si l'alleujament en cancel·lar plans t'acompanya més sovint del que admetries i vols entendre què hi ha a sota, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Després de tot, la teva agenda no ha de demostrar res a ningú: només s'ha d'assemblar a tu.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/cuando-parar-da-miedo-el-descanso-que-no-llega", label: "«Quan parar fa por», l'article" },
+          { url: "/blog/necesidad-de-agradar", label: "«La necessitat d'agradar», l'article" },
+          { url: "/blog/soledad-del-teletrabajo", label: "«La soledat del teletreball», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Viernes por la tarde, casi las ocho. El móvil vibra en el brazo del sofá: «Lo siento, hoy no puedo, ¿lo dejamos para otro día?». Llevas el pijama medio puesto y la cena a medias. Y de golpe, sin avisar, sientes algo que no te atreves a decir en voz alta: alivio. Es el alivio al cancelar planes, el mismo que muchos adultos de treinta y cuarenta años me describen en la consulta de Barcelona. No odiabas a esa persona; de hecho, le tienes cariño. Ahora bien, el plan cae y, en lugar de pena, notas una alegría fugaz con su punto de culpa.",
+      },
+      {
+        type: "paragraph",
+        text: "Hoy quiero coger esta escena pequeña y tratarla con la seriedad que merece. De hecho, en consulta la uso como puerta de entrada a temas más grandes: el cansancio acumulado, la necesidad de agradar o la relación que mantienes con tu tiempo libre. Porque, al final, el alivio nunca es la noticia: es el titular.",
+      },
+      {
+        type: "paragraph",
+        text: "Antes de ponerte etiquetas, vamos a leer la señal con calma.",
+      },
+      {
+        type: "heading",
+        text: "Alivio al cancelar planes: la señal",
+      },
+      {
+        type: "paragraph",
+        text: "El alivio al cancelar planes es la sensación de alivio, y a menudo de alegría, que aparece cuando un compromiso social se cae. No es un trastorno ni una rareza que haya que corregir. En psicología, en cambio, lo leemos como un dato: informa del coste que esa cita tenía para ti. Además, su importancia está en el contraste, porque el plan te parecía deseable cuando lo aceptaste. Así pues, la pregunta honesta es cuándo dejó de serlo. O si lo fue alguna vez.",
+      },
+      {
+        type: "paragraph",
+        text: "Hace un par de meses, una paciente me trajo su viernes entero apuntado en una libreta: una cena, un aniversario y una clase de cocina, todo en fila. Cuando la cena se cayó, después me confesó que lo celebró con una copa de vino y un rato de silencio en la cocina. «¿Soy un desastre social?», me preguntó.",
+      },
+      {
+        type: "paragraph",
+        text: "No lo es. Es una mujer con un trabajo exigente, amigas a las que quiere y una agenda que llevaba tiempo sin preguntarle nada antes de llenarse.",
+      },
+      {
+        type: "paragraph",
+        text: "En Barcelona, además, hay toda una cultura que favorece este mecanismo: los afterworks que se alargan, las cenas que empiezan a las diez y la sensación de que, si no estás, te pierdes algo. Mucha gente acepta planes para no quedar fuera, y después el cuerpo pasa la factura el viernes. ¿Tú también dices que sí con el calendario y te arrepientes con el cuerpo?",
+      },
+      {
+        type: "heading",
+        text: "El mito del carácter",
+      },
+      {
+        type: "paragraph",
+        text: "La explicación de moda tiene tres palabras: «es que soy así». Introvertido, casero, harto de gente. Y a veces es cierto, por supuesto. Pero mira el truco: cuando te explicas el alivio como carácter, la pregunta se cierra. Por tanto, no queda nada que mirar. La etiqueta hace de tapa.",
+      },
+      {
+        type: "paragraph",
+        text: "Mi postura es un poco más lenta. Yo mismo soy introvertido de batería corta, como ya te he explicado otras veces, y no tengo ningún interés en convertir tu vida en una agenda llena de cenas. Ahora bien, el alivio no habla de tu carácter: habla de ese plan concreto y del momento que estabas viviendo. El carácter es el patrón estable. El alivio, en cambio, es un voto: informa de lo que querías ese día, no de lo que eres.",
+      },
+      {
+        type: "paragraph",
+        text: "De hecho, en consulta uso una prueba sencilla para distinguir. Recuerda tres planes que se hayan caído este último mes y tres que se hayan mantenido. Del grupo que se mantuvo, ¿cuáles habrías cancelado tú de buena gana? Si la respuesta es «todos», sin embargo, quizá haya algo más que el carácter que mirar. Si es «ninguno», el alivio de ayer solo era cansancio. La diferencia entre las dos respuestas vale oro, porque abre una puerta que la etiqueta tenía cerrada.",
+      },
+      {
+        type: "heading",
+        text: "Qué te costaba ese plan",
+      },
+      {
+        type: "paragraph",
+        text: "Cuando un plan cae y el cuerpo lo celebra, yo no miro el plan: miro lo que te libera. La pregunta que hago en sesión es directa: si el plan se hubiera mantenido, ¿qué habrías puesto en la agenda a cambio? Las respuestas me han enseñado tres cosas. Una es el descanso, por ejemplo: la semana ha sido larga y esa persona necesitaba el sofá, no una terraza. Otra es el rendimiento, porque hay cenas que se viven como una reunión más: el discurso va preparado y la sonrisa sale lista.",
+      },
+      {
+        type: "paragraph",
+        text: "Finalmente, la más silenciosa es el deseo: el plan se aceptó para no defraudar a nadie y llevaba tiempo sin ser tuyo.",
+      },
+      {
+        type: "paragraph",
+        text: "Este último trabajo es el que más veo en personas competentes, acostumbradas a decir que sí rápido. Si te reconoces aquí, lee el artículo sobre la necesidad de agradar, porque la relación entre las dos cosas es directa. En sesión hacemos algo sencillo, casi aburrido, como toda la labor de fondo: distinguir entre los planes que eliges y los planes que te eligen. De hecho, mucha gente descubre que lleva años aceptando los segundos sin haber probado nunca los primeros.",
+      },
+      {
+        type: "paragraph",
+        text: "En este sentido, hazte la pregunta con calma: de los compromisos que tienes esta semana, ¿cuántos has elegido tú y cuántos han llegado con la fuerza de la costumbre? No respondas rápido. Además, esta lista dice más de lo que parece. Normalmente, la gente descubre que la segunda columna es más larga de lo que esperaba. Y eso, en lugar de preocupar, suele tranquilizar: ahora ya sabes dónde mirar.",
+      },
+      {
+        type: "heading",
+        text: "El plan que sí quieres",
+      },
+      {
+        type: "paragraph",
+        text: "El alivio también enseña por contraste, y esta es la parte que me gusta. Piensa en el último plan que mantuviste con ganas de verdad: había un poco de ilusión, el tiempo pasaba rápido y, al terminar, quedaba una satisfacción tranquila. En cambio, el plan que cancelarías sin pensártelo dos veces se reconoce por otra sensación: vas con el reloj en la mano y al final lo que notas es libertad, no plenitud.",
+      },
+      {
+        type: "paragraph",
+        text: "La diferencia entre ambos no es la cantidad de gente ni la hora: es desear o deber.",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, hay un alivio que se parece más a una retirada que a una elección: cuando todo lo social pesa, cuando ningún plan apetece y cuando, además, el propio alivio llega envuelto en culpa. Esa combinación, sostenida durante semanas, no es carácter ni cansancio: es una señal que vale la pena mirar con alguien. Por eso, muchos pacientes llegan a consulta: por la vía del descanso que nunca llega; si quieres entenderlo mejor, lee el artículo sobre cuándo parar da miedo.",
+      },
+      {
+        type: "paragraph",
+        text: "Así pues, el criterio que uso es simple: no es lo mismo descansar que esconderse. Y para saberlo no basta con un viernes; hacen falta semanas de contexto y una mirada que no sea la tuya.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre el alivio al cancelar planes",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es lo mismo que ser introvertido",
+            answer: "No, aunque se toquen. La introversión explica cómo te recargas: con ratos tranquilos o con compañía. El alivio, en cambio, explica qué te costaba ese plan concreto. De hecho, los introvertidos también sienten ganas de ver a la gente que quieren. Si nunca las sientes, en cambio, ya no hablamos de carácter.",
+          },
+          {
+            question: "¿Tengo que empezar a decir que no a todo",
+            answer: "No, la idea no es quedarte sin planes: es volver a elegirlos. Por ejemplo, antes de aceptar el próximo, deja pasar una hora. Después respóndete una pregunta: ¿iría con ganas? Si la respuesta es no, ya tienes el primer material para pensar.",
+          },
+          {
+            question: "¿Cuándo conviene consultar",
+            answer: "Cuando el alivio es crónico y llega con culpa; cuando ningún plan apetece, ni siquiera los que antes te llenaban; o cuando la vida social se ha encogido tanto que ya no queda nada que la mueva. Por tanto, si dos de esas tres cosas te pasan, una primera visita puede ahorrarte meses de vueltas.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "El viernes que viene",
+      },
+      {
+        type: "paragraph",
+        text: "Una acción pequeña y concreta para esta semana. Cuando llegue el próximo mensaje de «¿quedamos mañana?», no respondas de inmediato. Déjate pasar una hora y, mientras tanto, fíjate en el primer pensamiento que llega: ¿es ganas de ver a esa persona o es la costumbre de decir que sí? Responde desde ahí. Además, si dices que sí con ganas, el plan te esperará mejor. Si dices que no, tu viernes acaba de recuperar un poco de coherencia.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions acompañamos a adultos y parejas; somos un centro de psicología de Barcelona con psicólogos colegiados, en sesión presencial u online. Así pues, si el alivio al cancelar planes te acompaña más a menudo de lo que admitirías y quieres entender qué hay debajo, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Después de todo, tu agenda no tiene que demostrar nada a nadie: solo tiene que parecerse a ti.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/cuando-parar-da-miedo-el-descanso-que-no-llega", label: "«Cuando parar da miedo», el artículo" },
+          { url: "/blog/necesidad-de-agradar", label: "«La necesidad de agradar», el artículo" },
+          { url: "/blog/soledad-del-teletrabajo", label: "«La soledad del teletrabajo», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
