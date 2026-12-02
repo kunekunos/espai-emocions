@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "padres-se-separan-cuando-eres-adulto",
+    "categoryCA": "Família",
+    "categoryES": "Familia",
+    "titleCA": "Els teus pares es separen quan ja ets gran",
+    "titleES": "Tus padres se separan cuando ya eres adulto",
+    "excerptCA": "Els teus pares es separen i tu ja tens quaranta anys: cap edat estalvia aquest dol. Què desperta en tu, com no fer de mitjancer i quan convé consultar.",
+    "excerptES": "Tus padres se separan y ya eres adulto: ninguna edad exime de ese duelo. Qué despierta en ti, cómo no ser el mediador y cuándo conviene consultar.",
+    "datePublished": "2026-12-02"
+  },
+
+  {
     "slug": "alivio-cuando-cancelan-planes",
     "categoryCA": "Relacions",
     "categoryES": "Relaciones",
