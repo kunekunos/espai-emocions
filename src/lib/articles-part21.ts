@@ -333,4 +333,309 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 2. ansiedad-por-el-dinero (Ansietat, 2026-12-03)
+  // --------------------------------------------------------------------------
+  {
+    slug: "ansiedad-por-el-dinero",
+    categoryCA: "Ansietat",
+    categoryES: "Ansiedad",
+    titleCA: "Ansietat pels diners: quan els números parlen de tu",
+    titleES: "Ansiedad por el dinero: cuando las cuentas hablan de ti",
+    excerptCA:
+      "L'ansietat pels diners no sempre va de números: de vegades hereta un clima familiar. Com es reconeix, de què parla i quan ajuda la teràpia.",
+    excerptES:
+      "La ansiedad por el dinero no siempre va de números: a veces hereda un clima familiar. Cómo se reconoce, de qué habla y cuándo ayuda la terapia.",
+    datePublished: "2026-12-03",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Hi ha gent que mira el saldo del mòbil cinc cops al dia. I gent que fa mesos que no obre l'aplicació del banc. A consulta, les dues m'han descrit el mateix: l'ansietat pels diners com un vertigen petit, un que arriba cada vegada que apareixen els números.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquest malestar té una condició incòmoda: el senten persones amb comptes folrats i persones amb comptes justos, i a vegades les dues coses conviuen a la mateixa vida. T'explicaré el que n'he après acompanyant-lo, perquè gairebé mai no va d'aritmètica.",
+      },
+      {
+        type: "paragraph",
+        text: "Comencem pel que es veu.",
+      },
+      {
+        type: "heading",
+        text: "Ansietat pels diners: dues maneres de no mirar",
+      },
+      {
+        type: "paragraph",
+        text: "La primera manera evita. Arriba el rebut del lloguer i la mirada se'n va; es paguen les coses per endavant, sense revisar, per no pensar. La segona, en canvi, mira massa: obre el compte a les onze de la nit i torna a calcular la hipoteca. Revisa el mateix tres cops, buscant un número que ja sap. Semblen oposades i, de fet, són el mateix gest. Intentar controlar una cosa que es sent com un forat.",
+      },
+      {
+        type: "paragraph",
+        text: "Una pacient va arribar a sessió per insomni: tenia un bon sou, sense deutes importants, i tanmateix dormia amb la calculadora mental encesa. Quan vam començar a mirar quan apareixia l'insomni, el patró era clar: nits de principi de mes, just després de revisar el compte. No buscava informació. Buscava calmar-se.",
+      },
+      {
+        type: "paragraph",
+        text: "En quina de les dues et reconeixes?",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, mirar el compte no és patologia: és prudència. El problema comença quan la revisió no aporta res de nou i només alleuja una estona. O quan deixar de mirar esdevé l'única manera d'estar tranquil·la. Aleshores els diners han deixat de ser una eina. S'han tornat una relació.",
+      },
+      {
+        type: "heading",
+        text: "El clima econòmic que vas heretar",
+      },
+      {
+        type: "paragraph",
+        text: "Ningú no aprèn a sentir-se amb els diners en un manual. S'aprèn a la cuina de la infància. Si es discutia quan arribava la factura. Si el tema era silenci de sobretaula. Si «no arribem a final de mes» era la frase que ordenava el mes. Els diners de casa teva no et van deixar un mètode de comptes; et van deixar un clima. I els climes s'hereten sense signar res.",
+      },
+      {
+        type: "paragraph",
+        text: "Per exemple, un home que va veure el seu pare perdre el negoci als dotze anys. Pot acabar sent un adult que no tolera cap deute, ni tan sols el raonable. O al contrari: algú que compra als seus fills tot el que a ell li faltava, amb una urgència que no sempre entén. Els dos responen a la mateixa escena. Amb estratègies diferents. Normalment, cap de les dues no és una decisió conscient.",
+      },
+      {
+        type: "paragraph",
+        text: "Què es deia dels diners a casa teva quan tenies deu anys?",
+      },
+      {
+        type: "paragraph",
+        text: "I si aquest clima t'acompanya fins a la taula de la teva parella? Aleshores potser t'interessarà l'article sobre parlar de diners en la parella. Moltes discussions que semblen de xifres són, en realitat, d'històries que mai no s'han explicat.",
+      },
+      {
+        type: "heading",
+        text: "Gastar en tu: la culpa que no surt de la calculadora",
+      },
+      {
+        type: "paragraph",
+        text: "De totes les versions que veig, la culpa en gastar és la més silenciosa. Una pacient ho va resumir amb una frase que es queda a la pissarra. «Em vaig comprar unes sabates bones i les vaig tornar l'endemà». El bàsic estava cobert; el problema no era el preu. Era la sensació de no merèixer. Una veu que sona a estalvi i al fons diu una altra cosa.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquesta culpa no es resol amb més ingressos. De fet, he vist sous que es doblen i la culpa continua igual, perquè no s'alimenta del saldo: s'alimenta de la història. De qui va poder descansar a la teva família i qui no. De si et vas sentir una despesa o una prioritat. Quan algú ho entén, l'alleujament no arriba per gastar més. Arriba per gastar amb coherència, perquè les teves decisions diguin el mateix que els teus valors.",
+      },
+      {
+        type: "paragraph",
+        text: "Et sona la devolució silenciosa?",
+      },
+      {
+        type: "heading",
+        text: "La part real: el pes de Barcelona",
+      },
+      {
+        type: "paragraph",
+        text: "Seria deshonest convertir tot això en psicologia. Barcelona pesa: el lloguer s'emporta una part enorme del sou i la precarietat no és una distorsió cognitiva. És un fet. Quan el problema és el sou, la teràpia no l'arregla. L'arreglen decisions, números i, de vegades, ajuda concreta.",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, quasi sempre hi ha dos plans barrejats. El primer és la situació econòmica real, que demana solucions reals. El segon és l'amplificació: llegir un extracte normal com una catàstrofe. Vetllar els números quan els números no han canviat. Ordenar els comptes ajuda el primer pla; la teràpia, al segon. Cap de les dues no substitueix l'altra. Confondre'ls és un error, i negar-ne un dels dos també.",
+      },
+      {
+        type: "paragraph",
+        text: "La meva postura: l'educació financera és útil i una app de pressupost no fa mal. Però quan l'heretat és un significat, cap full de càlcul no el toca. Són capes diferents de la mateixa cosa.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: l'ansietat pels diners",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És ansietat pels diners si a mi de veritat no m'arriba?",
+            answer:
+              "Poden ser les dues coses alhora, i això és el que passa normalment. Un problema econòmic real no et impedeix afegir-hi patiment extra: insomni, rumiació, culpa. En aquest cas convé atendre els dos plans. L'ansietat, a més, et treu claredat per a les decisions que la situació sí que demana.",
+          },
+          {
+            question: "Per què em fa culpa gastar en mi si el bàsic està cobert?",
+            answer:
+              "Perquè la culpa no llegeix saldos: llegeix històries. Normalment ve d'un aprenentatge primerenc sobre qui mereix i qui aguanta. S'activa quan gastes en una cosa que la teva família hauria dit que era un luxe. Treballar-la en teràpia és, al final, revisar aquesta herència.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: què fer i quan consultar",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "La teràpia em farà gestionar millor els diners?",
+            answer:
+              "No és la seva feina. Un psicòleg no dona consells financers. Treballa la relació que tens amb els diners i amb les seves conseqüències: què va significar a la teva història i com pesa avui en les teves decisions. El que sol canviar és la coherència: menys decisions per pànic, més decisions pròpies.",
+          },
+          {
+            question: "Quan convé consultar?",
+            answer:
+              "Quan el tema ocupa més espai del que li vols donar. Per exemple: rituals de revisió, insomni de números, evitació d'obrir el compte, discussions de parella que parlen de diners però saben a una altra cosa. I sempre abans que una decisió grossa es prengui des del pànic.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Un primer moviment",
+      },
+      {
+        type: "paragraph",
+        text: "Una acció concreta per a aquesta setmana. Tria una hora amb llum de dia i mira el compte una sola vegada, amb paper al costat. Apunta què sents, sense jutjar-ho: por, culpa, alleujament, res. Després escriu la frase sobre els diners que senties més a casa. Gairebé sempre, els dos fulls s'assemblen més del que semblaria. Per aquí comença una teràpia honesta.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions, centre de psicologia de Barcelona, acompanyem adults i parelles en processos com aquest. Som psicòlegs col·legiats i atenem en sessió presencial o en línia. Si els diners et pesen més del que els seus números expliquen, demana una primera visita: la trobaràs a la pàgina de contacte o per WhatsApp. Mirar els comptes amb calma és una habilitat; mirar el que hi ha a sota, un procés.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hablar-de-dinero-en-la-pareja", label: "«Parlar de diners en la parella», l'article" },
+          { url: "/blog/culpa-que-no-descansa-adultos", label: "«La culpa que no descansa», l'article" },
+          { url: "/blog/la-necesidad-de-control-adultos", label: "«La necessitat de control», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Hay gente que mira el saldo del móvil cinco veces al día. Y gente que lleva meses sin abrir la aplicación del banco. En consulta, las dos me han descrito lo mismo: la ansiedad por el dinero como un vértigo pequeño, uno que llega cada vez que aparecen los números.",
+      },
+      {
+        type: "paragraph",
+        text: "Este malestar tiene una condición incómoda: lo sienten personas con cuentas holgadas y personas con cuentas justas, y a veces las dos cosas conviven en la misma vida. Te quiero contar lo que he aprendido acompañándolo, porque casi nunca va de aritmética.",
+      },
+      {
+        type: "paragraph",
+        text: "Empecemos por lo que se ve.",
+      },
+      {
+        type: "heading",
+        text: "Ansiedad por el dinero: dos formas de no mirar",
+      },
+      {
+        type: "paragraph",
+        text: "La primera forma evita. Llega el recibo del alquiler y la mirada se aparta; se pagan las cosas por adelantado, sin revisar, para no pensar. La segunda, en cambio, mira demasiado: abre la cuenta a las once de la noche y recalcula la hipoteca. Revisa lo mismo tres veces, buscando un número que ya sabe. Parecen opuestas y, de hecho, son el mismo gesto. Intentar controlar algo que se siente como un agujero.",
+      },
+      {
+        type: "paragraph",
+        text: "Una paciente llegó a sesión por insomnio: tenía un buen sueldo, sin deudas relevantes, y sin embargo dormía con la calculadora mental encendida. Cuando empezamos a mirar cuándo aparecía el insomnio, el patrón era claro: noches de principio de mes, justo después de revisar la cuenta. No buscaba información. Buscaba calmarse.",
+      },
+      {
+        type: "paragraph",
+        text: "¿En cuál de las dos formas te reconoces?",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, mirar la cuenta no es patología: es prudencia. El problema empieza cuando la revisión no aporta nada nuevo y solo alivia un rato. O cuando dejar de mirar se convierte en la única forma de estar tranquilo. Entonces el dinero ha dejado de ser una herramienta. Se ha vuelto una relación.",
+      },
+      {
+        type: "heading",
+        text: "El clima económico que heredaste",
+      },
+      {
+        type: "paragraph",
+        text: "Nadie aprende a sentirse con el dinero en un manual. Se aprende en la cocina de la infancia. Si se discutía cuando llegaba la factura. Si el tema era silencio de sobremesa. Si «no llegamos a fin de mes» era la frase que ordenaba el mes. El dinero de tu casa no te dejó un método de contabilidad; te dejó un clima. Y los climas se heredan sin firmar nada.",
+      },
+      {
+        type: "paragraph",
+        text: "Por ejemplo, un hombre que vio a su padre perder el negocio a los doce años. Puede acabar siendo un adulto que no tolera ninguna deuda, ni siquiera la razonable. O en lo contrario: alguien que compra a sus hijos todo lo que a él le faltó, con una urgencia que no siempre entiende. Los dos responden a la misma escena. Con estrategias distintas. Normalmente, ninguna de las dos es una decisión consciente.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Qué se decía del dinero en tu casa cuando tenías diez años?",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y si ese clima te sigue hasta la mesa de tu pareja? Entonces quizá te interese el artículo sobre hablar de dinero en la pareja. Muchas discusiones que parecen de cifras son, en realidad, historias que nunca se contaron.",
+      },
+      {
+        type: "heading",
+        text: "Gastar en ti: la culpa que no sale de la calculadora",
+      },
+      {
+        type: "paragraph",
+        text: "De todas las versiones que veo, la culpa al gastar es la más silenciosa. Una paciente lo resumió con una frase que se quedó en la pizarra. «Me compré unas zapatillas buenas y las devolví al día siguiente». Lo básico estaba cubierto; el problema no era el precio. Era la sensación de no merecer. Una voz que suena a ahorro y en el fondo dice otra cosa.",
+      },
+      {
+        type: "paragraph",
+        text: "Esa culpa no se resuelve con más ingresos. De hecho, he visto sueldos que se doblan y la culpa sigue igual, porque no se alimenta del saldo: se alimenta de la historia. De quién pudo descansar en tu familia y quién no. De si te sentiste un gasto o una prioridad. Cuando alguien lo entiende, el alivio no viene de gastar más. Viene de gastar con coherencia, de que tus decisiones digan lo mismo que tus valores.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Te suena la devolución silenciosa?",
+      },
+      {
+        type: "heading",
+        text: "La parte real: el peso de Barcelona",
+      },
+      {
+        type: "paragraph",
+        text: "Sería deshonesto convertir todo esto en psicología. Barcelona pesa: el alquiler se lleva una parte enorme del sueldo y la precariedad no es una distorsión cognitiva. Es un hecho. Cuando el problema es el sueldo, la terapia no lo arregla. Lo arreglan decisiones, números y, a veces, ayuda concreta.",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, casi siempre hay dos planos mezclados. El primero es la situación económica real, que pide soluciones reales. El segundo es la amplificación: leer un extracto normal como una catástrofe. Velar los números cuando los números no han cambiado. Ordenar las cuentas ayuda al primer plano; la terapia, al segundo. Ninguna sustituye a la otra. Confundirlos es un error, y negar uno de los dos también.",
+      },
+      {
+        type: "paragraph",
+        text: "Mi postura: la educación financiera es útil y una app de presupuesto no hace daño. Pero cuando lo heredado es un significado, ninguna hoja de cálculo lo toca. Son capas distintas de lo mismo.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: la ansiedad por el dinero",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es ansiedad por el dinero si a mí de verdad no me llega?",
+            answer:
+              "Pueden ser las dos cosas a la vez, y esto es lo habitual. Un problema económico real no te impide añadirle sufrimiento adicional: insomnio, rumiación, culpa. En ese caso conviene atender los dos planos. La ansiedad, además, te quita claridad para las decisiones que la situación sí pide.",
+          },
+          {
+            question: "¿Por qué me da culpa gastar en mí si lo básico está cubierto?",
+            answer:
+              "Porque la culpa no lee saldos: lee historias. Normalmente viene de un aprendizaje temprano sobre quién merece y quién aguanta. Se activa cuando gastas en algo que tu familia habría llamado un lujo. Trabajarla en terapia es, al final, revisar esa herencia.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: qué hacer y cuándo consultar",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿La terapia me hará gestionar mejor el dinero?",
+            answer:
+              "No es su trabajo. Un psicólogo no da consejos financieros. Trabaja la relación que tienes con el dinero y con sus consecuencias: qué significó en tu historia y cómo pesa hoy en tus decisiones. Lo que suele cambiar es la coherencia: menos decisiones por pánico, más decisiones propias.",
+          },
+          {
+            question: "¿Cuándo conviene consultar?",
+            answer:
+              "Cuando el tema ocupa más espacio del que le quieres dar. Por ejemplo: rituales de revisión, insomnio de números, evitación de abrir la cuenta, discusiones de pareja que hablan de dinero pero saben a otra cosa. Y siempre antes de que una decisión grande se tome desde el pánico.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Un primer movimiento",
+      },
+      {
+        type: "paragraph",
+        text: "Una acción concreta para esta semana. Elige una hora con luz de día y mira la cuenta una sola vez, con papel al lado. Anota qué sientes, sin juzgarlo: miedo, culpa, alivio, nada. Después escribe la frase sobre el dinero que más oías en casa. Casi siempre, las dos hojas se parecen más de lo que uno esperaría. Por ahí empieza una terapia honesta.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, acompañamos a adultos y parejas en procesos como este. Somos psicólogos colegiados y atendemos en sesión presencial u online. Si el dinero te pesa más de lo que sus números explican, pide una primera visita: la encuentras en la página de contacto o por WhatsApp. Mirar las cuentas con calma es una habilidad; mirar lo que hay debajo, un proceso.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hablar-de-dinero-en-la-pareja", label: "«Hablar de dinero en la pareja», el artículo" },
+          { url: "/blog/culpa-que-no-descansa-adultos", label: "«La culpa que no descansa», el artículo" },
+          { url: "/blog/la-necesidad-de-control-adultos", label: "«La necesidad de control», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

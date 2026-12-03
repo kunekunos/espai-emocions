@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "ansiedad-por-el-dinero",
+    "categoryCA": "Ansietat",
+    "categoryES": "Ansiedad",
+    "titleCA": "Ansietat pels diners: quan els números parlen de tu",
+    "titleES": "Ansiedad por el dinero: cuando las cuentas hablan de ti",
+    "excerptCA": "L'ansietat pels diners no sempre va de números: de vegades hereta un clima familiar. Com es reconeix, de què parla i quan ajuda la teràpia.",
+    "excerptES": "La ansiedad por el dinero no siempre va de números: a veces hereda un clima familiar. Cómo se reconoce, de qué habla y cuándo ayuda la terapia.",
+    "datePublished": "2026-12-03"
+  },
+
+  {
     "slug": "padres-se-separan-cuando-eres-adulto",
     "categoryCA": "Família",
     "categoryES": "Familia",
