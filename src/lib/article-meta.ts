@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "aguantar-pareja-hasta-enero",
+    "categoryCA": "Teràpia de parella",
+    "categoryES": "Terapia de pareja",
+    "titleCA": "Aguantar la parella fins al gener: el calendari no decideix per tu",
+    "titleES": "Aguantar la pareja hasta enero: el calendario no decide por ti",
+    "excerptCA": "Aguantar la parella fins al gener és més habitual del que sembla. Com sostenir l'espera de les festes i decidir després amb criteri, sense esgotament.",
+    "excerptES": "Aguantar la pareja hasta enero es más habitual de lo que parece. Cómo sostener la espera de las festes y decidir después con criterio, no con agotamiento.",
+    "datePublished": "2026-12-04"
+  },
+
+  {
     "slug": "ansiedad-por-el-dinero",
     "categoryCA": "Ansietat",
     "categoryES": "Ansiedad",

@@ -638,4 +638,308 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 3. aguantar-pareja-hasta-enero (Teràpia de parella, 2026-12-04)
+  // --------------------------------------------------------------------------
+  {
+    slug: "aguantar-pareja-hasta-enero",
+    categoryCA: "Teràpia de parella",
+    categoryES: "Terapia de pareja",
+    titleCA: "Aguantar la parella fins al gener: el calendari no decideix per tu",
+    titleES: "Aguantar la pareja hasta enero: el calendario no decide por ti",
+    excerptCA:
+      "Aguantar la parella fins al gener és més habitual del que sembla. Com sostenir l'espera de les festes i decidir després amb criteri, sense esgotament.",
+    excerptES:
+      "Aguantar la pareja hasta enero es más habitual de lo que parece. Cómo sostener la espera de las fiestas y decidir después con criterio, no con agotamiento.",
+    datePublished: "2026-12-04",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Fa dos anys, la primera setmana de desembre, una parella em va demanar d'aparcar les sessions «fins que passin les festes». No anaven de vacances. El que havien aparcat era la conversa més important que tenien: si volien seguir junts. De fet, aguantar la parella fins al gener és una de les decisions que més sento en consulta aquestes setmanes. Tanmateix, és una de les que menys es comenten en veu alta.",
+      },
+      {
+        type: "paragraph",
+        text: "L'escena es repeteix cada desembre amb variants petites. A vegades ho proposa un i l'altre calla. A vegades hi ha un acord explícit: «ho parlem al gener». I a vegades el pacte no existeix; senzillament, ningú no s'atreveix a treure el tema amb la taula parada. Per això m'interessa una altra pregunta: què fas amb l'espera mentre arriba el gener. Perquè les setmanes entre els torrons i la tornada a la feina són llargues. A més, l'espera, ben o mal duta, canvia el que trobareu després.",
+      },
+      {
+        type: "heading",
+        text: "Aguantar la parella fins al gener: un fenomen amb patró",
+      },
+      {
+        type: "paragraph",
+        text: "El fenomen té un patró conegut. Cada gener, els despatxos de família, els registres i les consultes de psicologia noten un repunt de separacions i de decisions grans que es van aplaçar setmanes abans. No necessito estadístiques per dir-ho: em basta l'agenda. Quan comença el fred, arriben correus de parelles que ja saben el que volen i posen data per després de Reis.",
+      },
+      {
+        type: "paragraph",
+        text: "Aguantar té la seva lògica, i cal reconèixer-la sense riure's de ningú. Les festes concentren família i diners, a més de cases compartides: decidir enmig d'aquest decorat sembla crueltat. Ara bé, aguantar la parella fins al gener té trampa: no és quedar-se. És ajornar. Al capdavall, un ajornament sense condicions es converteix en la decisió que ningú no va firmar.",
+      },
+      {
+        type: "paragraph",
+        text: "Et sona alguna d'aquestes versions?",
+      },
+      {
+        type: "heading",
+        text: "Les raons que es diuen i les que pesen de veritat",
+      },
+      {
+        type: "paragraph",
+        text: "Normalment, les raons declarades s'assemblen. «Per les criatures i els exàmens de gener». «Per la meva mare, que ja és gran». «Per no espatllar el Nadal a tothom». Sonen bé i, a vegades, són del tot certes. Tanmateix, a sota sol haver-hi d'altres més incòmodes: la por al veredicte de la família, la vergonya del teatre públic, el vertigen de la solitud de gener o una part teva que encara no s'atreveix a mirar la porta.",
+      },
+      {
+        type: "paragraph",
+        text: "La meva postura a consulta és incòmoda però honesta: quasi ningú no aguanta «per les criatures». De fet, s'aguanta per un mateix, per la part que encara no sap o no s'atreveix. Les criatures són la raó que es pot dir en veu alta. A més, quan la parella està de veritat trencada, ells ja ho saben: ensumen el clima molt abans que els adults els ho expliquin.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi reconeixes alguna cosa teva? No passa res. Al capdavall, dir-ho no obliga a res; només deixa de mentir-te mentre decideixes.",
+      },
+      {
+        type: "heading",
+        text: "El que el desembre fa a una parella ferida",
+      },
+      {
+        type: "paragraph",
+        text: "El desembre no és un mes neutre per a una relació en crisi. Exigeix escenografia: sopars d'empresa, sobretaules llargues, brindis de cap d'any, somriure a la foto. Per això, funcionar en públic mentre la intimitat fa aigües cansa el doble, perquè obliga a sostenir dues cases alhora: la que es mostra i la que es trepitja.",
+      },
+      {
+        type: "paragraph",
+        text: "Després de les festes, moltes parelles arriben a consulta més esgotades que al novembre. L'actuació ha deixat factures: rumiació nocturna, mal dormir, discussions fredes en tornar de cada acte, silencis al cotxe. La metàfora que hi uso és de cuina: fer servir la vaixella esquerdata cada dia durant un mes l'acaba delatant. Mai no la repara.",
+      },
+      {
+        type: "paragraph",
+        text: "També pesa l'efecte mirall de l'ambient. Tothom sembla feliç, tothom brilla a les xarxes, i una parella que amb prou feines es parla es compara amb aquest decorat i treu la conclusió pitjor. El desembre mesura amb injustícia: demana a una relació ferida que es comporti com una d'anunci.",
+      },
+      {
+        type: "heading",
+        text: "Un pacte honest per a l'espera",
+      },
+      {
+        type: "paragraph",
+        text: "Si heu d'aguantar la parella fins al gener, fem-ho amb condicions. A consulta, quan una parella porta aquest pacte tàcit, el primer que faig és convertir-lo en explícit. Prou amb tres preguntes: per a què esperem?, fins quan exactament?, què fem si l'espera es trenca abans? Respostes curtes i, si cal, per escrit.",
+      },
+      {
+        type: "paragraph",
+        text: "Després, el pacte inclou prohibicions concretes. No buscar pis d'amagat mentre se somriu als dinars. No utilitzar els vostres com a confidents i convertir l'espera en una guerra freda. No llançar la conversa a les dotze de la nit del 24, amb la família a taula. Finalment, una data: la primera setmana de gener, amb la casa recollida, per reprendre la conversa sense públic.",
+      },
+      {
+        type: "paragraph",
+        text: "I la teràpia mentre tant? A vegades, sostenir l'espera amb una o dues sessions al desembre evita que el gener arribi amb les parets caigudes. La teràpia no empeny a quedar-se ni a marxar; ordena l'espera perquè la decisió de gener sigui vostra i no de l'esgotament.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: la parella i el gener",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Aguantar la parella fins al gener empitjora les coses?",
+            answer:
+              "Depèn de com sigui l'espera. Si és un pacte mut de mesos, normalment empitjora la relació, perquè afegeix escenografia al desgast. En canvi, si és una pausa amb data, condicions i una revisió pautada, pot protegir els vostres sense hipotecar la decisió.",
+          },
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És millor decidir abans de les festes?",
+            answer:
+              "No hi ha una resposta per a tothom; ara bé, hi ha un criteri: si la convivència és hostil o la casa s'ha tornat invivible, decidir abans és més honest que actuar durant setmanes. Si el dubte és genuí i el tracte és respectuós, esperar amb condicions és una opció madura, no una fuga.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: com sostenir l'espera",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Serveix la teràpia de parella si ja quasi està decidit?",
+            answer:
+              "Sí, però amb una altra fita. No es tracta de salvar la relació a qualsevol preu; a vegades la feina és acomiadar-se bé, amb respecte i sense deixar de parlar. Altres vegades, en canvi, l'espera acompanya una decisió que la parella necessita construir abans d'anunciar. Tots dos camins són legítims a consulta.",
+          },
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "I si al gener un dels dos ja no vol ni parlar-ne?",
+            answer:
+              "Aleshores l'espera ha fet la seva feina: ha ensenyat la distància real. Per això val la pena una sessió igualment, encara que sigui per decidir com separar-se amb cura. La porta del gener obre en dues direccions: tornar-ho a provar i acomiadar-se bé.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una data abans de les festes",
+      },
+      {
+        type: "paragraph",
+        text: "L'acció concreta d'avui no espera el gener. Per això, si esteu en aquesta situació, poseu ara mateix la cita de la primera setmana de gener: dia, hora i lloc per reprendre la conversa. Escriviu el pacte en quatre línies, l'essencial: per a què espereu, fins quan, què no es fa i quan es revisa. De fet, una hora de calma avui estalvia setmanes de teatre.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions, centre de psicologia de Barcelona, acompanyem parelles en processos com aquest, en sessió presencial o en línia, amb psicòlegs col·legiats. Així doncs, si aquesta espera us resulta familiar, demaneu una primera visita des de la pàgina de contacte o escriviu-nos per WhatsApp si voleu pensar-la acompanyats. El gener arriba igual; la diferència és si hi arribeu decidits o arrossegats.",
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/cuando-no-sabes-si-separarte", label: "«Quan no saps si separar-te», l'article" },
+          { url: "/blog/ansiedad-por-la-navidad", label: "«L'ansietat pel Nadal», l'article" },
+          { url: "/blog/silencio-pareja", label: "«El silenci en parella», l'article" },
+          { url: "/terapia-pareja-barcelona", label: "Teràpia de parella a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Hace dos años, la primera semana de diciembre, una pareja me pidió aparcar las sesiones «hasta que pasen las fiestas». No iban de vacaciones. Lo que habían aparcado era la conversación más importante que tenían: si querían seguir juntos. De hecho, aguantar la pareja hasta enero es una de las decisiones que más escucho en consulta estas semanas. Y, sin embargo, una de las que menos se comentan en voz alta.",
+      },
+      {
+        type: "paragraph",
+        text: "La escena se repite cada diciembre con variantes pequeñas. A veces lo propone uno y el otro acepta en silencio. A veces hay un acuerdo explícito: «lo hablamos en enero». Y a veces el pacto ni existe; simplemente, nadie se atreve a sacar el tema con la mesa puesta. Por eso me interesa otra pregunta: qué haces con la espera mientras llega enero. Porque las semanas entre los turrones y la vuelta al trabajo son largas. Además, la espera, bien o mal llevada, cambia lo que encontraréis después.",
+      },
+      {
+        type: "heading",
+        text: "Aguantar la pareja hasta enero: un fenómeno con patrón",
+      },
+      {
+        type: "paragraph",
+        text: "El fenómeno tiene un patrón conocido. Cada enero, los despachos de familia, los registros y las consultas de psicología notan un repunte de separaciones y de decisiones grandes que se aplazaron semanas antes. No necesito estadísticas para decirlo: me basta la agenda. Cuando empieza el frío, llegan correos de parejas que ya saben lo que quieren y ponen fecha para después de Reyes.",
+      },
+      {
+        type: "paragraph",
+        text: "Aguantar tiene su lógica, y conviene reconocerla sin burla. Las fiestas concentran familia y dinero, además de casas compartidas: decidir en mitad de ese decorado parece crueldad. Ahora bien, aguantar la pareja hasta enero tiene trampa: no es quedarse. Es aplazar. Al final, un aplazamiento sin condiciones se convierte en la decisión que nadie firmó.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Te suena alguna de estas versiones?",
+      },
+      {
+        type: "heading",
+        text: "Las razones que se dicen y las que pesan de verdad",
+      },
+      {
+        type: "paragraph",
+        text: "Normalmente, las razones declaradas se parecen mucho. «Por los niños y los exámenes de enero». «Por mi madre, que ya es mayor». «Para no arruinarle la Navidad a toda la familia». Suenan bien y, a veces, son del todo ciertas. Sin embargo, debajo suele haber otras más incómodas: el miedo al veredicto de la familia, la vergüenza del teatro público, el vértigo de la soledad de enero o una parte de ti que todavía no se atreve a mirar la puerta.",
+      },
+      {
+        type: "paragraph",
+        text: "Mi postura en consulta es incómoda pero honesta: casi nadie aguanta «por los niños». De hecho, se aguanta por uno mismo, por la parte que aún no sabe o no se atreve. Los niños son la razón que se puede decir en voz alta. Además, cuando la pareja está de verdad rota, ellos ya lo saben: perciben el clima mucho antes de que los adultos se lo expliquen.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Reconoces ahí algo tuyo? No pasa nada. Al final, nombrarlo no obliga a nada; solo deja de mentirte mientras decides.",
+      },
+      {
+        type: "heading",
+        text: "Lo que hace diciembre a una pareja herida",
+      },
+      {
+        type: "paragraph",
+        text: "Diciembre no es un mes neutral para una relación en crisis. Exige escenografía: cenas de empresa, sobremesas largas, brindis de Nochevieja, sonreír en la foto. Por eso, funcionar en público mientras la intimidad hace aguas cansa el doble, porque obliga a sostener dos casas a la vez: la que se muestra y la que se pisa.",
+      },
+      {
+        type: "paragraph",
+        text: "Después de las fiestas, muchas parejas llegan a consulta más agotadas que en noviembre. La actuación ha dejado facturas: rumia nocturna, mal dormir, discusiones frías al volver de cada acto, silencios en el coche. La metáfora que uso con ellos es de cocina: usar la vajilla agrietada cada día durante un mes la acaba delatando. Nunca la repara.",
+      },
+      {
+        type: "paragraph",
+        text: "También pesa el efecto espejo del ambiente. Todo el mundo parece feliz, todo el mundo brilla en las redes, y una pareja que apenas se habla se compara con ese decorado y concluye lo peor. Diciembre mide con injusticia: pide a una relación herida que se comporte como una de anuncio.",
+      },
+      {
+        type: "heading",
+        text: "Un pacto honesto para la espera",
+      },
+      {
+        type: "paragraph",
+        text: "Si vais a aguantar la pareja hasta enero, hagámoslo con condiciones. En consulta, cuando una pareja trae este pacto implícito, lo primero que hago es hacerlo explícito. Tres preguntas bastan: ¿para qué esperamos?, ¿hasta cuándo exactamente?, ¿qué hacemos si la espera se rompe antes? Respuestas cortas y, si hace falta, por escrito.",
+      },
+      {
+        type: "paragraph",
+        text: "Después, el pacto incluye prohibiciones concretas. No buscar piso a escondidas mientras se sonríe en las comidas. No usar a los suyos como confidentes y convertir la espera en una guerra fría. No lanzar la conversación a las doce de la noche del 24, con la familia en la mesa. Finalmente, una fecha: la primera semana de enero, con la casa recogida, para retomar la conversación sin público.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y la terapia mientras tanto? A veces, sostener la espera con una o dos sesiones en diciembre evita que enero llegue con las paredes caídas. La terapia no empuja a quedarse ni a marcharse; ordena la espera para que la decisión de enero sea vuestra y no del agotamiento.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: la pareja y el mes de enero",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Aguantar la pareja hasta enero empeora las cosas?",
+            answer:
+              "Depende de cómo sea la espera. Si es un pacto mudo de meses, normalmente empeora la relación, porque suma escenografía al desgaste. En cambio, si es una pausa con fecha, condiciones y una revisión a la vista, puede proteger a los suyos sin hipotecar la decisión.",
+          },
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es mejor decidir antes de las fiestas?",
+            answer:
+              "No hay una respuesta para todos; sin embargo, sí hay un criterio: si la convivencia es hostil o la casa se ha vuelto invivible, decidir antes es más honesto que actuar durante semanas. Si la duda es genuina y el trato es respetuoso, esperar con condiciones es una opción madura, no una huida.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: cómo sostener la espera",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Sirve la terapia de pareja si ya casi está decidido?",
+            answer:
+              "Sí, pero con otra meta. No se trata de salvar la relación a cualquier precio; a veces el trabajo es despedirse bien, con respeto y sin dejar de hablar. Otras veces, en cambio, la espera acompaña una decisión que la pareja necesita construir antes de anunciar. Ambos caminos son legítimos en consulta.",
+          },
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Y si en enero uno de los dos ya no quiere ni hablarlo?",
+            answer:
+              "Entonces la espera ha hecho su trabajo: ha mostrado la distancia real. Por eso conviene una sesión igualmente, aunque sea para decidir cómo separarse con cuidado. La puerta de enero abre en dos direcciones: volver a intentarlo y despedirse bien.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una fecha antes de las fiestas",
+      },
+      {
+        type: "paragraph",
+        text: "La acción concreta de hoy no espera a enero. Por eso, si estáis en esta situación, poned ahora mismo la cita de la primera semana de enero: día, hora y lugar para retomar la conversación. Escribid el pacto en cuatro líneas, lo esencial: para qué esperáis, hasta cuándo, qué no se hace y cuándo se revisa. De hecho, una hora de calma hoy ahorra semanas de teatro.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, acompañamos a parejas en procesos como este, en sesión presencial u online, con psicólogos colegiados. Así pues, si esta espera os resulta conocida, pedid una primera visita desde la página de contacto o escribidnos por WhatsApp si queréis pensarla acompañados. Enero llega igual; la diferencia es si llegáis decididos o arrastrados.",
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/cuando-no-sabes-si-separarte", label: "«Cuando no sabes si separarte», el artículo" },
+          { url: "/blog/ansiedad-por-la-navidad", label: "«La ansiedad en Navidad», el artículo" },
+          { url: "/blog/silencio-pareja", label: "«El silencio en pareja», el artículo" },
+          { url: "/terapia-pareja-barcelona", label: "Terapia de pareja en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
