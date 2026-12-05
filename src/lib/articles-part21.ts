@@ -942,4 +942,276 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 4. vivir-solo-por-primera-vez-edad-adulta (Canvis vitals, 2026-12-05)
+  // --------------------------------------------------------------------------
+  {
+    slug: "vivir-solo-por-primera-vez-edad-adulta",
+    categoryCA: "Canvis vitals",
+    categoryES: "Cambios vitales",
+    titleCA: "Viure sol per primera vegada als 40: la casa en silenci",
+    titleES: "Vivir solo por primera vez a los 40: la casa en silencio",
+    excerptCA:
+      "Viure sol per primera vegada als 40 arriba amb mudança, silenci i una cadira buida. Què passa per dins, què ajuda de veritat i quan convé consultar.",
+    excerptES:
+      "Vivir solo por primera vez a los 40 llega con mudanza, silencio y una silla vacía. Qué ocurre por dentro, qué ayuda de verdad y cuándo conviene consultar.",
+    datePublished: "2026-12-05",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Entre l'última caixa desmuntada i el primer sopar de debò hi ha un moment en què el silenci de la casa es fa audible. Viure sol per primera vegada als 40 sol arribar després d'una separació, d'un dol o d'una casa que es queda gran de cop. A la consulta de Barcelona, per exemple, ho veig cada any: normalment, persones competents, amb la vida resolta, assegudes en un pis nou sense saber què fer amb les hores. La pregunta de la primera nit no és logística. És una altra: qui sóc jo quan ningú no em veu?",
+      },
+      {
+        type: "paragraph",
+        text: "Val la pena dir-ho d'hora: la incomoditat dels primers mesos no vol dir, però, que t'hagis equivocat. De fet, més d'una de cada quatre llars de Catalunya ja és unipersonal, segons l'Idescat, i la xifra puja any rere any. Ara bé, que una cosa sigui comuna no la fa còmoda. Aquest article va d'això: del que passa per dins quan t'estrenes en solitari, del que ajuda de veritat i també del que no convé confondre amb un problema.",
+      },
+      {
+        type: "heading",
+        text: "Viure sol per primera vegada: un canvi amb nom de mudança",
+      },
+      {
+        type: "paragraph",
+        text: "A vegades, el primer que es perd no és la companyia: és la coreografia. Qui obria les persianes, qui recordava les escombraries, qui posava música en entrar. La casa funcionava com un duo repartit en rutines invisibles. De cop, totes les decisions tornen a una sola persona: què sopar, a quina hora apagar, si avui toca rentadora. Ningú no t'explica aquest cansament petit. A més, decidir-ho tot cansa.",
+      },
+      {
+        type: "paragraph",
+        text: "Una pacient de 47 anys, recentment separada després de dues dècades de convivència, em va explicar que el primer dissabte va cuinar per a dos per pura inèrcia. Va mirar el segon plat servit, sense destinatari, i se li van omplir els ulls.",
+      },
+      {
+        type: "paragraph",
+        text: "No plorava pel seu ex. Plorava pel costum.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això, a aquest nivell tan domèstic, és on fa mal de veritat l'estrena. Quants dels teus gestos de casa eren, en realitat, gestos de dos? El cos també en pren nota: punxades d'alerta amb qualsevol soroll nou, tele encesa per adormir-se, sopar sense gana davant la pantalla. Si necessites soroll de fons fins i tot per dormir, ja vam tractar la por al silenci en el seu propi article.",
+      },
+      {
+        type: "heading",
+        text: "Les primeres setmanes: eufòria, baixada i diumenges",
+      },
+      {
+        type: "paragraph",
+        text: "Al començament, la novetat enganya. Les primeres setmanes hi ha adrenalina: caixes, decisions, fotos a una amiga, fins i tot una satisfacció estranya de manar tu a la tele. Després, cap a la tercera o la quarta setmana, arriba la baixada. La casa ja està muntada, l'agenda segueix igual i, tanmateix, els diumenges a la tarda comencen a durar tres hores més que abans.",
+      },
+      {
+        type: "paragraph",
+        text: "Els diumenges al vespre són, amb diferència, l'hora més dura d'aquesta estrena; de fet, a consulta ho repeteix tanta gent que gairebé és un tòpic. Si el fenomen et sona d'altres hiverns, també tens l'article del diumenge a la tarda per entendre'l millor. Ara bé, la baixada té data de caducitat si no l'alimentes. Normalment passa quan la casa comença a tenir els teus ritmes: compra petita, sopar calent, hora fixa d'apagar.",
+      },
+      {
+        type: "paragraph",
+        text: "I una cosa que gairebé ningú no diu en veu alta: a molta gent, a més, viure en solitari els escau. Un home de 55 em deia que el que més li agradava era esmorzar sense donar explicacions. Alleujament. Ordre. Silenci triat. La teva nova vida et permet res d'això? Escoltar aquesta resposta també és informació valuosa, no un problema a corregir.",
+      },
+      {
+        type: "heading",
+        text: "Estar sol i sentir-se sol: dues coses diferents",
+      },
+      {
+        type: "paragraph",
+        text: "La psicologia fa dècades que distingeix dues experiències que el llenguatge de cada dia barreja. Estar sol és un fet de calendari: una persona, una casa. Sentir-se sol és una gana concreta de vincle: per exemple, algú a qui explicar-li el dia, algú la presència del qual no hagis de justificar. A vegades, pots estar sol sense sentir-te sol; també et pots sentir sol en un llit compartit. De fet, passa més del que admetem.",
+      },
+      {
+        type: "paragraph",
+        text: "La cultura explica aquesta estrena en dos tons igual de falsos: o és un fracàs que s'ha de dissimular o és una superpotència d'autoconeixement que cau per art de màgia. La meva experiència a consulta, en canvi, és més avorrida: conviure amb tu mateix és una habilitat que s'aprèn, amb alts i baixos, igual que s'aprèn a conduir de nit. Ningú no neix sabent fer-se companyia.",
+      },
+      {
+        type: "paragraph",
+        text: "Et sembla exagerat? Recorda, per exemple, la teva primera setmana: una tarda sencera sense pronunciar ni una sola paraula en veu alta.",
+      },
+      {
+        type: "paragraph",
+        text: "La solitud de fons, la que no s'arregla amb plans, mereix el seu propi espai; de fet, ja en vam parlar en tractar la solitud a l'edat adulta.",
+      },
+      {
+        type: "heading",
+        text: "Els entrebancs del primer any",
+      },
+      {
+        type: "paragraph",
+        text: "L'entrebanc més comú és omplir l'agenda fins dalt. Sopars, gimnàs, plans infinitus: qualsevol cosa abans que un vespre buit. Ara bé, quan la casa només serveix per dormir, no s'aprèn a habitar-la; només s'aprèn a evitar-la. El senyal d'alarma no és tenir vida social, és clar. És no aguantar una tarda sense plans sense un pessic de pànic.",
+      },
+      {
+        type: "paragraph",
+        text: "El segon entrebanc, en canvi, són les pantalles. La tele al dinar, el mòbil al sofà, un podcast mentre fregues. Ben usades, són companyia; mal usades, anestèsia. La diferència es mesura amb una pregunta incòmoda: si ho apagues tot, queda res de tu allà o només queda soroll?",
+      },
+      {
+        type: "paragraph",
+        text: "Finalment, el tercer és més callat: deixar la casa en provisional. El quadre sense penjar, l'habitació de més sense fer servir, la llista de «ja ho arreglaré quan vingui gent». De fet, una casa que espera visites és una casa que no es decideix a ser teva. Penjar aquell quadre, amb perdó de la senzillesa, és una declaració.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: la casa en solitari",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És normal que la meva pròpia casa em faci aprensió de nit?",
+            answer:
+              "Sí, i és el més habitual de l'estrena. L'alerta davant sorolls nous és un residu normal d'anys de convivència; a més, dormir acompanyat regula més del que sembla. Normalment baixa sola en poques setmanes. Si, en canvi, en lloc de baixar creix, o altera la son durant mesos, convé consultar-ho.",
+          },
+          {
+            question: "Viure sol empitjora l'ansietat?",
+            answer:
+              "Depèn, en aquest sentit, del que en facis, de l'estructura. Els horaris i els àpats de veritat protegeixen força. El moviment, també. En canvi, l'aïllament amb rumiació nocturna és un còctel dolent per a l'ansietat; en aquest cas, val més consultar abans que s'instal·li.",
+          },
+          {
+            question: "Quant triga la casa a sentir-se meva?",
+            answer:
+              "Mesos, no setmanes. Normalment, entre el tercer i el sisè apareix alguna cosa semblant al repòs: saps on és tot i la casa respon. Els rituals petits, a més, acceleren el procés: la primera compra gran, el primer sopar formal, la primera invitació.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "El primer sopar sense testimonis",
+      },
+      {
+        type: "paragraph",
+        text: "Una acció concreta per a aquesta setmana: sopar complet, taula parada, zero pantalles. Que sigui, també, alguna cosa que t'agradi de debò, no una solució de nevera. Sembla petit; és gran. El primer cop que gaudeixes de la teva pròpia taula, la casa deixa de ser un tràmit. Esdevé un lloc.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions, centre de psicologia de Barcelona, fem psicoteràpia amb adults i parelles, amb psicòlegs col·legiats, en sessió presencial o en línia. Així doncs, si aquesta estrena en solitari et pesa més del que esperaves, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Acompanyar-te en aquest aprenentatge també forma part de la nostra feina.",
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/aguantar-pareja-hasta-enero", label: "«Aguantar la parella fins al gener», l'article" },
+          { url: "/blog/miedo-al-silencio", label: "«La por al silenci», l'article" },
+          { url: "/blog/soledad-edad-adulta-sentirse-solo", label: "«Sentir-se sol a l'edat adulta», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Entre la última caja deshecha y la primera cena de verdad hay un momento en que el silencio de la casa se vuelve audible. Vivir solo por primera vez a los 40 suele llegar después de una separación, de un duelo o de una casa que se queda grande de golpe. En la consulta de Barcelona, por ejemplo, lo veo cada año: normalmente, personas competentes, con la vida resuelta, sentadas en un piso nuevo sin saber qué hacer con las horas. La pregunta de la primera noche no es logística. Es otra: ¿quién soy yo cuando nadie me ve?",
+      },
+      {
+        type: "paragraph",
+        text: "Conviene decirlo pronto: la incomodidad de los primeros meses no significa, sin embargo, que te hayas equivocado. De hecho, más de una de cada cuatro casas de Cataluña ya es unipersonal, según Idescat, y la cifra sube año tras año. Ahora bien, que algo sea común no lo hace cómodo. Este artículo va de eso: de lo que ocurre por dentro cuando te estrenas en solitario, de lo que ayuda de verdad y también de lo que no conviene confundir con un problema.",
+      },
+      {
+        type: "heading",
+        text: "Vivir solo por primera vez: un cambio con nombre de mudanza",
+      },
+      {
+        type: "paragraph",
+        text: "A veces, lo primero que se pierde no es la compañía: es la coreografía. Quién abría las persianas, quién recordaba los cubos de basura, quién ponía música al entrar. La casa funcionaba como un dúo repartido en rutinas invisibles. De pronto, todas las decisiones vuelven a una sola persona: qué comer, a qué hora apagar, si hoy toca lavadora. Nadie te avisa de ese agotamiento pequeño. Además, decidirlo todo cansa.",
+      },
+      {
+        type: "paragraph",
+        text: "Una paciente de 47 años, recién separada tras dos décadas de convivencia, me contó que el primer sábado cocinó para dos por pura inercia. Miró el segundo plato servido, sin destinatario, y se le llenaron los ojos.",
+      },
+      {
+        type: "paragraph",
+        text: "No lloraba por su ex. Lloraba por la costumbre.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso, a ese nivel tan doméstico, es donde duele de verdad el estreno. ¿Cuántos de tus gestos de casa eran, en realidad, gestos de dos? El cuerpo también toma nota: alfilerazos de alerta con cualquier ruido nuevo, tele encendida para dormir, cena sin hambre frente a la pantalla. Si necesitas ruido de fondo hasta para dormir, ya tratamos el miedo al silencio en su propio artículo.",
+      },
+      {
+        type: "heading",
+        text: "Las primeras semanas: euforia, bajón y domingos",
+      },
+      {
+        type: "paragraph",
+        text: "Al principio, la novedad engaña. Las primeras semanas hay adrenalina: cajas, decisiones, fotos a una amiga, hasta una satisfacción rara de tener el mando de la tele. Después, hacia la tercera o la cuarta semana, llega el bajón. La casa ya está montada, la agenda sigue igual y, sin embargo, las tardes de domingo empiezan a durar tres horas más que antes.",
+      },
+      {
+        type: "paragraph",
+        text: "Los domingos al atardecer son, con diferencia, la hora más dura de este estreno; de hecho, en consulta lo repite tanta gente que casi es un cliché. Si el fenómeno te suena de otros inviernos, también tienes el artículo del domingo por la tarde para entenderlo mejor. Ahora bien, el bajón tiene fecha de caducidad si no lo alimentas. Normalmente pasa cuando la casa empieza a tener tus ritmos: compra pequeña, cena caliente, hora fija de apagar.",
+      },
+      {
+        type: "paragraph",
+        text: "Y una cosa que casi nadie dice en voz alta: a mucha gente, además, vivir en solitario le sienta bien. Un hombre de 55 me contaba que lo que más le gustaba era desayunar sin dar explicaciones. Alivio. Orden. Silencio elegido. ¿Tu nueva vida te permite algo de eso? Escuchar esa respuesta también es información valiosa, no un problema a corregir.",
+      },
+      {
+        type: "heading",
+        text: "Estar solo y sentirse solo: dos cosas distintas",
+      },
+      {
+        type: "paragraph",
+        text: "La psicología lleva décadas distinguiendo dos experiencias que el lenguaje cotidiano mezcla. Estar solo es un hecho de calendario: una persona, una casa. Sentirse solo es un hambre concreta de vínculo: por ejemplo, alguien a quien contarle el día, alguien cuya presencia no tengas que justificar. A veces, puedes estar solo sin sentirte solo; también puedes sentirte solo en una cama compartida. De hecho, pasa más de lo que admitimos.",
+      },
+      {
+        type: "paragraph",
+        text: "La cultura cuenta este estreno en dos tonos igual de falsos: o es un fracaso que hay que disimular o es una superpotencia de autoconocimiento que cae por arte de magia. Mi experiencia en consulta, en cambio, es más aburrida: convivir contigo mismo es una habilidad que se aprende, con semanas y con baches, igual que se aprende a conducir de noche. Nadie nace sabiendo hacerse compañía.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Te suena a exageración? Recuerda, por ejemplo, tu primera semana: una tarde entera sin pronunciar una sola palabra en voz alta.",
+      },
+      {
+        type: "paragraph",
+        text: "La soledad de fondo, la que no se arregla con planes, merece su propio espacio; de hecho, ya la tratamos al hablar de sentirse solo en la edad adulta.",
+      },
+      {
+        type: "heading",
+        text: "Los tropiezos del primer año",
+      },
+      {
+        type: "paragraph",
+        text: "El tropiezo más común es llenar la agenda hasta arriba. Cenas, gimnasio, planes infinitos: cualquier cosa antes que una noche vacía. Ahora bien, cuando la casa solo se usa para dormir, no se aprende a habitarla; solo se aprende a evitarla. La señal de alarma no es tener vida social, claro. Es no aguantar una tarde sin planes sin un pellizco de pánico.",
+      },
+      {
+        type: "paragraph",
+        text: "El segundo tropiezo, en cambio, son las pantallas. La tele en la comida, el móvil en el sofá, un podcast mientras friegas. Bien usadas, son compañía; mal usadas, anestesia. La diferencia se mide con una pregunta incómoda: si lo apagas todo, ¿queda algo de ti ahí o solo queda ruido?",
+      },
+      {
+        type: "paragraph",
+        text: "Finalmente, el tercero es más callado: dejar la casa en provisional. El cuadro sin colgar, la habitación de más sin usar, la lista de «ya lo arreglaré cuando venga gente». De hecho, una casa que espera visitas es una casa que no se decide a ser tuya. Colgar ese cuadro, con perdón de la sencillez, es una declaración.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: la casa de uno",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es normal que mi propia casa me dé aprensión de noche?",
+            answer:
+              "Sí, y es lo más habitual del estreno. La alerta ante ruidos nuevos es un residuo normal de años de convivencia; además, dormir acompañado regula más de lo que creemos. Normalmente baja sola en pocas semanas. Si, en cambio, en lugar de bajar crece, o altera el sueño durante meses, conviene consultarlo.",
+          },
+          {
+            question: "¿Vivir solo empeora la ansiedad?",
+            answer:
+              "Depende, en este sentido, de lo que hagas con la estructura. Los horarios y las comidas de verdad protegen bastante. El movimiento también. En cambio, el aislamiento con rumiación nocturna es un mal cóctel para la ansiedad; en ese caso, mejor consultar antes de que se instale.",
+          },
+          {
+            question: "¿Cuánto tarda la casa en sentirse mía?",
+            answer:
+              "Meses, no semanas. Normalmente, entre el tercero y el sexto aparece algo parecido al asiento: sabes dónde está todo y la casa responde. Los rituales pequeños, además, aceleran el proceso: la primera compra grande, la primera cena formal, la primera invitación.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "La primera cena sin testigos",
+      },
+      {
+        type: "paragraph",
+        text: "Una acción concreta para esta semana: cena completa, mesa puesta, cero pantallas. Que sea, además, algo que de verdad te guste, no una solución de nevera. Parece pequeño; es grande. La primera vez que disfrutas de tu propia mesa, la casa deja de ser un trámite. Se vuelve un sitio.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, hacemos psicoterapia con adultos y parejas, con psicólogos colegiados, en sesión presencial u online. Así pues, si este estreno en solitario te pesa más de lo que esperabas, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Acompañarte en ese aprendizaje también es parte de nuestro trabajo.",
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/aguantar-pareja-hasta-enero", label: "«Aguantar la pareja hasta enero», el artículo" },
+          { url: "/blog/miedo-al-silencio", label: "«El miedo al silencio», el artículo" },
+          { url: "/blog/soledad-edad-adulta-sentirse-solo", label: "«Sentirse solo en la edad adulta», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

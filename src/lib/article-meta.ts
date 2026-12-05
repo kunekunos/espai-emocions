@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "vivir-solo-por-primera-vez-edad-adulta",
+    "categoryCA": "Canvis vitals",
+    "categoryES": "Cambios vitales",
+    "titleCA": "Viure sol per primera vegada als 40: la casa en silenci",
+    "titleES": "Vivir solo por primera vez a los 40: la casa en silencio",
+    "excerptCA": "Viure sol per primera vegada als 40 arriba amb mudança, silenci i una cadira buida. Què passa per dins, què ajuda de veritat i quan convé consultar.",
+    "excerptES": "Vivir solo por primera vez a los 40 llega con mudanza, silencio y una silla vacía. Qué ocurre por dentro, qué ayuda de verdad y cuándo conviene consultar.",
+    "datePublished": "2026-12-05"
+  },
+
+  {
     "slug": "aguantar-pareja-hasta-enero",
     "categoryCA": "Teràpia de parella",
     "categoryES": "Terapia de pareja",
