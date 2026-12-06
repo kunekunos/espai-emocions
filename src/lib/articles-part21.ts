@@ -1214,4 +1214,308 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 5. amistad-entre-hombres (Relacions, 2026-12-06)
+  // --------------------------------------------------------------------------
+  {
+    slug: "amistad-entre-hombres",
+    categoryCA: "Relacions",
+    categoryES: "Relaciones",
+    titleCA: "L'amistat entre homes: per què es queda a mitges",
+    titleES: "La amistad entre hombres: por qué se queda a medias",
+    excerptCA:
+      "L'amistat entre homes aguanta dècades sense acabar de profunditzar. Per què es queda a mitges, què hi pesa l'herència i com fer-li lloc de debò.",
+    excerptES:
+      "La amistad entre hombres aguanta décadas sin apenas profundizar. Por qué se queda a medias, qué pesa la herencia y cómo darle espacio de verdad.",
+    datePublished: "2026-12-06",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "«Als homes els costa parlar». La frase es repeteix amb to de sentència, com si el caràcter masculí vingués de sèrie sense el paquet d'idioma. A la consulta de Barcelona, però, he après a desconfiar-ne. L'amistat entre homes té un altre problema, menys fotogènic i més manejable: els homes parlen; el que aquesta amistat gairebé no té són llocs on fer-ho. I aquesta falta, amb els anys, cobra interessos.",
+      },
+      {
+        type: "paragraph",
+        text: "Convé dir-ho d'entrada: aquest article discuteix el tòpic per una raó pràctica. Si el problema fos el caràcter, no hi hauria res a fer: podríem plegar. Si el problema és l'estructura, en canvi, hi ha feina possible. La pregunta útil, doncs, no és per què els homes no es confessen. És què necessita l'amistat entre homes per tenir espai de veritat.",
+      },
+      {
+        type: "paragraph",
+        text: "Comencem pel mite.",
+      },
+      {
+        type: "heading",
+        text: "L'amistat entre homes: el mite dels que no parlen",
+      },
+      {
+        type: "paragraph",
+        text: "El mite diu això: dos homes no saben passar una tarda plegats sense posar un partit de migcamp. La realitat que veig cada setmana, però, és una altra. Arriben a consulta sense vocabulari per al que senten, sí. I al cap de sis setmanes expliquen el pare que tenen, la por de no donar l'altura, el dol que no van plorar mai. La capacitat hi era. Ningú no l'havia posada a prova.",
+      },
+      {
+        type: "paragraph",
+        text: "El que sí que sento gairebé cada setmana, normalment amb una punta de vergonya, és una pregunta: «I a qui li explico jo això?». No vol dir que no tinguin amics: en tenen, i sovint de tota la vida. Vol dir que la seva amistat no contempla aquella conversa. Fer-la seria, per a molts, trencar un codi tàcit: si em veuen així, què pensaran de mi.",
+      },
+      {
+        type: "paragraph",
+        text: "Perquè els homes també s'expliquen coses, de fet. Grosses, de vegades. Ho fan de passada: entre mitja i mitja, sortint del partit, canviant de tema de seguida. La confiança hi és. El que falta és el marc que la deixi continuar.",
+      },
+      {
+        type: "paragraph",
+        text: "El mite, a més, confon dues coses que convé separar: parlar i tenir amb qui. Parlar és una capacitat que es manté. Tenir amb qui és una estructura que es desmunta. I les estructures, a diferència del caràcter, es poden reparar.",
+      },
+      {
+        type: "paragraph",
+        text: "Et sona, aquest codi? No ets l'únic que el firma sense llegir-lo.",
+      },
+      {
+        type: "heading",
+        text: "On es va aprendre aquesta manera d'estimar-se",
+      },
+      {
+        type: "paragraph",
+        text: "De fet, molta gent no ha vist mai dos homes mantenir una conversa de debò. Pensa en els amics del teu pare: compartien sobremesa i partida; de les seves pors, en canvi, res o gairebé res. El model d'amistat entre homes que vas heretar era generós en plans i pobre en paraules.",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta, quan ho pregunto, molts pacients recorden un únic gest del pare amb el seu millor amic. Una visita a l'hospital sense dir gaire res. Un cotxe a les tres de la matinada. Un silenci assegut a la cuina. Aquests gestos també són amor entre homes, és clar. Però no ensenyen a dir-lo.",
+      },
+      {
+        type: "paragraph",
+        text: "Així doncs, la majoria d'homes de quaranta anys fa dècades que practica una amistat de plans perquè és l'única que ha vist fer. No és culpa teva: és herència. Ara bé, la responsabilitat de revisar-la, sí que és teva. La pregunta és senzilla: què vas veure fer al teu pare amb els seus amics?",
+      },
+      {
+        type: "heading",
+        text: "Com es manté una amistat masculina (i com es desgasta)",
+      },
+      {
+        type: "paragraph",
+        text: "L'amistat entre homes funciona anys amb un model de manteniment basat en els plans: el partit dels dijous, la partida de cartes, la ruta, la moto. El pla fa d'estructura i, de fet, rutlla: no cal parlar de res important perquè ja esteu junts. Mentre la vida té energia de sobres, el sistema aguanta sense esquerdes.",
+      },
+      {
+        type: "paragraph",
+        text: "El problema arriba amb la maduresa, quan el calendari s'espessa: la feina, els fills, els pares que envelleixen, la parella que també necessita. Els plans es tornen cars i les trobades passen de setmanals a anuals. Ningú no decideix res. L'amistat, senzillament, es dilueix.",
+      },
+      {
+        type: "paragraph",
+        text: "Un pacient, per exemple, em va portar el calendari a sessió: el grup de tota la vida, que abans quedava cada setmana, ocupava ja dues tardes l'any. «I encara sort», em va dir. La xifra sola no diu res; de fet, amb dues tardes ben aprofitades podria bastar. El problema, doncs, és què hi cap a dins.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí convé una distinció que pesa: tenir plans no és el mateix que tenir persones de confiança. Un home pot quedar cada setmana i no tenir ningú a qui trucar a les dues de la matinada. De fet, és la combinació que més veig a consulta: agenda plena i xarxa buida. Fes-te la pregunta incòmoda: d'aquesta gent, a qui truques un divendres que tot fa figa?",
+      },
+      {
+        type: "paragraph",
+        text: "I si la resposta és la teva parella, no hi passis per alt: l'article sobre quan la parella és la teva única amistat parla exactament d'aquesta trampa.",
+      },
+      {
+        type: "heading",
+        text: "Parlar del que pesa no és un do: és una estructura",
+      },
+      {
+        type: "paragraph",
+        text: "A consulta passa cada setmana una cosa que desmenteix el mite. L'home que assegura no saber parlar de si mateix, després d'un mes explica coses que no ha dit mai en veu alta. Què ha canviat? Cap miracle: algú fa preguntes, hi ha una hora reservada, el que es diu queda tancat i no hi ha públic. La conversa profunda no va de valentia. Va de condicions.",
+      },
+      {
+        type: "paragraph",
+        text: "I aquí la meva postura, contra el manual de tòpics: els homes no necessiten aprendre a «compartir» com qui aprèn una lliçó. Necessiten que la conversa tingui lloc en condicions: una pregunta de debò, temps sense presses i ningú que arregli res. Això no és teràpia. És educació bàsica del vincle.",
+      },
+      {
+        type: "paragraph",
+        text: "El que espanta, a més, no és la profunditat: és el moment estrany. Molts homes temen convertir la cervesa en consulta, com si obrir un tema real demanés un ritual. Tanmateix, la profunditat no exigeix cerimònia. Demana una pregunta honesta i una resposta escoltada sense consells. Prova-ho: l'estranyesa dura dos minuts; la trobada queda.",
+      },
+      {
+        type: "paragraph",
+        text: "A més, dues referències per si et venen de gust. L'article sobre fer amics d'adult va de la part que falta quan no en tens; el de si és normal que un home vagi al psicòleg, de la vergonya de demanar ajuda. De fet, es llegeixen bé seguits.",
+      },
+      {
+        type: "heading",
+        text: "Com l'amistat entre homes es queda a mitges sense que ningú la trenqui",
+      },
+      {
+        type: "paragraph",
+        text: "Les amistats masculines poques vegades moren de cop. Moren d'aplaçament: el «ens hem de veure» que no es data mai, el grup amb acudits però sense conversa, la cena anual. Ningú no ha dit res dolent. Tothom ha dit molt poc. Al capdavall, una amistat no es perd el dia que deixes de parlar: es perd els anys que ningú no marca la distància.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha, a més, un detall que gairebé ningú no comenta: l'espera simètrica. Un pensa que l'altre va molt ocupat; l'altre espera la trucada per no molestar. La trucada no arriba mai perquè tots dos han decidit no ser una càrrega. El resultat: una amistat entre homes que s'aguanta per inèrcia, dos amics que fa mesos que no parlen de res que compti.",
+      },
+      {
+        type: "paragraph",
+        text: "El desembre, amb les sobretaules llargues, funciona a més com una revisió anual. Us asieu, us voleu i, en arribar els postres, t'adones que porteu tres anys sense explicar-vos res de veritat. El malestar posterior és conegut: els vull, però no els veig. No és traïció, és inèrcia. Ara bé, la inèrcia també és una decisió: la de no decidir.",
+      },
+      {
+        type: "paragraph",
+        text: "El cost real, però, no es veu fins que arriba la crisi: una separació, un acomiadament, un dol. Aleshores es descobreix l'estat de la xarxa: buida justament quan caldria plena. Per això insisteixo a reparar-la abans: la maduresa arriba amb crisis incloses i, si no hi ha ningú a l'altre costat del telèfon, la crisi es converteix en aïllament.",
+      },
+      {
+        type: "paragraph",
+        text: "Quines de les teves amistats sobreviurien a un divendres dels dolents?",
+      },
+      {
+        type: "heading",
+        text: "Una pregunta abans que els postres",
+      },
+      {
+        type: "paragraph",
+        text: "L'acció concreta d'aquesta setmana no demana confessions. Tria un amic dels de sempre, el primer que et vingui, i fes-li una pregunta de debò: «Com ho portes, tu, de veritat?». Després, escolta: sense arreglar, sense comparar, sense canviar de tema. Un minut sencer d'escolta val més que tres sobretaules de futbol.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions, centre de psicologia de Barcelona, acompanyem adults i parelles; som psicòlegs col·legiats i atenem en sessió presencial o en línia. Si aquesta lectura t'ha tocat una part que no visitaves gaire, potser el pas següent encara no és parlar-ne amb els amics. Demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. A vegades, abans de dir les coses a taula, cal practicar-les en una de segura. Perquè l'amistat entre homes també s'aguanta de converses.",
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hacer-amigos-adulto", label: "«Fer amics d'adult», l'article" },
+          { url: "/blog/tu-pareja-tu-unica-amistad", label: "«Quan la parella és la teva única amistat», l'article" },
+          { url: "/blog/hombres-psicologo-normal", label: "«És normal que un home vagi al psicòleg?», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "«A los hombres les cuesta hablar». La frase se repite con tono de sentencia, como si el carácter masculino viniera de serie sin el paquete de idioma. En la consulta de Barcelona, sin embargo, he aprendido a desconfiar de ella. La amistad entre hombres tiene otro problema, menos fotogénico y más manejable: los hombres hablan; lo que esa amistad casi no tiene son lugares donde hacerlo. Y esa falta, con los años, cobra intereses.",
+      },
+      {
+        type: "paragraph",
+        text: "Conviene decirlo pronto: este artículo discute el tópico por una razón práctica. Si el problema fuera el carácter, no habría nada que hacer: podríamos irnos a casa. Si el problema es la estructura, en cambio, hay trabajo posible. La pregunta útil, por tanto, no es por qué los hombres no se confiesan. Es qué necesita la amistad entre hombres para tener espacio de verdad.",
+      },
+      {
+        type: "paragraph",
+        text: "Empecemos por el mito.",
+      },
+      {
+        type: "heading",
+        text: "La amistad entre hombres: el mito de los que no hablan",
+      },
+      {
+        type: "paragraph",
+        text: "El mito dice esto: dos hombres no saben pasar una tarde juntos sin poner un partido de por medio. La realidad que veo cada semana, sin embargo, es otra. Llegan a consulta sin vocabulario para lo que sienten, sí. Y al cabo de seis semanas explican el padre que tienen, el miedo de no dar la altura, el duelo que nunca lloraron. La capacidad estaba. Nadie la había puesto a prueba.",
+      },
+      {
+        type: "paragraph",
+        text: "Lo que sí oigo casi cada semana, normalmente con una punta de vergüenza, es una pregunta: «¿Y a quién le cuento yo esto?». No significa que no tengan amigos: tienen, a menudo, de toda la vida. Significa que esa amistad no contempla aquella conversación. Hacerla sería, para muchos, romper un código tácito: si me ven así, qué pensarán de mí.",
+      },
+      {
+        type: "paragraph",
+        text: "Porque los hombres también se cuentan cosas, de hecho. Grandes, a veces. Lo hacen de pasada: entre copa y copa, saliendo del partido, cambiando de tema enseguida. La confianza está. Lo que falta es el marco que la deje seguir.",
+      },
+      {
+        type: "paragraph",
+        text: "El mito, además, confunde dos cosas que conviene separar: hablar y tener con quién. Hablar es una capacidad que se mantiene. Tener con quién es una estructura que se desmonta. Y las estructuras, a diferencia del carácter, se pueden reparar.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Te suena ese código? No eres el único que lo firma sin leerlo.",
+      },
+      {
+        type: "heading",
+        text: "Dónde se aprendió esta manera de quererse",
+      },
+      {
+        type: "paragraph",
+        text: "De hecho, mucha gente no ha visto nunca a dos hombres sostener una conversación de verdad. Piensa en los amigos de tu padre: compartían sobremesa y partida; de sus miedos, en cambio, nada o casi nada. El modelo de amistad entre hombres que heredaste era generoso en planes y pobre en palabras.",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta, cuando lo pregunto, muchos pacientes recuerdan un único gesto de su padre con su mejor amigo. Una visita al hospital sin decir gran cosa. Un coche a las tres de la madrugada. Un silencio sentado en la cocina. Esos gestos también son amor entre hombres, claro. Pero no enseñan a decirlo.",
+      },
+      {
+        type: "paragraph",
+        text: "Así pues, la mayoría de hombres de cuarenta años lleva décadas practicando una amistad de planes porque es la única que ha visto hacer. No es culpa tuya: es herencia. Ahora bien, la responsabilidad de revisarla sí que es tuya. La pregunta es sencilla: ¿qué viste hacer a tu padre con sus amigos?",
+      },
+      {
+        type: "heading",
+        text: "Cómo se mantiene una amistad masculina (y cómo se desgasta)",
+      },
+      {
+        type: "paragraph",
+        text: "La amistad entre hombres funciona años con un modelo de mantenimiento basado en planes: el partido de los jueves, la partida de cartas, la ruta, la moto. El plan hace de estructura y, de hecho, funciona: no hace falta hablar de nada importante porque ya estáis juntos. Mientras la vida tiene energía de sobra, el sistema aguanta sin grietas.",
+      },
+      {
+        type: "paragraph",
+        text: "El problema llega con la madurez, cuando el calendario se espesa: el trabajo, los hijos, los padres que envejecen, la pareja que también necesita. Los planes se vuelven caros y las quedadas pasan de semanales a anuales. Nadie decide nada. La amistad, simplemente, se diluye.",
+      },
+      {
+        type: "paragraph",
+        text: "Un paciente, por ejemplo, me trajo el calendario a consulta: el grupo de toda la vida, que antes quedaba cada semana, ocupaba ya dos tardes al año. «Y menos mal», me dijo. La cifra sola no dice nada; de hecho, con dos tardes bien aprovechadas podría bastar. El problema, por tanto, es qué cabe dentro.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí conviene una distinción que pesa: tener planes no es lo mismo que tener personas de confianza. Un hombre puede quedar cada semana y no tener a quién llamar a las dos de la madrugada. De hecho, es la combinación que más veo en consulta: agenda llena y red vacía. Hazte la pregunta incómoda: de toda esa gente, ¿a quién llamas un viernes en que todo hace aguas?",
+      },
+      {
+        type: "paragraph",
+        text: "Y si la respuesta es tu pareja, no lo pases por alto: el artículo sobre cuando tu pareja es tu única amistad habla justo de esa trampa.",
+      },
+      {
+        type: "heading",
+        text: "Hablar de lo que pesa no es un don: es una estructura",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta pasa cada semana algo que desmiente el mito. El hombre que asegura no saber hablar de sí mismo, al cabo de un mes cuenta cosas que nunca ha dicho en voz alta. ¿Qué ha cambiado? Ningún milagro: alguien pregunta, hay una hora reservada, lo que se dice queda cerrado y no hay público. La conversación profunda no va de valentía. Va de condiciones.",
+      },
+      {
+        type: "paragraph",
+        text: "Y aquí mi postura, contra el manual de tópicos: los hombres no necesitan aprender a «compartir» como quien aprende una lección. Necesitan que la conversación ocurra en condiciones: una pregunta de verdad, tiempo sin prisas y nadie que arregle nada. Eso no es terapia. Es educación básica del vínculo.",
+      },
+      {
+        type: "paragraph",
+        text: "Lo que asusta, además, no es la profundidad: es el momento raro. Muchos temen convertir la cerveza en consulta, como si abrir un tema real pidiera un ritual. Ahora bien, la profundidad no exige ceremonia. Pide una pregunta honesta y una respuesta escuchada sin consejos. Pruébalo: lo raro dura dos minutos; lo dicho queda.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, dos referencias por si te vienen bien. El artículo sobre hacer amigos de adulto va de la parte que falta cuando no los tienes; el de si es normal que un hombre vaya al psicólogo, de la vergüenza de pedir ayuda. De hecho, se leen bien seguidos.",
+      },
+      {
+        type: "heading",
+        text: "Cómo la amistad entre hombres se queda a medias sin que nadie la rompa",
+      },
+      {
+        type: "paragraph",
+        text: "Las amistades masculinas pocas veces mueren de golpe. Mueren de aplazamiento: el «tenemos que vernos» que nunca se fecha, el grupo con chistes pero sin conversación, la cena anual. Nadie ha dicho nada malo. Todo el mundo ha dicho muy poco. Al final, una amistad no se pierde el día que dejas de hablar: se pierde los años en que nadie marca la distancia.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay, además, un detalle que casi nadie comenta: la espera simétrica. Uno piensa que el otro va muy ocupado; el otro espera la llamada para no molestar. La llamada no llega nunca porque los dos han decidido no ser una carga. El resultado: una amistad entre hombres que se mantiene por inercia, dos amigos que llevan meses sin hablar de nada que cuente.",
+      },
+      {
+        type: "paragraph",
+        text: "Diciembre, con sus sobremesas largas, funciona además como una revisión anual. Os sentáis, os queréis y, al llegar los postres, descubres que lleváis tres años sin contaros nada de verdad. El malestar posterior es conocido: los quiero, pero no los veo. No es traición, es inercia. Ahora bien, la inercia también es una decisión: la de no decidir.",
+      },
+      {
+        type: "paragraph",
+        text: "El coste real, sin embargo, no se ve hasta que llega la crisis: una separación, un despido, un duelo. Entonces se descubre el estado de la red: vacía justo cuando haría falta llena. Por eso insisto en repararla antes: la madurez llega con crisis incluidas y, si no hay nadie al otro lado del teléfono, la crisis se convierte en aislamiento.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Cuáles de tus amistades sobrevivirían a un viernes de los malos?",
+      },
+      {
+        type: "heading",
+        text: "Una pregunta antes de los postres",
+      },
+      {
+        type: "paragraph",
+        text: "La acción concreta de esta semana no pide confesiones. Elige un amigo de los de siempre, el primero que te venga, y hazle una pregunta de verdad: «¿Cómo lo llevas tú, de verdad?». Después, escucha: sin arreglar, sin comparar, sin cambiar de tema. Un minuto entero de escucha vale más que tres sobremesas de fútbol.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, acompañamos a adultos y parejas; somos psicólogos colegiados y atendemos en sesión presencial u online. Si esta lectura te ha tocado una parte que no visitabas mucho, quizá el paso siguiente todavía no sea hablarlo con los amigos. Pide una primera visita desde la página de contacto o escríbenos por WhatsApp. A veces, antes de decir las cosas en la mesa, conviene practicarlas en una segura. Porque la amistad entre hombres también se sostiene de conversaciones.",
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hacer-amigos-adulto", label: "«Hacer amigos de adulto», el artículo" },
+          { url: "/blog/tu-pareja-tu-unica-amistad", label: "«Cuando tu pareja es tu única amistad», el artículo" },
+          { url: "/blog/hombres-psicologo-normal", label: "«¿Es normal que un hombre vaya al psicólogo?», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

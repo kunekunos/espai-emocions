@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "amistad-entre-hombres",
+    "categoryCA": "Relacions",
+    "categoryES": "Relaciones",
+    "titleCA": "L'amistat entre homes: per què es queda a mitges",
+    "titleES": "La amistad entre hombres: por qué se queda a medias",
+    "excerptCA": "L'amistat entre homes aguanta dècades sense acabar de profunditzar. Per què es queda a mitges, què hi pesa l'herència i com fer-li lloc de debò.",
+    "excerptES": "La amistad entre hombres aguanta décadas sin apenas profundizar. Por qué se queda a medias, qué pesa la herencia y cómo darle espacio de verdad.",
+    "datePublished": "2026-12-06"
+  },
+
+  {
     "slug": "vivir-solo-por-primera-vez-edad-adulta",
     "categoryCA": "Canvis vitals",
     "categoryES": "Cambios vitales",
