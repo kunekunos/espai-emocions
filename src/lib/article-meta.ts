@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "necesidad-de-tener-razon",
+    "categoryCA": "Identitat",
+    "categoryES": "Identidad",
+    "titleCA": "La necessitat de tenir raó: què defensa de veritat",
+    "titleES": "La necesidad de tener razón: qué defiende de verdad",
+    "excerptCA": "La necessitat de tenir raó defensa una cosa més que un argument: defensa qui ets. Què hi ha a sota, per què costa soltar-la i com treballar-la.",
+    "excerptES": "La necesidad de tener razón defiende algo más que un argumento: defiende quién eres. Qué hay debajo, por qué cuesta soltarla y cómo se trabaja.",
+    "datePublished": "2026-12-07"
+  },
+
+  {
     "slug": "amistad-entre-hombres",
     "categoryCA": "Relacions",
     "categoryES": "Relaciones",

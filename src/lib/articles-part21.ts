@@ -1518,4 +1518,304 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 6. necesidad-de-tener-razon (Identitat, 2026-12-07)
+  // --------------------------------------------------------------------------
+  {
+    slug: "necesidad-de-tener-razon",
+    categoryCA: "Identitat",
+    categoryES: "Identidad",
+    titleCA: "La necessitat de tenir raó: què defensa de veritat",
+    titleES: "La necesidad de tener razón: qué defiende de verdad",
+    excerptCA:
+      "La necessitat de tenir raó defensa una cosa més que un argument: defensa qui ets. Què hi ha a sota, per què costa soltar-la i com treballar-la.",
+    excerptES:
+      "La necesidad de tener razón defiende algo más que un argumento: defiende quién eres. Qué hay debajo, por qué cuesta soltarla y cómo se trabaja.",
+    datePublished: "2026-12-07",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "«Sí, però escolta el calendari: el dia que ell proposa és impossible». M'ho va dir amb el to serè dels que porten tota la setmana assajant la resposta. Parlàvem d'una discussió de parella que durava tres setmanes per una qüestió de dates, menor, de les que no deixen rastre enlloc. Vaig deixar passar un silenci i li vaig fer la pregunta de sempre: «I què hi guanyes, si guanyes?». Va emmudir. La necessitat de tenir raó fa precisament això. Omple la sala de soroll per no respondre la pregunta del fons.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquest article va d'aquella pregunta. Va de per què alguns adults no es poden permetre perdre una discussió, encara que el tema sigui mínim, i de què hi ha a sota d'aquesta urgència. No és un article per perdre criteri; de fet, el criteri és una de les coses que més aprecio en un pacient. Va, en canvi, de distingir la raó que pensa de la raó que s'aferra, i de per què la segona cansa tant.",
+      },
+      {
+        type: "paragraph",
+        text: "Comencem pel mig.",
+      },
+      {
+        type: "heading",
+        text: "Què defensa de veritat la necessitat de tenir raó",
+      },
+      {
+        type: "paragraph",
+        text: "La necessitat de tenir raó és l'impuls de sostenir el propi criteri fins que algú el reconeix. Tots l'hem sentit, és clar; el problema comença quan guanyar deixa de ser puntual i es converteix en condició per estar tranquil. La importància d'aquest detall és gran, perquè quan passa el tema de la discussió ja no importa: el que importa és la posició. A partir d'aquí, la persona no defensa una idea; defensa un lloc des d'on existir.",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta de psicologia de Barcelona ho veig amb una regularitat que em sorprèn. Persones competents, escolta fina, generoses, que en tocar certs temes es converteixen en advocats del propi cas. No volen fer mal. Volen una cosa més antiga: que algú digui «tens raó». Fins que arriba aquesta frase, el cos no baixa de l'alerta. Un cop arriba, el descans dura poc; ja no alimenta.",
+      },
+      {
+        type: "paragraph",
+        text: "I aquí el detall que ho il·lumina. La persona que necessita tenir raó no busca la veritat: busca seguretat. Guanyar una discussió se sent com recuperar el control d'un tros de món, i hi ha històries on aquell tros va ser, literalment, l'únic lloc on respirar. Pregunta-t'ho tu, davant de l'última discussió que vas guanyar: què et va quedar de veritat a les mans?",
+      },
+      {
+        type: "heading",
+        text: "On es va aprendre a defensar-se amb raons",
+      },
+      {
+        type: "paragraph",
+        text: "Cap adult arriba a la teràpia amb aquesta necessitat per gust. Normalment hi ha una història a sota, i sol tenir aquesta forma: en aquella casa, l'única manera de ser escoltat era guanyar. Qui tenia raó tenia veu; qui es rendia desapareixia de la conversa. Per a un nen, ser escoltat no és un luxe: és oxigen. El teorema que la criatura aprèn dura després decennis: si no tinc raó, no tinc lloc.",
+      },
+      {
+        type: "paragraph",
+        text: "N'hi ha una segona via, més silenciosa. Alguns pacients van créixer en cases on mai no es discutia de debò; el desacord es guardava al calaix i, amb els anys, podreïa la relació per dins. Aquests adults van aprendre que el conflicte directe trenca coses, i la raó els va servir d'armadura: si el meu argument és prou sòlid, no em cal cedir ni enfrontar-me. Així doncs, la raó, aquí, no és arrogància. És la més fina de les evitacions.",
+      },
+      {
+        type: "paragraph",
+        text: "En tots dos casos, la conclusió clínica coincideix. La necessitat de tenir raó és una defensa que va funcionar: va protegir la veu o la identitat, quan no hi havia altra eina. Ara bé, les armadures que ens van salvar de joves, de grans, o les sostenim o ens sostenen. I sostenir-les cada dia cansa.",
+      },
+      {
+        type: "heading",
+        text: "El preu que paga la relació quan la raó mana",
+      },
+      {
+        type: "paragraph",
+        text: "A la parella, el comptador és implacable. Cada discussió guanyada apunta una mica més de silenci: l'altre calla abans, explica menys, deixa de portar temes. Fa uns mesos, una pacient ho va resumir amb una frase que encara repeteixo a consulta: «Jo ja no li discuteixo res; simplement he deixat d'explicar-li coses». Portaven anys de raons acumulades i, en canvi, cada vegada menys conversa.",
+      },
+      {
+        type: "paragraph",
+        text: "Perquè el que l'altre escolta, quan insisteixes, no és el teu argument. És un missatge més brut: «això no es toca, i tu tampoc». Potser no és el que vols dir; és el que arriba. De fet, la majoria de discussions de parella no es perden per falta d'arguments. Es perden perquè un dels dos necessita guanyar-les, i l'altre va deixant de presentar-se. Si el que reconeixes és el tema repetit, llegeix després l'article sobre discutir sempre pel mateix; el d'avui va del que hi portes quan hi entres.",
+      },
+      {
+        type: "paragraph",
+        text: "I després hi ha el terreny festiu, en plena temporada aquestes setmanes. La taula llarga de desembre és el gimnàs de màxima intensitat: política, futbol, l'educació dels fills dels altres. Tothom opina i ningú no cedeix; tu surts del dinar victoriós i amb un buit difús que no saps anomenar. Et sona, aquest cansament de guanyador?",
+      },
+      {
+        type: "paragraph",
+        text: "Em van fer fa poc, a la consulta, la pregunta que ho tanca tot: «I si la raó la tinc? Com la deixo anar?». Bona pregunta. Mereix una resposta neta. Deixar anar la raó no és donar-la a l'altre. És deixar de necessitar-la.",
+      },
+      {
+        type: "heading",
+        text: "Tenir raó, tenir vincle: què es tria de debò",
+      },
+      {
+        type: "paragraph",
+        text: "El manual de tòpics ofereix una pregunta trampa: «prefereixes tenir raó o ser feliç?». A mi em sembla mal plantejada, perquè obliga a triar entre el teu criteri i la teva relació com si fossin rivals de sempre. La meva postura és una altra. La maduresa no consisteix a renunciar al criteri; consisteix a saber quan defensar-lo i quan aguantar-lo en silenci, esperant que el temps treballi per tu.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha raons que s'han de dir en veu alta: un límit que importi, un valor que et vegin sostenir. N'hi ha d'altres, en canvi, que no demanen tribuna; demanen temps. La distinció, doncs, no va de raó contra felicitat: va de seguretat. Necessites que l'altre et doni la raó per estar tranquil, o pots estar-ho sense el premi? Si la segona opció et sembla impossible, allà hi ha feina feta de temps.",
+      },
+      {
+        type: "paragraph",
+        text: "Perquè el vincle té una lògica diferent de la del jutjat. A la relació no hi ha acta ni sentència; hi ha dues persones fent-se lloc a còps de paciència. En aquesta lògica, guanyar és una victòria amb un peu fora. Un senyal pràctic per reconèixer-ho: després de guanyar, et quedes sol a la cuina. Tota la raó, i ningú amb qui celebrar-la. Al final, la raó sola no escalfa.",
+      },
+      {
+        type: "heading",
+        text: "Com es treballa la necessitat de tenir raó a la consulta",
+      },
+      {
+        type: "paragraph",
+        text: "A la teràpia no et traiem el criteri; seria absurd i, a més, contraproduent. El que fem és més senzill i més lent. Primer, notar: quin senyal fa el teu cos just abans d'insistir? Després, posar nom: quina part de tu s'activa allà, i de què et protegeix? I finalment, provar en situació real què passa quan no remates. Res d'això és filosofia. És feina concreta, sessió rere sessió.",
+      },
+      {
+        type: "paragraph",
+        text: "Et poso un exemple recent. Un pacient acostumat a dirigir equips va aprendre a detectar el seu senyal: una escalfor a la cara que arribava mig segon abans que la interrupció. Amb allò a la mà, la pregunta de sessió va canviar de direcció: quan et pugen aquesta escalfor, què creus que passa si calles? Després de tres intents en va sortir la resposta: «que el que jo digui no comptarà». Vam passar mesos treballant aquesta frase, no pas les seves discussions.",
+      },
+      {
+        type: "paragraph",
+        text: "Cap consell de taula fa aquesta feina. Els consells donen tècnica, i la tècnica s'evapora a la primera sobretaula de desembre. En canvi, quan la identitat descansa en més d'un suport, la discussió torna a ser el que era: una conversa entre dues persones que es poden equivocar. Al capdavall, hi ha un món sencer entre la seguretat apresa i la construïda.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: la necessitat de tenir raó",
+      },
+      {
+        type: "heading",
+        text: "Una pregunta en comptes d'una frase",
+      },
+      {
+        type: "paragraph",
+        text: "L'acció d'aquestes festes, si te la vols emportar, és aquesta. Tria una sobretaula de les que venen i, quan et pugi l'empenta de rematar l'argument, fes una pregunta en comptes d'una frase: «per què et pesa tant, això, a tu?». Després escolta la resposta sense preparar rèplica. No perds la raó. La deixes en pausa. Fixa't què fa el cos mentre calles, perquè en aquella escalfor tens el mapa del que fa temps que no mires.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions, centre de psicologia de Barcelona, acompanyem adults i parelles; som psicòlegs col·legiats i atenem en sessió presencial o en línia. Així doncs, si portes anys guanyant discussions que et deixen buit, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Treballar la necessitat de tenir raó no és perdre: és recuperar el lloc que la raó et roba cada dia.",
+      },
+
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És dolent voler tenir raó?",
+            answer: "No, i convé dir-ho fort. Tenir criteri i defensar-lo forma part de la salut adulta: al voltant dels límits i dels valors, la raó té veu. El malestar arriba en un altre punt, més endins: quan no et pots permetre perdre. Si guanyar és l'única sortida acceptable, la raó ja no pensa; s'aferra.",
+          },
+          {
+            question: "Com sé si m'ha crescut massa?",
+            answer: "Hi ha dues senyals clàssiques. La primera: surts de les discussions guanyant. Arribes a casa cansat, en canvi, amb un regust agre. La segona: continues insistint quan l'altre ja s'ha retirat, com si la retirada fos una ofensa. Si totes dues et sonen, la teva raó fa feina d'una altra cosa.",
+          },
+          {
+            question: "Es pot treballar amb teràpia?",
+            answer: "Sí, amb bons resultats. La feina no va de cedir ni d'aguantar-se com qui aguanta la respiració; va d'entendre què defensa la teva raó i oferir-li un lloc més ampli. Quan la identitat descansa en altres suports, les discussions deixen de ser judicis; tornen a ser converses.",
+          },
+        ],
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/discutir-siempre-por-lo-mismo", label: "«Discutir sempre pel mateix», l'article" },
+          { url: "/blog/pareja-como-espejo-lo-que-no-queremos-ver", label: "«La parella com a mirall», l'article" },
+          { url: "/blog/identidad-edad-adulta-no-reconoces", label: "«Quan ja no et reconeixes», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "«Sí, pero mira el calendario: el día que él propone es imposible». Me lo dijo con el tono sereno de quien lleva toda la semana ensayando la respuesta. Hablábamos de una discusión de pareja que duraba tres semanas por una cuestión de fechas, menor, de las que no dejan rastro en ninguna parte. Dejé pasar un silencio y le hice la pregunta de siempre: «¿Y qué ganas, si ganas?». Se quedó mudo. La necesidad de tener razón hace justo eso. Llena la sala de ruido para no responder la pregunta de fondo.",
+      },
+      {
+        type: "paragraph",
+        text: "Este artículo va de aquella pregunta. Va de por qué algunos adultos no pueden permitirse perder una discusión aunque el tema sea mínimo, y de qué hay debajo de esa urgencia. No es un artículo para perder criterio; de hecho, el criterio es una de las cosas que más aprecio en un paciente. Va, en cambio, de distinguir la razón que piensa de la razón que se aferra, y de por qué la segunda cansa tanto.",
+      },
+      {
+        type: "paragraph",
+        text: "Empecemos por el medio.",
+      },
+      {
+        type: "heading",
+        text: "Qué defiende de verdad la necesidad de tener razón",
+      },
+      {
+        type: "paragraph",
+        text: "La necesidad de tener razón es el impulso de sostener el propio criterio hasta que alguien lo reconoce. Todos lo hemos sentido, claro; el problema empieza cuando ganar deja de ser puntual y se convierte en condición para estar tranquilo. La importancia de este detalle es grande, porque cuando pasa el tema de la discusión ya no importa: lo que importa es la posición. A partir de ahí, la persona ya no defiende una idea; defiende un lugar desde el que existir.",
+      },
+      {
+        type: "paragraph",
+        text: "En la consulta de psicología de Barcelona lo veo con una regularidad que me sorprende. Personas competentes, de escucha fina, generosas, que al tocar ciertos temas se convierten en abogados del caso propio. No quieren hacer daño. Quieren algo más antiguo: que alguien diga «tienes razón». Hasta que llega esa frase, el cuerpo no baja de la alerta. Una vez llega, en cambio, el descanso dura poco; ya no alimenta.",
+      },
+      {
+        type: "paragraph",
+        text: "Y aquí el detalle que lo ilumina. La persona que necesita tener razón no busca la verdad: busca seguridad. Ganar una discusión se siente como recuperar el control de un trozo de mundo, y hay historias donde ese trozo fue, literalmente, el único lugar donde respirar. Pregúntatelo tú, delante de la última discusión que ganaste: ¿qué te quedó de verdad en las manos?",
+      },
+      {
+        type: "heading",
+        text: "Dónde se aprendió a defenderse con razones",
+      },
+      {
+        type: "paragraph",
+        text: "Ningún adulto llega a la consulta con esta necesidad por gusto. Normalmente hay una historia debajo, y suele tener esta forma: en aquella casa, la única manera de ser escuchado era ganar. Quien tenía razón tenía voz; quien se rendía desaparecía de la conversación. Para un niño, ser escuchado no es un lujo: es oxígeno. El teorema que la criatura aprende dura después décadas: si no tengo razón, no tengo sitio.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una segunda vía, más silenciosa. Algunos pacientes crecieron en casas donde nunca se discutía de verdad; el desacuerdo se guardaba en el cajón y, con los años, pudría la relación por dentro. Esos adultos aprendieron que el conflicto directo rompe cosas, y la razón les sirvió de armadura: si mi argumento es suficientemente sólido, no me toca ceder ni enfrentarme. Así pues, la razón, aquí, no es arrogancia. Es la más fina de las evitaciones.",
+      },
+      {
+        type: "paragraph",
+        text: "En ambos casos, la conclusión clínica coincide. La necesidad de tener razón es una defensa que funcionó: protegió la voz o la identidad, cuando no había otra herramienta. Ahora bien, las armaduras que nos salvaron de jóvenes, de mayores, o las sostenemos o nos sostienen. Y sostenerlas cada día cansa.",
+      },
+      {
+        type: "heading",
+        text: "El precio que paga la relación cuando la razón manda",
+      },
+      {
+        type: "paragraph",
+        text: "En la pareja, el contador es implacable. Cada discusión ganada anota un poco más de silencio: el otro calla antes, cuenta menos, deja de traer temas. Hace unos meses, una paciente lo resumió con una frase que todavía repito en consulta: «Yo ya no le discuto nada; simplemente he dejado de contarle cosas». Acumulaban años de razones y, en cambio, cada vez menos conversación.",
+      },
+      {
+        type: "paragraph",
+        text: "Porque lo que el otro escucha, cuando insistes, no es tu argumento. Es un mensaje más sucio: «esto no se toca, y tú tampoco». Quizá no es lo que quieres decir; es lo que llega. De hecho, la mayoría de discusiones de pareja no se pierden por falta de argumentos. Se pierden porque uno de los dos necesita ganarlas, y el otro va dejando de presentarse. Si lo que reconoces es el tema repetido, lee después el artículo sobre discutir siempre por lo mismo; el de hoy va de lo que llevas cuando entras.",
+      },
+      {
+        type: "paragraph",
+        text: "Y después está el terreno festivo, en plena temporada estas semanas. La mesa larga de diciembre es el gimnasio de máxima intensidad: política, fútbol, la educación de los hijos de los demás. Todo el mundo opina y nadie cede; tú sales de la comida victorioso y con un vacío difuso que no sabes nombrar. ¿Te suena ese cansancio de ganador?",
+      },
+      {
+        type: "paragraph",
+        text: "Me hicieron hace poco, en la consulta, la pregunta que lo cierra todo: «¿Y si la razón la tengo? ¿Cómo la suelto?». Buena pregunta. Merece una respuesta limpia. Soltar la razón no es dársela al otro. Es dejar de necesitarla.",
+      },
+      {
+        type: "heading",
+        text: "Tener razón, tener vínculo: qué se elige de verdad",
+      },
+      {
+        type: "paragraph",
+        text: "El manual de tópicos ofrece una pregunta trampa: «¿prefieres tener razón o ser feliz?». A mí me parece mal planteada, porque obliga a elegir entre tu criterio y tu relación como si fueran rivales de siempre. Mi postura es otra. La madurez no consiste en renunciar al criterio; consiste en saber cuándo defenderlo y cuándo aguantarlo en silencio, esperando que el tiempo trabaje para ti.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay razones que hay que decirlas en voz alta: un límite que importe, un valor que te vean sostener. Hay otras, en cambio, que no piden tribuna; piden tiempo. La distinción, por tanto, no va de razón contra felicidad: va de seguridad. ¿Necesitas que el otro te dé la razón para estar tranquilo, o puedes estarlo sin el premio? Si la segunda opción te parece imposible, ahí hay trabajo hecho de tiempo.",
+      },
+      {
+        type: "paragraph",
+        text: "Porque el vínculo tiene una lógica distinta a la del juzgado. En la relación no hay acta ni sentencia; hay dos personas haciéndose sitio a golpes de paciencia. En esa lógica, ganar es una victoria con un pie fuera. Una señal práctica para reconocerlo: después de ganar, te quedas solo en la cocina. Toda la razón, y nadie con quien celebrarla. Al final, la razón sola no abriga.",
+      },
+      {
+        type: "heading",
+        text: "Cómo se trabaja la necesidad de tener razón en consulta",
+      },
+      {
+        type: "paragraph",
+        text: "En la terapia no te quitamos el criterio; sería absurdo y, además, contraproducente. Lo que hacemos es más sencillo y más lento. Primero, notar: qué señal hace tu cuerpo justo antes de insistir. Después, poner nombre: qué parte tuya se activa ahí, y de qué te protege. Y al final, probar en situación real qué pasa cuando no rematas. Nada de esto es filosofía. Es trabajo concreto, sesión tras sesión.",
+      },
+      {
+        type: "paragraph",
+        text: "Te pongo un ejemplo reciente. Un paciente acostumbrado a dirigir equipos aprendió a detectar su señal: un calor en la cara que llegaba medio segundo antes que la interrupción. Con eso en la mano, la pregunta de sesión cambió de dirección: cuando te sube ese calor, ¿qué crees que pasa si callas? Después de tres intentos salió la respuesta: «que lo que yo diga no contará». Pasamos meses trabajando esa frase, no sus discusiones.",
+      },
+      {
+        type: "paragraph",
+        text: "Ningún consejo de mesa hace este trabajo. Los consejos dan técnica, y la técnica se evapora en la primera sobremesa de diciembre. En cambio, cuando la identidad descansa en más de un soporte, la discusión vuelve a ser lo que era: una conversación entre dos personas que pueden equivocarse. Al final, hay un mundo entero entre la seguridad aprendida y la construida.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: la necesidad de tener razón",
+      },
+      {
+        type: "heading",
+        text: "Una pregunta en lugar de una frase",
+      },
+      {
+        type: "paragraph",
+        text: "La acción de estas fiestas, si te la quieres llevar, es esta. Elige una sobremesa de las que vienen y, cuando te suba el impulso de rematar el argumento, haz una pregunta en lugar de una frase: «¿por qué te pesa tanto esto, a ti?». Después escucha la respuesta sin preparar réplica. No pierdes la razón. La dejas en pausa. Fíjate en qué hace tu cuerpo mientras callas, porque en ese calor tienes el mapa de lo que llevas tiempo sin mirar.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, acompañamos a adultos y parejas; somos psicólogos colegiados y atendemos en sesión presencial u online. Así pues, si llevas años ganando discusiones que te dejan vacío, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Trabajar la necesidad de tener razón no es perder: es recuperar el sitio que la razón te roba cada día.",
+      },
+
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es malo querer tener razón?",
+            answer: "No, y conviene decirlo alto. Tener criterio y defenderlo forma parte de la salud adulta: alrededor de los límites y de los valores, la razón tiene voz. El malestar llega en otro punto, más adentro: cuando no puedes permitirte perder. Si ganar es la única salida aceptable, la razón ya no piensa; se aferra.",
+          },
+          {
+            question: "¿Cómo sé si me ha crecido demasiado?",
+            answer: "Hay dos señales clásicas. La primera: sales de las discusiones ganando. Llegas a casa cansado, en cambio, con un regusto agrio. La segunda: sigues insistiendo cuando el otro ya se ha retirado, como si la retirada fuera una ofensa. Si ambas te suenan, tu razón trabaja para otra cosa.",
+          },
+          {
+            question: "¿Se puede trabajar en terapia?",
+            answer: "Sí, con buenos resultados. El trabajo no va de ceder ni de aguantarse como quien aguanta la respiración; va de entender qué defiende tu razón y ofrecerle un sitio más amplio. Cuando la identidad descansa en otros soportes, las discusiones dejan de ser juicios; vuelven a ser conversaciones.",
+          },
+        ],
+      },
+
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/discutir-siempre-por-lo-mismo", label: "«Discutir siempre por lo mismo», el artículo" },
+          { url: "/blog/pareja-como-espejo-lo-que-no-queremos-ver", label: "«La pareja como espejo», el artículo" },
+          { url: "/blog/identidad-edad-adulta-no-reconoces", label: "«Cuando ya no te reconoces», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
