@@ -1818,4 +1818,285 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 7. cartas-que-no-se-envian (Com funciona la teràpia, 2026-12-08)
+  // --------------------------------------------------------------------------
+  {
+    slug: "cartas-que-no-se-envian",
+    categoryCA: "Com funciona la teràpia",
+    categoryES: "Cómo funciona la terapia",
+    titleCA: "Les cartes que no s'envien: per a què serveixen",
+    titleES: "Las cartas que no se envían: para qué sirven de verdad",
+    excerptCA:
+      "Les cartes que no s'envien serveixen per dir el que ja no té destinatari. Per què funcionen a la teràpia, què s'hi escriu i quan convé la consulta.",
+    excerptES:
+      "Las cartas que no se envían sirven para decir lo que ya no tiene destinatario. Por qué funcionan en terapia, qué se escribe y cuándo conviene consultar.",
+    datePublished: "2026-12-08",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Al desembre tothom escriu cartes. Els nens, als Reis; les botigues, als seus clients. A la consulta, en canvi, en veig arribar d'altres: cartes que no s'envien. La primera que vaig veure la guardava una pacient dins d'un llibre de poesia, plegada en quatre. L'havia escrita al seu pare, mort dos anys abans. «Això també es pot fer?», em va preguntar quan la va treure. Fa dècades que ho fem, li vaig contestar. Però entenia la pregunta: ningú t'explica on va el que ja no té destinatari.",
+      },
+      {
+        type: "paragraph",
+        text: "Escriure una carta que no s'enviarà és una de les eines més velles de la psicoteràpia. Va venir de la teràpia gestalt i avui gairebé cap enfocament la menysprea. De fet, la seva lògica és simple i, alhora, incòmoda: la carta no la necessita qui la rep. La necessites tu. Hi ha alguna cosa que et va quedar sense dir? Pensa-hi un moment abans de continuar.",
+      },
+      {
+        type: "heading",
+        text: "Què és una carta que no s'envia",
+      },
+      {
+        type: "paragraph",
+        text: "Una carta que no s'envia és un text adreçat a una persona concreta, amb la decisió presa que aquesta persona no la llegirà mai. No és un diari, perquè té un destinatari al davant; tampoc és un esborrany de missatge, perquè no busca resposta. La importància rau en aquest destinatari imaginat: començar amb «estimat pare» canvia el que et permets escriure. De fet, la conversa interna s'ordena d'una altra manera quan hi ha un tu al davant, encara que aquest tu ja no visqui o no et vulgui veure.",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, cal una precisió: escriure-la no és cap truc de desfogament. La carta funciona com una conversa de veritat, amb direcció, amb context i, moltes vegades, amb ràbia que no trobava lloc. Per exemple, hi ha pacients que feia anys que no podien visitar un cementiri i, després d'escriure, hi van tornar. I tanmateix, jo no diria que la carta els ha curat de res. Els ha donat una porta on només hi havia paret.",
+      },
+      {
+        type: "heading",
+        text: "Per a què s'escriu: el que ja no té cap altre lloc",
+      },
+      {
+        type: "paragraph",
+        text: "Els motius que veig a consulta es repeteixen. Dols amb paraules pendents: el pare que va morir entre setmana i la filla que no va arribar a temps. Ruptures tancades per missatge que van deixar una conversa a mig aire. També cartes a qui segueix viu: la mare amb qui ja no es parla, el germà que va triar una altra vida. De fet, en tots els casos el mecanisme és el mateix. Hi ha alguna cosa dita a mitges que es va quedar governant la casa.",
+      },
+      {
+        type: "paragraph",
+        text: "Torno a la pacient del llibre de poesia perquè el seu cas ho explica bé. Va escriure la carta en tres tardes. Al principi sortien frases d'aniversari. Després va arribar la ràbia, la que no havia soltat mai, i llavors va plorar com no havia plorat al funeral. Aquella tarda va començar una altra fase del dol.",
+      },
+      {
+        type: "paragraph",
+        text: "Al capdavall, la carta es va quedar al mateix calaix. Ningú no la llegirà mai. I tanmateix, des de llavors pot parlar del seu pare sense que se li tanqui la gola. Et sona aquest nus, amb algú?",
+      },
+      {
+        type: "paragraph",
+        text: "Si el que se t'ha quedat encallat ve de les dates de desembre, llegeix també el que vaig escriure sobre el dol en dates assenyalades; les cartes i les festes es creuen més del que sembla.",
+      },
+      {
+        type: "heading",
+        text: "Com s'usa a la consulta",
+      },
+      {
+        type: "paragraph",
+        text: "T'explico com ho faig, perquè els detalls importen. Proposo escriure una carta que no s'enviarà quan el procés s'encalla en el no dit, no com a feina per a tothom. La demano a mà, sempre. El teclat va massa de pressa per al que ha de sortir. Sense termini, perquè les coses serioses no tenen hora. I sense rellegir-la el mateix dia, que és quan fa més mal.",
+      },
+      {
+        type: "paragraph",
+        text: "A vegades, a la sessió, es llegeix en veu alta, amb la cadira buida al davant. Aquell dia el despatx es fa petit, i no per l'espai. En canvi, altres vegades la carta no funciona i la persona l'abandona a mitges. També és informació: ens diu on no és el dol. La meva postura, després de tants anys de veure'n, és prudent amb les fórmules: la carta no és cap tècnica màgica. És un lloc on posar alguna cosa que no cap al cap.",
+      },
+      {
+        type: "paragraph",
+        text: "La pregunta que més sento, després que algú n'escriu una, és sempre la mateixa: «I si un dia l'hi vull donar?».",
+      },
+      {
+        type: "heading",
+        text: "I si un dia la vols enviar",
+      },
+      {
+        type: "paragraph",
+        text: "La meva resposta té dues parts. La primera: l'objectiu mai no era enviar-la. Si un dia decideixes fer-ho, la decisió és teva i està bé; ara bé, convé saber que la carta ja va fer la seva feina quan la vas escriure. La segona: si el destinatari és viu, enviar canvia el terreny. Escriure és un diàleg amb tu. Enviar, en canvi, és obrir un diàleg amb una altra persona que no va demanar aquell text i que pot respondre malament. Per això, abans de trametre res a algú viu, quasi sempre recomano pensar-hi amb calma, amb algú de confiança o a consulta.",
+      },
+      {
+        type: "paragraph",
+        text: "Per exemple, enviar en calent és el que més mal fa. He vist cartes escrites amb dignitat convertir-se en missatges de les tres de la matinada, amb molt mal final. En canvi, amb temps, algunes cartes sí que es converteixen en converses reals, i en això el vincle millora. Quin dels dos camins és el teu? Encara no ho sap ningú, ni tu. I és legítim.",
+      },
+      {
+        type: "heading",
+        text: "Quan una carta no basta",
+      },
+      {
+        type: "paragraph",
+        text: "Sigues honest amb el resultat. Si després d'escriure continues igual que abans, no passa res: una carta no és una teràpia, és una eina. Ara bé, hi ha senyals que convé no ignorar: el tema torna cada nit, el dol porta mesos congelat al mateix punt, o la lletra surt però el malestar s'instal·la. Per tant, en aquests casos la carta sola no arriba. També passa a l'inrevés, de fet: hi ha persones que no aconsegueixen escriure ni una línia perquè a sota hi ha massa. Les dues situacions mereixen un lloc on treballar-les amb calma.",
+      },
+      {
+        type: "heading",
+        text: "Una carta per a aquest desembre",
+      },
+      {
+        type: "paragraph",
+        text: "Et proposo una cosa senzilla, ja que som a la temporada de les cartes. Tria una persona amb qui tinguis res pendent. Escriu-li aquesta setmana a mà i sense data; que no vagi enlloc. Si t'embussa, comença amb «això no t'ho donaré mai, però necessito dir-ho». L'endemà, rellegeix-la. Decideix després si mereix una altra cosa; normalment, no. I si en escriure-la notes que a sota d'aquella frase hi ha un país sencer, ja saps on som.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions, centre de psicologia de Barcelona, acompanyem adults i parelles; som psicòlegs col·legiats i atenem en sessió presencial o online. Així doncs, si tens una carta a mitges o un dol que no acaba d'arrencar, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Escriure a qui no pot llegir és una manera seriosa de cuidar el que sents.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: les cartes que no s'envien",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És el mateix que un diari?",
+            answer: "No, i la diferència és tècnica. Un diari és un flux per a tu mateix, sense destinatari, que s'escriu amb el temps. Una carta té un «estimat algú» al davant i, per tant, un to: s'escriu com si la persona anés a llegir-la. Aquest destinatari imaginat és el que ordena el text i, de fet, el que fa que funcioni.",
+          },
+          {
+            question: "A qui es pot escriure?",
+            answer: "A qualsevol persona que ocupi un lloc a la teva història: un pare mort, una exparella, un amic de qui t'has allunyat; fins i tot tu als vint anys. També a qui et va fer mal. Això sí: quan hi ha abús o violència pel mig, millor treballar-ho acompanyat a consulta que en soledat, perquè escriure pot remoure més del que sosté.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: quan convé la consulta",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "La carta substitueix la teràpia?",
+            answer: "No. És una eina dins d'un procés i, a vegades, un empenta suficient per a una conversa pendent. Ara bé, si el tema torna setmanes després, si l'insomni no cedeix o si la relació amb aquella persona segueix congelada, la consulta és el lloc amb més recursos.",
+          },
+          {
+            question: "I si escric i em trobo pitjor?",
+            answer: "De fet, és freqüent al principi: t'acabes d'acostar al que evitaves. Normalment, aquell malestar baixa en un o dos dies i deixa una mica de calma. Si en canvi s'instal·la, es torna rumiació o et dura setmanes, convé consultar-ho. Una eina no s'ha de cobrar més del que dóna.",
+          },
+        ],
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/duelo-fechas-senhalades", label: "«El dol en dates assenyalades», l'article" },
+          { url: "/blog/hablar-del-pasado-en-terapia", label: "«Parlar del passat a la teràpia», l'article" },
+          { url: "/blog/el-peso-de-un-secreto", label: "«El pes d'un secret», l'article" },
+          { url: "/psicologo-barcelona", label: "Psòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "En diciembre todo el mundo escribe cartas. Los niños, a los Reyes; las tiendas, a sus clientes. A mi consulta, en cambio, llegan otras: cartas que no se envían. La primera que vi la guardaba una paciente dentro de un libro de poesía, doblada en cuatro. La había escrito a su padre, muerto dos años antes. «¿Esto también se puede hacer?», me preguntó al sacarla. Llevamos décadas haciéndolo, le contesté. Pero entendí la pregunta: nadie te explica dónde va lo que ya no tiene destinatario.",
+      },
+      {
+        type: "paragraph",
+        text: "Escribir una carta que no se enviará es una de las herramientas más viejas de la psicoterapia. Vino de la terapia gestalt y hoy casi ningún enfoque la desprecia. De hecho, su lógica es simple y a la vez incómoda: la carta no la necesita quien la recibe. La necesitas tú. ¿Hay algo que te quedó sin decir? Piénsalo un momento antes de continuar.",
+      },
+      {
+        type: "heading",
+        text: "Qué es una carta que no se envía",
+      },
+      {
+        type: "paragraph",
+        text: "Una carta que no se envía es un texto dirigido a una persona concreta, con la decisión previa de que esa persona no lo leerá nunca. No es un diario, porque tiene un destinatario enfrente; tampoco es un borrador de mensaje, porque no busca respuesta. La importancia está en ese destinatario imaginado: empezar con «querido padre» cambia lo que te permites escribir. De hecho, la conversación interna se ordena de otra manera cuando hay un tú delante, aunque ese tú ya no viva o no quiera verte.",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, conviene una precisión: escribirla no es un truco de desahogo. La carta funciona como una conversación de verdad, con dirección, con contexto y, muchas veces, con rabia que no encontraba sitio. Por ejemplo, hay pacientes que llevaban años sin poder visitar un cementerio y, después de escribir, volvieron. Sin embargo, yo no diría que la carta los curó de nada. Les dio una puerta donde solo había pared.",
+      },
+      {
+        type: "heading",
+        text: "Para qué se escribe: lo que ya no tiene otro sitio",
+      },
+      {
+        type: "paragraph",
+        text: "Los motivos que veo en consulta se repiten. Duelos con palabras pendientes: el padre que murió entre semana y la hija que no llegó a tiempo. Rupturas cerradas por mensaje que dejaron una conversación colgada. También cartas a quien sigue vivo: la madre con la que ya no se habla, el hermano que eligió otra vida. En todos los casos, el mecanismo es el mismo. Hay algo dicho a medias que se quedó gobernando la casa.",
+      },
+      {
+        type: "paragraph",
+        text: "Vuelvo a la paciente del libro de poesía porque su caso lo enseña bien. Escribió su carta en tres tardes, con altibajos. Al principio salían frases de cumpleaños. Después llegó la bronca, la que no le soltó nunca, y entonces lloró como no había llorado en el funeral. Aquella tarde empezó otra fase del duelo.",
+      },
+      {
+        type: "paragraph",
+        text: "Al final, la carta se quedó en el mismo cajón. Nadie la leerá jamás. Y sin embargo, desde entonces puede hablar de su padre sin que se le cierre la garganta. ¿Te suena ese nudo con alguien?",
+      },
+      {
+        type: "paragraph",
+        text: "Si lo que se te quedó atascado viene de las fechas de diciembre, lee también lo que escribí sobre el duelo en fechas señaladas; las cartas y las fiestas se cruzan más de lo que parece.",
+      },
+      {
+        type: "heading",
+        text: "Cómo se usa en consulta",
+      },
+      {
+        type: "paragraph",
+        text: "Te cuento cómo lo hago, porque los detalles importan. Propongo escribir una carta que no se enviará cuando el proceso se atasca en lo no dicho, no como tarea para todo el mundo. La pido a mano, siempre: el teclado va demasiado rápido para lo que va a salir. Sin plazo, porque las cosas serias no tienen hora. Y sin releerla el mismo día, que es cuando duele más.",
+      },
+      {
+        type: "paragraph",
+        text: "A veces, en sesión, se lee en voz alta, con la silla vacía delante. Ese día el despacho se queda pequeño, y no por el espacio. Otras veces la carta no funciona y la persona la abandona a mitad. También es información: nos dice dónde no está el duelo. Mi postura, después de años de verlas, es prudente con las fórmulas: la carta no es una técnica mágica. Es un sitio donde poner algo que no cabe en la cabeza.",
+      },
+      {
+        type: "paragraph",
+        text: "La pregunta que más oigo, después de que alguien escribe una, es siempre la misma: «¿Y si un día se la quiero dar?».",
+      },
+      {
+        type: "heading",
+        text: "¿Y si un día quieres enviarla?",
+      },
+      {
+        type: "paragraph",
+        text: "Mi respuesta tiene dos partes. La primera: el objetivo nunca fue enviarla. Si un día decides hacerlo, la decisión es tuya y está bien; ahora bien, conviene saber que la carta ya hizo su trabajo cuando la escribiste. La segunda: si el destinatario está vivo, enviar cambia el terreno. Escribir es un diálogo contigo; enviar es abrir un diálogo con otra persona que no pidió ese texto y que puede responder mal. Por eso, antes de mandar nada a alguien vivo, casi siempre recomiendo pensarlo con calma, con alguien de confianza o en consulta.",
+      },
+      {
+        type: "paragraph",
+        text: "Por ejemplo, enviar en caliente es lo que más daño hace. He visto cartas escritas con dignidad convertirse en mensajes de las tres de la madrugada, con muy mal final. En cambio, con tiempo, algunas cartas sí se convierten en conversaciones reales, y en eso el vínculo mejora. ¿Cuál de los dos caminos es el tuyo? Todavía no lo sabe nadie, ni tú. Y es legítimo.",
+      },
+      {
+        type: "heading",
+        text: "Cuándo una carta no basta",
+      },
+      {
+        type: "paragraph",
+        text: "Sé honesto con el resultado. Si después de escribir sigues igual que antes, no pasa nada: una carta no es una terapia, es una herramienta. Ahora bien, hay señales que conviene no ignorar: el tema reaparece cada noche, el duelo lleva meses congelado en el mismo punto, o la letra sale pero el malestar se instala. Por tanto, en esos casos la carta sola no llega. También pasa al revés, de hecho: hay personas que no consiguen escribir ni una línea porque hay demasiado debajo. Ambas situaciones merecen un lugar donde trabajarlas con calma.",
+      },
+      {
+        type: "heading",
+        text: "Una carta para este diciembre",
+      },
+      {
+        type: "paragraph",
+        text: "Te propongo algo sencillo, ya que estamos en la temporada de las cartas. Elige a una persona con la que tengas algo pendiente. Escríbele esta semana a mano y sin fecha; que no vaya a ninguna parte. Si te bloquea, empieza con «esto no te lo voy a dar nunca, pero necesito decirlo». Al día siguiente, reléela. Decide después si merece otra cosa; normalmente, no. Y si al escribirla notas que debajo de esa frase hay un país entero, ya sabes dónde estamos.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions, centro de psicología de Barcelona, acompañamos a adultos y parejas; somos psicólogos colegiados y atendemos en sesión presencial u online. Así pues, si tienes una carta a medias o un duelo que no termina de arrancar, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Escribir a quien no puede leer es una forma seria de cuidar lo que sientes.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: las cartas que no se envían",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es lo mismo que un diario?",
+            answer: "No, y la diferencia es técnica. Un diario es un flujo para ti mismo, sin destinatario, que se escribe a lo largo del tiempo. Una carta tiene un «querido alguien» delante y, por tanto, un tono: se escribe como si la persona fuera a leerla. Ese destinatario imaginado es el que ordena el texto y, de hecho, el que hace que funcione.",
+          },
+          {
+            question: "¿A quién se puede escribir?",
+            answer: "A cualquiera que ocupe un sitio en tu historia: un padre muerto, una expareja, un amigo del que te alejaste; hasta tú a los veinte. También a quien te hizo daño. Eso sí: cuando hay abuso o violencia de por medio, mejor trabajarlo acompañado en consulta que en soledad, porque escribir puede remover más de lo que sostiene.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: cuándo conviene la consulta",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿La carta sustituye a la terapia?",
+            answer: "No. Es una herramienta dentro de un proceso y, a veces, un empujón suficiente para una conversación pendiente. Ahora bien, si el tema reaparece semanas después, si el insomnio no cede o si la relación con esa persona sigue congelada, la consulta es el sitio con más recursos.",
+          },
+          {
+            question: "¿Y si escribo y me siento peor?",
+            answer: "De hecho, es frecuente al principio: acabas de acercarte a lo que evitabas. Normalmente, ese malestar baja en uno o dos días y deja algo de calma. Si en cambio se instala, se vuelve rumiación o te dura semanas, conviene consultarlo. Una herramienta no debe cobrarse más de lo que da.",
+          },
+        ],
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/duelo-fechas-senhalades", label: "«El duelo en fechas señaladas», el artículo" },
+          { url: "/blog/hablar-del-pasado-en-terapia", label: "«Hablar del pasado en terapia», el artículo" },
+          { url: "/blog/el-peso-de-un-secreto", label: "«El peso de un secreto», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

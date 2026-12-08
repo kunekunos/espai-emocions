@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "cartas-que-no-se-envian",
+    "categoryCA": "Com funciona la teràpia",
+    "categoryES": "Cómo funciona la terapia",
+    "titleCA": "Les cartes que no s'envien: per a què serveixen",
+    "titleES": "Las cartas que no se envían: para qué sirven de verdad",
+    "excerptCA": "Les cartes que no s'envien serveixen per dir el que ja no té destinatari. Per què funcionen a la teràpia, què s'hi escriu i quan convé la consulta.",
+    "excerptES": "Las cartas que no se envían sirven para decir lo que ya no tiene destinatario. Por qué funcionan en terapia, qué se escribe y cuándo conviene consultar.",
+    "datePublished": "2026-12-08"
+  },
+
+  {
     "slug": "necesidad-de-tener-razon",
     "categoryCA": "Identitat",
     "categoryES": "Identidad",
