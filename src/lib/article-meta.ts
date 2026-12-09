@@ -13,6 +13,17 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "necesitar-espacio-en-la-pareja",
+    "categoryCA": "Teràpia de parella",
+    "categoryES": "Terapia de pareja",
+    "titleCA": "Necessitar espai en la parella sense que sigui abandó",
+    "titleES": "Necesitar espacio en la pareja sin que sea abandono",
+    "excerptCA": "Necessitar espai en la parella no és allunyar-se: és regular el vincle. Què significa, per què l'altre ho sent com un rebuig i com demanar-lo sense fer mal.",
+    "excerptES": "Necesitar espacio en la pareja no es alejarse: es regular el vínculo. Qué significa, por qué el otro lo siente como rechazo y cómo pedirlo sin herir.",
+    "datePublished": "2026-12-09"
+  },
+
+  {
     "slug": "cartas-que-no-se-envian",
     "categoryCA": "Com funciona la teràpia",
     "categoryES": "Cómo funciona la terapia",

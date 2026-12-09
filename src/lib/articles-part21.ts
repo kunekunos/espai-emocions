@@ -1961,7 +1961,7 @@ export const articlesPart21: ArticleContent[] = [
           { url: "/blog/duelo-fechas-senhalades", label: "«El dol en dates assenyalades», l'article" },
           { url: "/blog/hablar-del-pasado-en-terapia", label: "«Parlar del passat a la teràpia», l'article" },
           { url: "/blog/el-peso-de-un-secreto", label: "«El pes d'un secret», l'article" },
-          { url: "/psicologo-barcelona", label: "Psòleg a Barcelona — Espai Emocions" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
         ],
       },
     ],
@@ -2095,6 +2095,362 @@ export const articlesPart21: ArticleContent[] = [
           { url: "/blog/hablar-del-pasado-en-terapia", label: "«Hablar del pasado en terapia», el artículo" },
           { url: "/blog/el-peso-de-un-secreto", label: "«El peso de un secreto», el artículo" },
           { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
+
+  // --------------------------------------------------------------------------
+  // 8. necesitar-espacio-en-la-pareja (Teràpia de parella, 2026-12-09)
+  // --------------------------------------------------------------------------
+  {
+    slug: "necesitar-espacio-en-la-pareja",
+    categoryCA: "Teràpia de parella",
+    categoryES: "Terapia de pareja",
+    titleCA: "Necessitar espai en la parella sense que sigui abandó",
+    titleES: "Necesitar espacio en la pareja sin que sea abandono",
+    excerptCA:
+      "Necessitar espai en la parella no és allunyar-se: és regular el vincle. Què significa, per què l'altre ho sent com un rebuig i com demanar-lo sense fer mal.",
+    excerptES:
+      "Necesitar espacio en la pareja no es alejarse: es regular el vínculo. Qué significa, por qué el otro lo siente como rechazo y cómo pedirlo sin herir.",
+    datePublished: "2026-12-09",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "És dissabte al matí. Ets a la cuina amb el cafè i el mòbil quiet, i la teva parella agafa l'abric i un llibre: torna d'aquí a una hora. Una hora. Res més. No hi ha discussió ni cop de porta. I tanmateix, mentre la porta es tanca, notes alguna cosa que no saps anomenar gaire bé. Si necessitar espai en la parella fos tan senzill com sembla, aquesta hora no pesaria. Però quasi sempre pesa.",
+      },
+      {
+        type: "paragraph",
+        text: "T'ho confesso: jo també necessito estones a soles, i fa anys que vaig deixar de demanar perdó per això. A la consulta de Barcelona veig cada setmana la mateixa escena amb els papers canviats: qui necessita l'espai se sent culpable de demanar-lo; qui es queda se sent abandonat sense haver fet res per merèixer-ho; i tots dos triguen mesos a dir-ho en veu alta perquè cadascú creu que l'altre ja ho sap. Les dues sensacions són certes. A més, les dues es poden dir sense trencar res. Una parella madura és una casa amb dos quartos i una cuina compartida: cadascú necessita la seva estona al seu i ningú no viu només al seu. Aquí va com demanar aquest quarto sense convertir-lo en una amenaça.",
+      },
+      {
+        type: "heading",
+        text: "Necessitar espai en la parella: què és de veritat",
+      },
+      {
+        type: "paragraph",
+        text: "La necessitat d'espai és l'impuls de recuperar la pròpia atenció després d'estar amb algú. És una necessitat de regulació, tan legítima com la de companyia, i de fet no diu res per si sola sobre l'afecte que sents. Hi ha persones que es recarreguen acompanyades i d'altres que es recarreguen soles; les dues maneres conviuen a moltes parelles. Si et reconeixes en la segona, probablement ho anomenaves «ser estrany» abans d'anomenar-ho el que és.",
+      },
+      {
+        type: "paragraph",
+        text: "La importància de distingir-ho és en l'ús. L'espai que reposa té hora de tornada i no es demana enmig d'un conflicte; a més, al tornar, la persona és més disponible que a la sortida. El que evita, en canvi, no té tornada clara: surt per no ser-hi i torna més lluny. Amb el temps, tota la casa s'organitza al voltant d'una absència.",
+      },
+      {
+        type: "paragraph",
+        text: "Quin dels dos va ser la teva última sortida a soles? Pensa-hi un moment.",
+      },
+      {
+        type: "paragraph",
+        text: "Pregunta't què sents al cos quan tornes a casa. Si notes alleujament en retrobar la teva parella, has descansat. Si el que sents és que ja t'agradaria tornar a ser fora, la pregunta ja no és d'espai.",
+      },
+      {
+        type: "heading",
+        text: "Per què l'altre ho sent com una porta que es tanca",
+      },
+      {
+        type: "paragraph",
+        text: "Per a qui es queda, l'escena del dissabte es viu d'una altra manera. No veu algú que surt a recarregar-se: veu algú que prefereix una altra cosa abans que la seva companyia. Aquesta lectura, amb els anys, desgasta més que qualsevol discussió, perquè no té cap argument al qual respondre. Per això, la persona que es queda no pot discutir amb una porta.",
+      },
+      {
+        type: "paragraph",
+        text: "Darrere d'aquesta lectura gairebé sempre hi ha una història. Algunes persones van aprendre que quedar-se sol era el que passava quan algú marxava, i per a un nen això no és descans: és abandonament. D'altres en van aprendre una de més recent, la de qui ja se'n va anar: «necessito espai» va ser el que van dir abans de no tornar. Amb aquest diccionari heretat, és lògic que la teva parella senti el teu passeig com un preludi. No és un retret. És una memòria.",
+      },
+      {
+        type: "paragraph",
+        text: "I hi ha una tercera història, més domèstica. Quan un surt, l'altre es queda amb la casa. Li queda el sopar per pensar i, de vegades, la sensació de ser la part que aguanta. Ara bé, quantes vegades has donat gràcies, en veu baixa, que l'altre sortís per quedar-te tu en silenci?",
+      },
+      {
+        type: "paragraph",
+        text: "De fet, es pot donar. No cal que ho demanin.",
+      },
+      {
+        type: "heading",
+        text: "El desembre que obliga a estar junts tot el dia",
+      },
+      {
+        type: "paragraph",
+        text: "Les festes que venen no faciliten res. Concentren dies sencers a casa entre dinars llargs i visites de família. A sobre hi ha una consigna que ningú no va escriure: cal estar junts i cal estar bé. Per a qui necessita espai, el mes és una marató de presència. Per a qui necessita companyia, en canvi, cada sortida a soles de l'altre sembla una petita traïció en plena taula.",
+      },
+      {
+        type: "paragraph",
+        text: "Cada any veig la mateixa escena: el passeig del dia 25, després de dinar. Qui el fa sol ser-ho qui ha comprat els regals i parat la taula; és la seva única hora del mes i, sovint, la passa amb culpa. Si és el teu cas, el passeig no és el problema. De fet, gairebé mai no ho és. El problema, per tant, és que ningú a la taula sàpiga que el necessites.",
+      },
+      {
+        type: "paragraph",
+        text: "Tan se val el lloc: una volta per les parades de la Fira de Santa Llúcia, davant de la catedral, o un passeig sense rumb pel teu barri. El que importa és que la sortida tingui hora de tornada. N'hi ha prou.",
+      },
+      {
+        type: "paragraph",
+        text: "Si el que et pesa del desembre és la taula i no l'espai, potser et servirà l'article sobre l'ansietat per Nadal.",
+      },
+      {
+        type: "heading",
+        text: "Com demanar espai sense convertir-lo en una amenaça",
+      },
+      {
+        type: "paragraph",
+        text: "T'explico com ho treballo a consulta, perquè els detalls canvien el resultat. La primera regla és el moment: l'espai es demana abans, no enmig de la discussió. Demanar-lo en calent té un altre nom a la recerca sobre parelles, que l'anomena fer paret, i l'altra persona ho sent exactament així. La segona regla és la frase: es diu la necessitat, no la queja. «Necessito una hora el dissabte» obre una conversa; «no aguanto més aquesta casa» la tanca.",
+      },
+      {
+        type: "paragraph",
+        text: "La tercera és la tornada. Tota sortida a soles porta una hora de retorn. Es compleix. Sempre. Al meu entendre, és el detall que més tranquil·litza qui es queda: no el permís, la certesa que tornaràs. Per això, a les sessions de parella ho demanem en una frase: què necessito, quan surto, a quina hora torno. Una frase, no un contracte.",
+      },
+      {
+        type: "paragraph",
+        text: "I una quarta que gairebé ningú no aplica: el permís mutu. Cadascú té la seva estona fixa a la setmana i no es negocia cada cop, perquè negociar cada cop és esgotar-se cada cop. Si te toca demanar-ho tot, l'espai es torna un deute. Si està pactat, torna a ser un hàbit de la casa.",
+      },
+      {
+        type: "paragraph",
+        text: "Si el preu de demanar-lo és tan alt que prefereixes no fer-ho, llegeix també el que vam escriure sobre la necessitat d'agradar.",
+      },
+      {
+        type: "heading",
+        text: "La tornada és la prova",
+      },
+      {
+        type: "paragraph",
+        text: "El temps a soles es mesura per allò que passa en tornar, no per allò que passa fora. Quan la persona torna i explica alguna cosa, encara que sigui una tonteria del mercat, la parella ha guanyat una hora d'intimitat sense buscar-la. Quan torna i no hi ha res a explicar, la sortida no ha reposat: ha distanciat.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això, a sessió, la pregunta que faig als dos és la mateixa: com és la vostra tornada? Hi ha parelles que tenen el cafè servit a l'hora exacta en què l'altre torna; n'hi ha d'altres que reben qui entra amb un «ja has tornat?». Per tant, la diferència no és en les hores que han estat separats. És en la manera de trobar-se.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí convé reconèixer una cosa que gairebé ningú no diu en veu alta: qui es queda també necessita una tornada. Quan la parella torna i s'interessa per la seva tarda, la casa torna a estar plena per als dos. Què fas tu, en tornar, perquè l'altre sàpiga que has tornat per gust i no per horari?",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: necessitar espai en la parella",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Quant de temps a soles és normal?",
+            answer:
+              "No hi ha una xifra; de fet, desconfia de qui te la dona. Normalment basta amb poc si és de veritat: una hora el dissabte et pot sostendre tota la setmana. Si, en canvi, el temps es va allargant i mai no n'hi ha prou, convé mirar què s'evita, no quant es descansa.",
+          },
+          {
+            question: "Què faig si la meva parella ho viu com un rebuig?",
+            answer:
+              "Quan ho necessites, ja és tard. Digue-li abans què necessites, amb hora de tornada, i compleix l'hora. A més, deixa que ho digui amb les seves paraules. Sentir-se abandonat no s'arregla amb arguments; s'arregla comprovant, setmana rere setmana, que la tornada passa.",
+          },
+          {
+            question: "És el mateix necessitar espai en la parella que distanciar-se?",
+            answer:
+              "No. Ara bé, la diferència és en la tornada. L'espai que reposa et deixa més disponible amb la teva parella; el que evita et deixa més lluny cada cop. Si només sents alleujament quan ets fora, la pregunta ja no és d'espai: és de relació.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: quan l'espai és un senyal d'alarma",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "I si ho demano per castigar?",
+            answer:
+              "De vegades l'espai es fa servir com un càstig, amb la porta ja oberta. Si et reconeixes en això, el passeig no és descans: és un missatge. Dir-ho en una sessió de parella costa menys que seguir enviant senyals que ningú desxifra.",
+          },
+          {
+            question: "Quan convé consultar?",
+            answer:
+              "Quan la mateixa escena es repeteix cada mes i deixa els dos pitjor: un amb culpa, l'altre amb por. Allà el problema ja no és el dissabte; és la manera com cadascú va aprendre a estar sol i acompanyat. Això es treballa bé a la teràpia de parella.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una frase amb hora de tornada",
+      },
+      {
+        type: "paragraph",
+        text: "L'acció d'aquesta setmana és una frase. Digues què necessites amb un inici i un final: «Necessito una hora el dissabte al matí; a la una torno i dinem junts». Després escolta la frase de l'altre, encara que sigui diferent de la teva. I si a la una no has tornat, torna igualment. Necessitar espai en la parella només funciona si la tornada arriba a temps.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia amb adults i amb parelles, amb psicòlegs col·legiats, en sessió presencial o en línia. Així doncs, si aquesta escena del dissabte es repeteix a casa teva i deixa els dos pitjor del que reconeixen, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. De vegades cal algú que tradueixi, perquè cadascú entengui que l'espai de l'altre no és una porta.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/soledad-en-la-pareja", label: "«Sentir-se sol en parella», l'article" },
+          { url: "/blog/dormir-en-habitaciones-separadas", label: "«Dormir en habitacions separades», l'article" },
+          { url: "/blog/necesidad-de-agradar", label: "«La necessitat d'agradar», l'article" },
+          { url: "/terapia-pareja-barcelona", label: "Teràpia de parella a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Es sábado por la mañana. Estás en la cocina con el café y el móvil quieto, y tu pareja coge el abrigo y un libro: vuelve en una hora. Una hora. Nada más. No hay discusión ni portazo. Aun así, mientras la puerta se cierra, notas algo que no sabes nombrar bien. Si necesitar espacio en la pareja fuera tan simple como parece, esa hora no pesaría. Pero casi siempre pesa.",
+      },
+      {
+        type: "paragraph",
+        text: "Te lo confieso: yo también necesito ratos a solas, y hace años que dejé de pedir perdón por ello. En la consulta de Barcelona veo cada semana la misma escena con los papeles cambiados: quien necesita el espacio se siente culpable de pedirlo; quien se queda se siente dejado sin haber hecho nada para merecerlo; y los dos tardan meses en decirlo en voz alta porque cada uno cree que el otro ya lo sabe. Las dos sensaciones son ciertas. Además, las dos se pueden decir sin romper nada. Una pareja madura es una casa con dos cuartos y una cocina compartida: cada uno necesita su rato en el suyo y ninguno vive solo en el suyo. Aquí va cómo pedir ese cuarto sin convertirlo en una amenaza.",
+      },
+      {
+        type: "heading",
+        text: "Necesitar espacio en la pareja: qué es de verdad",
+      },
+      {
+        type: "paragraph",
+        text: "La necesidad de espacio es el impulso de recuperar la propia atención después de estar con alguien. Es una necesidad de regulación, tan legítima como la de compañía, y de hecho no dice nada por sí sola sobre el cariño que sientes. Hay personas que se recargan acompañadas y otras que se recargan solas; las dos formas conviven en muchas parejas. Si te reconoces en la segunda, probablemente lo llamabas «ser raro» antes de llamarlo lo que es.",
+      },
+      {
+        type: "paragraph",
+        text: "La importancia de distinguir está en el uso. El espacio que reposa tiene hora de vuelta y no se pide en mitad de un conflicto; además, al volver, la persona está más disponible que al salir. El que evita, en cambio, no tiene vuelta clara: sale para no estar y vuelve más lejos. Con el tiempo, la casa entera se organiza alrededor de una ausencia.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Cuál de los dos fue tu última salida a solas? Piénsalo un momento.",
+      },
+      {
+        type: "paragraph",
+        text: "Pregúntate qué sientes en el cuerpo cuando vuelves a casa. Si notas alivio al reencontrar a tu pareja, has descansado. Si lo que sientes es que ya te gustaría estar otra vez fuera, la pregunta ya no es de espacio.",
+      },
+      {
+        type: "heading",
+        text: "Por qué el otro lo siente como una puerta que se cierra",
+      },
+      {
+        type: "paragraph",
+        text: "Para quien se queda, la escena del sábado se vive de otra manera. No ve a alguien que sale a recargarse: ve a alguien que prefiere otra cosa antes que su compañía. Esa lectura, con los años, desgasta más que cualquier discusión, porque no tiene argumento al que responder. Por eso, la persona que se queda no puede discutir con una puerta.",
+      },
+      {
+        type: "paragraph",
+        text: "Detrás de esa lectura casi siempre hay una historia. Algunas personas aprendieron que quedarse solo era lo que pasaba cuando alguien se iba, y para un niño eso no es descanso: es abandono. Otras aprendieron una frase más reciente, la de quien ya se marchó: «necesito espacio» fue lo que dijeron antes de no volver. Con ese diccionario heredado, es lógico que tu pareja oiga tu paseo como un preámbulo. No es un reproche. Es una memoria.",
+      },
+      {
+        type: "paragraph",
+        text: "Y hay una tercera historia, más doméstica. Cuando uno sale, el otro se queda con la casa. Le queda la cena por pensar y, a veces, la sensación de ser la parte que aguanta. Ahora bien, ¿cuántas veces has dado gracias, en voz baja, de que el otro saliera para quedarte tú en silencio?",
+      },
+      {
+        type: "paragraph",
+        text: "De hecho, se puede dar. No hace falta que lo pidan.",
+      },
+      {
+        type: "heading",
+        text: "El diciembre que obliga a estar juntos todo el día",
+      },
+      {
+        type: "paragraph",
+        text: "Las fiestas que vienen no facilitan nada. Concentran días enteros en casa entre comidas largas y visitas de familia. Encima hay una consigna que nadie escribió: hay que estar juntos y hay que estar bien. Para quien necesita espacio, el mes es un maratón de presencia. Para quien necesita compañía, en cambio, cada salida a solas del otro parece una pequeña traición en plena cena.",
+      },
+      {
+        type: "paragraph",
+        text: "Cada año veo la misma escena: el paseo del día 25, después de comer. Quien lo da suele ser quien ha comprado los regalos y puesto la mesa; es su única hora del mes y, a menudo, la pasa con culpa. Si es tu caso, el paseo no es el problema. De hecho, casi nunca lo es. El problema, por tanto, es que nadie en la mesa sepa que lo necesitas.",
+      },
+      {
+        type: "paragraph",
+        text: "Da igual el lugar: una vuelta por las paradas de la Fira de Santa Llúcia, delante de la catedral, o un paseo sin rumbo por tu barrio. Lo que importa es que la salida tenga hora de vuelta. Eso basta.",
+      },
+      {
+        type: "paragraph",
+        text: "Si lo que te pesa de diciembre es la mesa y no el espacio, quizá te sirva el artículo sobre la ansiedad en Navidad.",
+      },
+      {
+        type: "heading",
+        text: "Cómo pedir espacio sin convertirlo en una amenaza",
+      },
+      {
+        type: "paragraph",
+        text: "Te cuento cómo lo trabajo en consulta, porque los detalles cambian el resultado. La primera regla es el momento: el espacio se pide antes, no en medio de la discusión. Pedirlo en caliente tiene otro nombre en la investigación sobre parejas, que lo llama hacer muro, y la otra persona lo oye exactamente así. La segunda regla es la frase: se dice la necesidad, no la queja. «Necesito una hora el sábado» abre una conversación; «no aguanto más esta casa» la cierra.",
+      },
+      {
+        type: "paragraph",
+        text: "La tercera es la vuelta. Toda salida a solas lleva una hora de regreso. Se cumple. Siempre. A mi juicio, es el detalle que más tranquiliza a quien se queda: no el permiso, la certeza de que vas a volver. Por eso, en las sesiones de pareja lo pedimos en una frase: qué necesito, cuándo salgo, a qué hora vuelvo. Una frase, no un contrato.",
+      },
+      {
+        type: "paragraph",
+        text: "Y una cuarta que casi nadie aplica: el permiso mutuo. Cada uno tiene su rato fijo en la semana y no se negocia cada vez, porque negociar cada vez es agotarse cada vez. Si te toca pedirlo todo, el espacio se vuelve una deuda. Si está pactado, vuelve a ser un hábito de la casa.",
+      },
+      {
+        type: "paragraph",
+        text: "Si el precio de pedirlo es tan alto que prefieres no hacerlo, lee también lo que escribimos sobre la necesidad de agradar.",
+      },
+      {
+        type: "heading",
+        text: "La vuelta es la prueba",
+      },
+      {
+        type: "paragraph",
+        text: "El tiempo a solas se mide por lo que ocurre al volver, no por lo que pasa fuera. Cuando la persona regresa y cuenta algo, aunque sea una tontería del mercado, la pareja ha ganado una hora de intimidad sin buscarla. Cuando vuelve y no hay nada que contar, la salida no ha descansado: ha distanciado.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso, en sesión, la pregunta que hago a los dos es la misma: ¿cómo es vuestra vuelta? Hay parejas que tienen el café servido a la hora exacta en que el otro vuelve; hay otras que reciben a quien entra con un «¿ya has vuelto?». Por tanto, la diferencia no está en las horas que han estado separados. Está en la manera de encontrarse.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí conviene reconocer algo que casi nadie dice en voz alta: quien se queda también necesita una vuelta. Cuando su pareja regresa y se interesa por su tarde, la casa vuelve a estar llena para los dos. ¿Qué haces tú, al volver, para que el otro sepa que has vuelto por gusto y no por horario?",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: necesitar espacio en la pareja",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Cuánto tiempo a solas es normal?",
+            answer:
+              "No hay una cifra; de hecho, desconfía de quien te la da. Normalmente basta con poco si es de verdad: una hora el sábado puede sostenerte toda la semana. Si, en cambio, el tiempo se va alargando y nunca es suficiente, conviene mirar qué se evita, no cuánto se descansa.",
+          },
+          {
+            question: "¿Qué hago si mi pareja lo vive como un rechazo?",
+            answer:
+              "Cuando lo necesitas, ya es tarde. Dile antes qué necesitas, con hora de vuelta, y cumple la hora. Además, deja que lo diga en sus palabras. Sentirse dejado no se arregla con argumentos; se arregla comprobando, semana tras semana, que la vuelta ocurre.",
+          },
+          {
+            question: "¿Es lo mismo necesitar espacio en la pareja que distanciarse?",
+            answer:
+              "No. Ahora bien, la diferencia está en la vuelta. El espacio que reposa te deja más disponible con tu pareja; el que evita te deja más lejos cada vez. Si solo sientes alivio cuando estás fuera, la pregunta ya no es de espacio: es de relación.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: cuándo el espacio es una señal de alarma",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Y si lo pido para castigar?",
+            answer:
+              "A veces el espacio se usa como un castigo, con la puerta ya abierta. Si te reconoces en eso, el paseo no es descanso: es un mensaje. Decirlo en una sesión de pareja cuesta menos que seguir enviando señales que nadie descifra.",
+          },
+          {
+            question: "¿Cuándo conviene consultar?",
+            answer:
+              "Cuando la misma escena se repite cada mes y deja a los dos peor: uno con culpa, el otro con miedo. Ahí el problema ya no es el sábado; es el modo en que cada uno aprendió a estar solo y acompañado. Eso se trabaja bien en terapia de pareja.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una frase con hora de vuelta",
+      },
+      {
+        type: "paragraph",
+        text: "La acción de esta semana es una frase. Di qué necesitas con un inicio y un final: «Necesito una hora el sábado por la mañana; a la una vuelvo y comemos juntos». Después escucha la frase del otro, aunque sea distinta de la tuya. Y si a la una no has vuelto, vuelve igualmente. Necesitar espacio en la pareja solo funciona si la vuelta llega a tiempo.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia con adultos y con parejas, con psicólogos colegiados, en sesión presencial u online. Así pues, si esta escena del sábado se repite en tu casa y deja a los dos peor de lo que reconocen, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. A veces hace falta alguien que traduzca, para que cada uno entienda que el espacio del otro no es una puerta.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/soledad-en-la-pareja", label: "«Sentirse solo en pareja», el artículo" },
+          { url: "/blog/dormir-en-habitaciones-separadas", label: "«Dormir en habitaciones separadas», el artículo" },
+          { url: "/blog/necesidad-de-agradar", label: "«La necesidad de agradar», el artículo" },
+          { url: "/terapia-pareja-barcelona", label: "Terapia de pareja en Barcelona — Espai Emocions" },
         ],
       },
     ],
