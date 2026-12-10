@@ -2455,4 +2455,374 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 9. balance-de-fin-de-ano (Identitat, 2026-12-10)
+  // --------------------------------------------------------------------------
+  {
+    slug: "balance-de-fin-de-ano",
+    categoryCA: "Identitat",
+    categoryES: "Identidad",
+    titleCA: "El balanç de final d'any: quan sembla que no has fet res",
+    titleES: "El balance de fin de año: cuando parece que no hiciste nada",
+    excerptCA:
+      "El balanç de final d'any compta el que va passar i deixa fora el que vas aguantar. Per què sembla que no has fet res i com repassar l'any amb un psicòleg.",
+    excerptES:
+      "El balance de fin de año cuenta lo que pasó y deja fuera lo que aguantaste. Por qué parece que no has hecho nada y cómo repasar el año con un psicólogo.",
+    datePublished: "2026-12-10",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Què has fet aquest any? Si tens la resposta a punt, atura't un moment per mirar de què està feta. Normalment és una llista d'esdeveniments, amb una feina nova, una mudança o un viatge al capdamunt. I si cap d'aquests no ha arribat, el balanç de final d'any surt en blanc. Aquest desembre, a la consulta de Barcelona, he sentit moltes vegades la mateixa frase en veu baixa. «Sembla que no he fet res».",
+      },
+      {
+        type: "paragraph",
+        text: "Jo també hi caig, no et pensis. L'aplicació de música em diu quants discos he escoltat enguany i jo m'ho miro amb tota l'atenció del món. Però l'any no cap en una llista de cançons. El balanç de final d'any que fem per costum té un error de càlcul. Compta el que es veu i deixa fora el que no es veu.",
+      },
+      {
+        type: "paragraph",
+        text: "Pensa en una botiga petita quan fa inventari. A l'aparador hi ha poques coses, ben posades, perquè l'aparador és el que es veu des del carrer. Al magatzem, en canvi, hi ha caixes apilades que ningú no ensenya. Doncs el balanç mira l'aparador, amb el casament, la feina, el pis o la família al capdamunt. Les caixes del magatzem no surten al recompte. Al capdavall, moltes persones fan un balanç escàs d'un any molt més ample del que el compte diu.",
+      },
+      {
+        type: "heading",
+        text: "El balanç de final d'any: què compta i què deixa fora",
+      },
+      {
+        type: "paragraph",
+        text: "El balanç de final d'any és el repàs que molta gent fa dels últims dotze mesos quan el calendari s'acaba. És un gest tan vell com els brindis de Cap d'Any i, tanmateix, tan nou com els resums automàtics que ens arriben al mòbil. La importància d'aquest repàs és gran i, de fet, no acaba en números. Acaba en una frase sobre un mateix.",
+      },
+      {
+        type: "paragraph",
+        text: "Què hi compta? Allò que es pot explicar a taula en una frase. Em vaig casar. Vaig tenir una criatura. Normalment, un any amb alguna d'aquestes coses ja surt «bo». Un any sense cap, en canvi, surt «fluix».",
+      },
+      {
+        type: "paragraph",
+        text: "Queda fora, ara bé, tot allò que no té data ni foto. Sortir d'una depressió no es penja enlloc. Deixar de discutir cada vespre amb la teva parella no surt a cap resum. Tampoc no hi surt la por als diumenges a soles que enguany ja no tens. Però aquestes coses ocupen mesos de feina interior, i són les que sostenen la vida que els altres veuen.",
+      },
+      {
+        type: "paragraph",
+        text: "A més, la memòria juga contra tu. La recerca sobre com recordem ha comprovat fa temps que el que va fer mal pesa més en el record que el que va bé. Per això, el que ha passat aquest darrer mes pesa més del que li toca.",
+      },
+      {
+        type: "paragraph",
+        text: "La culpa no és teva, perquè la memòria ja ve amb la balança despres. Quina part del teu any no es podria explicar així, en una frase a taula?",
+      },
+      {
+        type: "heading",
+        text: "L'any que no surt a les fotos",
+      },
+      {
+        type: "paragraph",
+        text: "Fa uns hiverns, una dona de quaranta-dos anys va venir a consulta el primer dimecres de desembre. Es va asseure i va dir, amb la mirada a la taula, que no sabia ni per què venia. «Aquest any no he fet res de res». De fet, treballava, vivia amb la seva parella i, vista des de fora, la seva vida era la de l'any anterior. Per això havia decidit que l'any havia estat buit.",
+      },
+      {
+        type: "paragraph",
+        text: "No li vaig dur la contrària. Li vaig demanar el mòbil i vam obrir, plegats, el calendari, mes a mes. Al gener, per exemple, el seu pare havia entrat a quiròfan. Després, ella s'havia passat les tardes de l'hivern a l'hospital. Al març havia deixat de respondre correus de feina a les onze de la nit. Al juny, la seva millor amiga se n'havia anat a viure fora, i ella havia passat l'estiu sense la persona a qui ho explicava tot. I a l'octubre, finalment, el seu ex havia tornat a escriure-li. Ella no havia respost.",
+      },
+      {
+        type: "paragraph",
+        text: "Cap d'aquestes coses surt en una foto. Totes, però, van demanar forces.",
+      },
+      {
+        type: "paragraph",
+        text: "Al final de la sessió em va dir, en veu baixa, que feia mesos que no es reconeixia. I, tanmateix, res no havia canviat respecte a la setmana passada. Havia canviat el comptador amb què es mesurava.",
+      },
+      {
+        type: "paragraph",
+        text: "No és cap tècnica espectacular, ja t'ho dic. Obrir el calendari i repassar. Però funciona, perquè posa davant dels ulls allò que la memòria havia desat a la caixa equivocada. A vegades n'hi ha prou per tornar a mirar l'any amb una altra cara. Si tu obres el calendari d'enguany, quin mes no recordaves? I què hi vas fer tu, que ningú no va veure?",
+      },
+      {
+        type: "heading",
+        text: "La llista que portes des de fa cinc anys",
+      },
+      {
+        type: "paragraph",
+        text: "Al balanç de final d'any hi ha una segona pregunta amagada sota la primera. I allò que volia fer i no he fet? Normalment té forma de llista. La mateixa des de fa anys, per exemple: perdre aquells quilos, trobar parella, posar-se a escriure.",
+      },
+      {
+        type: "paragraph",
+        text: "Si cada any escrius el mateix i cada any el deixes de banda, la pregunta ja no és de força de voluntat. És de coherència. Potser allò que hi escrius no ho vols tu. De fet, ho va voler una altra persona fa temps, o una altra època teva. Així doncs, la llista que mai no es creua és sovint la pista més honesta del balanç. Perquè hi ha una diferència gran entre el que no has fet perquè la vida s'hi ha posat al davant i el que no has fet perquè, en el fons, no ho vols fer.",
+      },
+      {
+        type: "paragraph",
+        text: "Sobre aquesta part del balanç vam escriure l'article dels propòsits d'any nou, que et pot servir si el teu gener sempre comença igual. Ara bé, no confonguis les dues coses. Una és una llista d'esperances que algú altre va escriure per tu. L'altra és un any que va tocar viure a poc a poc.",
+      },
+      {
+        type: "heading",
+        text: "El desembre, el pitjor mes per jutjar-se",
+      },
+      {
+        type: "paragraph",
+        text: "El moment de fer el balanç de final d'any també compta. El desembre arriba amb els dies curts, el fred i les festes enganxades al calendari. A Barcelona ja es venen torrons i neules a les paradetes dels mercats, i la ciutat entra en mode Nadal sense demanar permís a ningú.",
+      },
+      {
+        type: "paragraph",
+        text: "També hi ha el cansament. Qui arriba al 31 de desembre amb la bateria a baix ho veu tot més gran, i el que no ha fet li sembla una muntanya. De fet, si mires les xarxes socials aquestes dates, la comparació encara empitjora, perquè tothom ensenya el seu aparador. Si el que et fa mal és mirar el que els altres publiquen, llegeix l'article sobre comparar-se amb els altres.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això et diré una cosa que potser no esperaves. No hi ha cap llei que obligui a fer el balanç el 31 de desembre. Jo faig el balanç de final d'any millor la segona setmana de gener, quan les festes ja han passat. Tu mateix ja sabràs quin dia et va bé.",
+      },
+      {
+        type: "paragraph",
+        text: "També cal escoltar el que sents. Si el que notes aquest desembre és més aviat un apagament que un cansament, llegeix l'article sobre la tristesa de tardor. Quan et sents més capaç de mirar enrere, amb la taula plena o amb la casa buida?",
+      },
+      {
+        type: "heading",
+        text: "Com es fa un balanç a la consulta",
+      },
+      {
+        type: "paragraph",
+        text: "A consulta, les últimes sessions de desembre tenen un aire diferent. No demano «què has fet aquest any». Demano, en canvi, tres coses, i cap no és una fita. Què has deixat de fer enguany. Què has aguantat que ningú no ha vist. I què saps de tu ara que no sabies el gener.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera pregunta és la més difícil de respondre, perquè deixar de fer no es celebra. Deixar de trucar l'ex, de fer de missatger entre els teus pares, de dir sí a tot. Això no surt a cap xarxa social, però és feina feta.",
+      },
+      {
+        type: "paragraph",
+        text: "La segona sovint fa plorar. No sempre. Però quan algú repassa l'any i diu «ho vaig aguantar», sent per primer cop que allò va ser dur. A vegades el reconeixement no arriba de fora i cal dir-se'l un mateix.",
+      },
+      {
+        type: "paragraph",
+        text: "A la tercera hi tornem al gener, que és quan de veritat es pot respondre. Hi ha un matís, a més, que vull afegir-hi perquè importa. A vegades, a la consulta, el balanç de final d'any no el fem sobre l'any. El fem sobre la teràpia. Què deies el gener que avui no diries? Quina escena d'enguany hauries viscut d'una altra manera fa dotze mesos? Preguntes així no tenen cap gràcia, i són les que millor diuen com estàs.",
+      },
+      {
+        type: "paragraph",
+        text: "I una cosa més, per si és el teu cas. Si enguany has tingut una recaiguda, no la comptis com un zero. Vam escriure un article sencer sobre la recaiguda emocional i hi explico per què torna i per què no esborra el camí recorregut. Quina de les tres preguntes et faria més por respondre?",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents: el balanç de final d'any",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És normal sentir que he perdut l'any?",
+            answer:
+              "Sí, i és habitual quan no hi ha hagut cap canvi visible. Però la sensació de temps perdut acostuma a parlar d'un desig concret, no del calendari. Pregunta't què esperaves haver fet, perquè la resposta et dirà més que el balanç.",
+          },
+          {
+            question: "Val la pena fer balanç si m'ha anat malament?",
+            answer:
+              "Val més. Un any dolent també té un compte, amb com n'has sortit, qui t'ha sostingut i què has après de tu. A més, en els anys dolents sol aparèixer allò que de veritat et sosté, i això ja és un resultat.",
+          },
+          {
+            question: "He de començar teràpia l'1 de gener?",
+            answer:
+              "No per obligació. Si el que et pesa són els mateixos temes des de fa dos o tres anys, el calendari importa menys del que et penses. A vegades val més demanar cita a mitjan gener, quan ja has aterrat, que arribar a la primera sessió amb la bateria buida.",
+          },
+          {
+            question: "Quan convé consultar un psicòleg?",
+            answer:
+              "Quan el balanç et deixa sense peu, amb un insomni que s'allarga, un apagament que no aixeca amb el gener o la sensació d'haver perdut anys seguits. Llavors, de fet, el balanç no és el problema. És la porta d'entrada.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Explica la part que no es veu",
+      },
+      {
+        type: "paragraph",
+        text: "La proposta per a aquest Cap d'Any és ben senzilla. Tothom demana un desig a cada campanada. Abans dels dotze raïms, en canvi, jo et convido a fer una altra cosa. Busca una persona de confiança i explica-li, en veu alta, una cosa que has deixat de fer enguany. Una de sola.",
+      },
+      {
+        type: "paragraph",
+        text: "Pot ser la teva parella, una germana o aquell amic de fa vint anys. El format no té pèrdua. «Enguany he deixat de...». I després escolta la seva. De fet, és millor que qualsevol llista escrita, perquè allò que es diu en veu alta davant d'algú deixa de ser invisible.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i per a parelles, amb psicòlegs col·legiats, en sessió presencial o online. Així doncs, si aquest balanç de final d'any et deixa la sensació d'haver-lo passat de puntetes, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. El gener és un bon mes per començar. I no cal que l'esperis.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/propositos-de-ano-nuevo", label: "«Propòsits d'any nou», l'article" },
+          { url: "/blog/compararse-con-los-demas", label: "«Comparar-se amb els altres», l'article" },
+          { url: "/blog/recaida-emocional", label: "«La recaiguda emocional», l'article" },
+          { url: "/blog/tristeza-de-otono", label: "«La tristesa de tardor», l'article" },
+          { url: "/crisis-vital-barcelona", label: "Teràpia per a crisis vitals a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "¿Qué has hecho este año? Si tienes la respuesta a punto, detente un momento para mirar de qué está hecha. Normalmente es una lista de acontecimientos, con un trabajo nuevo, una mudanza o un viaje en la cima. Y si ninguno de ellos ha llegado, el balance de fin de año sale en blanco. Este diciembre, en la consulta de Barcelona, he oído muchas veces la misma frase en voz baja. «Parece que no he hecho nada».",
+      },
+      {
+        type: "paragraph",
+        text: "Yo también caigo en eso, no te creas. La aplicación de música me dice cuántos discos he escuchado este año y me lo miro con toda la atención del mundo. Pero el año no cabe en una lista de canciones. El balance de fin de año que hacemos por costumbre tiene un error de cálculo. Cuenta lo que se ve y deja fuera lo que no se ve.",
+      },
+      {
+        type: "paragraph",
+        text: "Piensa en una tienda pequeña cuando hace inventario. En el escaparate hay pocas cosas, bien colocadas, porque el escaparate es lo que se ve desde la calle. En el almacén, en cambio, hay cajas apiladas que nadie enseña. Pues el balance mira el escaparate, con la boda, el trabajo, el piso o la familia en la cima. Las cajas del almacén no salen en el recuento. Al final, muchas personas hacen un balance escaso de un año mucho más amplio de lo que la cuenta dice.",
+      },
+      {
+        type: "heading",
+        text: "El balance de fin de año: qué cuenta y qué deja fuera",
+      },
+      {
+        type: "paragraph",
+        text: "El balance de fin de año es el repaso que mucha gente hace de los últimos doce meses cuando el calendario se acaba. Es un gesto tan viejo como los brindis de Nochevieja y, sin embargo, tan nuevo como los resúmenes automáticos que nos llegan al móvil. La importancia de este repaso es grande y, de hecho, no acaba en números. Acaba en una frase sobre uno mismo.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Qué cuenta ahí? Aquello que se puede explicar en la mesa en una frase. Me casé. Tuve un hijo. Normalmente, un año con alguna de estas cosas ya sale «bueno». Un año sin ninguna, en cambio, sale «flojo».",
+      },
+      {
+        type: "paragraph",
+        text: "Queda fuera, ahora bien, todo aquello que no tiene fecha ni foto. Salir de una depresión no se cuelga en ninguna parte. Dejar de discutir cada noche con tu pareja no sale en ningún resumen. Tampoco sale ahí el miedo a los domingos a solas que este año ya no tienes. Pero estas cosas ocupan meses de trabajo interior, y son las que sostienen la vida que los demás ven.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, la memoria juega contra ti. La investigación sobre cómo recordamos comprobó hace tiempo que lo que hizo daño pesa más en el recuerdo que lo que fue bien. Por eso, lo que ha pasado este último mes pesa más de lo que le toca.",
+      },
+      {
+        type: "paragraph",
+        text: "La culpa no es tuya, porque la memoria ya viene con la balanza inclinada. ¿Qué parte de tu año no se podría explicar así, en una frase en la mesa?",
+      },
+      {
+        type: "heading",
+        text: "El año que no sale en las fotos",
+      },
+      {
+        type: "paragraph",
+        text: "Hace unos inviernos, una mujer de cuarenta y dos años vino a consulta el primer miércoles de diciembre. Se sentó y dijo, con la mirada en la mesa, que no sabía ni por qué venía. «Este año no he hecho nada de nada». De hecho, trabajaba, vivía con su pareja y, vista desde fuera, su vida era la del año anterior. Por eso había decidido que el año había estado vacío.",
+      },
+      {
+        type: "paragraph",
+        text: "No le llevé la contraria. Le pedí el móvil y abrimos, juntos, el calendario, mes a mes. En enero, por ejemplo, su padre había entrado en quirófano. Después, ella se había pasado las tardes del invierno en el hospital. En marzo había dejado de responder correos de trabajo a las once de la noche. En junio, su mejor amiga se había ido a vivir fuera, y ella había pasado el verano sin la persona a la que lo contaba todo. Y en octubre, finalmente, su ex había vuelto a escribirle. Ella no había respondido.",
+      },
+      {
+        type: "paragraph",
+        text: "Ninguna de estas cosas sale en una foto. Todas, sin embargo, exigieron fuerzas.",
+      },
+      {
+        type: "paragraph",
+        text: "Al final de la sesión me dijo, en voz baja, que hacía meses que no se reconocía. Y, sin embargo, nada había cambiado respecto a la semana pasada. Había cambiado el contador con el que se medía.",
+      },
+      {
+        type: "paragraph",
+        text: "No es ninguna técnica espectacular, ya te lo digo. Abrir el calendario y repasar. Pero funciona, porque pone delante de los ojos aquello que la memoria había guardado en la caja equivocada. A veces basta con eso para volver a mirar el año con otra cara. Si tú abres el calendario de este año, ¿qué mes no recordabas? ¿Y qué hiciste ahí tú, que nadie vio?",
+      },
+      {
+        type: "heading",
+        text: "La lista que llevas desde hace cinco años",
+      },
+      {
+        type: "paragraph",
+        text: "En el balance de fin de año hay una segunda pregunta escondida debajo de la primera. ¿Y aquello que quería hacer y no he hecho? Normalmente tiene forma de lista. La misma desde hace años, por ejemplo: perder esos kilos, encontrar pareja, ponerse a escribir.",
+      },
+      {
+        type: "paragraph",
+        text: "Si cada año escribes lo mismo y cada año lo dejas de lado, la pregunta ya no es de fuerza de voluntad. Es de coherencia. Quizá aquello que ahí escribes no lo quieres tú. De hecho, lo quiso otra persona hace tiempo, u otra época tuya. Así pues, la lista que nunca se tacha es a menudo la pista más honesta del balance. Porque hay una diferencia grande entre lo que no has hecho porque la vida se puso delante y lo que no has hecho porque, en el fondo, no quieres hacerlo.",
+      },
+      {
+        type: "paragraph",
+        text: "Sobre esta parte del balance escribimos el artículo de los propósitos de año nuevo, que te puede servir si tu enero siempre empieza igual. Ahora bien, no confundas las dos cosas. Una es una lista de esperanzas que otra persona escribió por ti. La otra es un año que tocó vivirlo a pocas.",
+      },
+      {
+        type: "heading",
+        text: "Diciembre, el peor mes para juzgarse",
+      },
+      {
+        type: "paragraph",
+        text: "El momento de hacer el balance de fin de año también cuenta. Diciembre llega con los días cortos, el frío y las fiestas pegadas al calendario. En Barcelona ya se venden turrones y neulas en las paraditas de los mercados, y la ciudad entra en modo Navidad sin pedir permiso a nadie.",
+      },
+      {
+        type: "paragraph",
+        text: "También está el cansancio. Quien llega al 31 de diciembre con la batería a bajo lo ve todo más grande, y lo que no ha hecho le parece una montaña. De hecho, si miras las redes sociales estas fechas, la comparación aún empeora, porque todo el mundo enseña su escaparate. Si lo que te duele es mirar lo que otros publican, lee el artículo sobre compararse con los demás.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso te diré algo que quizá no esperabas. No hay ninguna ley que obligue a hacer el balance el 31 de diciembre. Yo hago el balance de fin de año mejor la segunda semana de enero, cuando las fiestas ya han pasado. Tú mismo ya sabrás qué día te va bien.",
+      },
+      {
+        type: "paragraph",
+        text: "También hay que escuchar lo que sientes. Si lo que notas este diciembre es más bien un apagón que un cansancio, lee el artículo sobre la tristeza de otoño. ¿Cuándo te sientes más capaz de mirar atrás, con la mesa llena o con la casa vacía?",
+      },
+      {
+        type: "heading",
+        text: "Cómo se hace un balance en la consulta",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta, las últimas sesiones de diciembre tienen un aire diferente. No pregunto «qué has hecho este año». Pregunto, en cambio, tres cosas, y ninguna es un hito. Qué has dejado de hacer este año. Qué has aguantado que nadie ha visto. Y qué sabes de ti ahora que no sabías en enero.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera pregunta es la más difícil de responder, porque dejar de hacer no se celebra. Dejar de llamar a tu ex, de hacer de correo entre tus padres, de decir sí a todo. Eso no sale en ninguna red social, pero es trabajo hecho.",
+      },
+      {
+        type: "paragraph",
+        text: "La segunda a menudo hace llorar. No siempre. Pero cuando alguien repasa el año y dice «lo aguanté», siente por primera vez que aquello fue duro. A veces el reconocimiento no llega de fuera y hay que dárselo uno mismo.",
+      },
+      {
+        type: "paragraph",
+        text: "A la tercera volvemos en enero, que es cuando de verdad se puede responder. Hay un matiz, además, que quiero añadir porque importa. A veces, en la consulta, el balance de fin de año no lo hacemos sobre el año. Lo hacemos sobre la terapia. ¿Qué decías en enero que hoy no dirías? ¿Qué escena de este año habrías vivido de otra manera hace doce meses? Preguntas así no tienen ninguna gracia, y son las que mejor dicen cómo estás.",
+      },
+      {
+        type: "paragraph",
+        text: "Y una cosa más, por si es tu caso. Si este año has tenido una recaída, no la cuentes como un cero. Escribimos un artículo entero sobre la recaída emocional y ahí explico por qué vuelve y por qué no borra el camino recorrido. ¿Cuál de las tres preguntas te daría más miedo responder?",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes: el balance de fin de año",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es normal sentir que he perdido el año?",
+            answer:
+              "Sí, y es habitual cuando no ha habido ningún cambio visible. Pero la sensación de tiempo perdido suele hablar de un deseo concreto, no del calendario. Pregúntate qué esperabas haber hecho, porque la respuesta te dirá más que el balance.",
+          },
+          {
+            question: "¿Vale la pena hacer balance si me ha ido mal?",
+            answer:
+              "Vale más. Un año malo también tiene una cuenta, con cómo saliste, quién te sostuvo y qué aprendiste de ti. Además, en los años malos suele aparecer lo que de verdad te sostiene, y eso ya es un resultado.",
+          },
+          {
+            question: "¿Tengo que empezar terapia el 1 de enero?",
+            answer:
+              "No por obligación. Si lo que te pesa son los mismos temas desde hace dos o tres años, el calendario importa menos de lo que crees. A veces vale más pedir cita a mediados de enero, cuando ya has aterrizado, que llegar a la primera sesión con la batería vacía.",
+          },
+          {
+            question: "¿Cuándo conviene consultar a un psicólogo?",
+            answer:
+              "Cuando el balance te deja sin pie, con un insomnio que se alarga, un apagón que no levanta con enero o la sensación de haber perdido años seguidos. Entonces, de hecho, el balance no es el problema. Es la puerta de entrada.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Explica la parte que no se ve",
+      },
+      {
+        type: "paragraph",
+        text: "La propuesta para esta Nochevieja es muy sencilla. Todo el mundo pide un deseo a cada campanada. Antes de las doce uvas, en cambio, yo te invito a hacer otra cosa. Busca a una persona de confianza y cuéntale, en voz alta, una cosa que has dejado de hacer este año. Una sola.",
+      },
+      {
+        type: "paragraph",
+        text: "Puede ser tu pareja, una hermana o aquel amigo de hace veinte años. El formato no tiene pérdida. «Este año he dejado de...». Y después escucha la suya. De hecho, es mejor que cualquier lista escrita, porque aquello que se dice en voz alta delante de alguien deja de ser invisible.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y para parejas, con psicólogos colegiados, en sesión presencial u online. Así pues, si este balance de fin de año te deja la sensación de haberlo pasado de puntillas, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Enero es un buen mes para empezar. Y no hace falta que lo esperes.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/propositos-de-ano-nuevo", label: "«Propósitos de año nuevo», el artículo" },
+          { url: "/blog/compararse-con-los-demas", label: "«Compararse con los demás», el artículo" },
+          { url: "/blog/recaida-emocional", label: "«La recaída emocional», el artículo" },
+          { url: "/blog/tristeza-de-otono", label: "«La tristeza de otoño», el artículo" },
+          { url: "/crisis-vital-barcelona", label: "Terapia para crisis vitales en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

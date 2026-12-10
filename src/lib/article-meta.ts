@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "balance-de-fin-de-ano",
+    "categoryCA": "Identitat",
+    "categoryES": "Identidad",
+    "titleCA": "El balanç de final d'any: quan sembla que no has fet res",
+    "titleES": "El balance de fin de año: cuando parece que no hiciste nada",
+    "excerptCA": "El balanç de final d'any compta el que va passar i deixa fora el que vas aguantar. Per què sembla que no has fet res i com repassar l'any amb un psicòleg.",
+    "excerptES": "El balance de fin de año cuenta lo que pasó y deja fuera lo que aguantaste. Por qué parece que no has hecho nada y cómo repasar el año con un psicólogo.",
+    "datePublished": "2026-12-10"
+  },
+  {
     "slug": "necesitar-espacio-en-la-pareja",
     "categoryCA": "Teràpia de parella",
     "categoryES": "Terapia de pareja",
@@ -22,7 +32,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Necesitar espacio en la pareja no es alejarse: es regular el vínculo. Qué significa, por qué el otro lo siente como rechazo y cómo pedirlo sin herir.",
     "datePublished": "2026-12-09"
   },
-
   {
     "slug": "cartas-que-no-se-envian",
     "categoryCA": "Com funciona la teràpia",
@@ -33,7 +42,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Las cartas que no se envían sirven para decir lo que ya no tiene destinatario. Por qué funcionan en terapia, qué se escribe y cuándo conviene consultar.",
     "datePublished": "2026-12-08"
   },
-
   {
     "slug": "necesidad-de-tener-razon",
     "categoryCA": "Identitat",
@@ -44,7 +52,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "La necesidad de tener razón defiende algo más que un argumento: defiende quién eres. Qué hay debajo, por qué cuesta soltarla y cómo se trabaja.",
     "datePublished": "2026-12-07"
   },
-
   {
     "slug": "amistad-entre-hombres",
     "categoryCA": "Relacions",
@@ -55,7 +62,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "La amistad entre hombres aguanta décadas sin apenas profundizar. Por qué se queda a medias, qué pesa la herencia y cómo darle espacio de verdad.",
     "datePublished": "2026-12-06"
   },
-
   {
     "slug": "vivir-solo-por-primera-vez-edad-adulta",
     "categoryCA": "Canvis vitals",
@@ -66,7 +72,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Vivir solo por primera vez a los 40 llega con mudanza, silencio y una silla vacía. Qué ocurre por dentro, qué ayuda de verdad y cuándo conviene consultar.",
     "datePublished": "2026-12-05"
   },
-
   {
     "slug": "aguantar-pareja-hasta-enero",
     "categoryCA": "Teràpia de parella",
@@ -74,10 +79,9 @@ export const articleMeta: ArticleMeta[] = [
     "titleCA": "Aguantar la parella fins al gener: el calendari no decideix per tu",
     "titleES": "Aguantar la pareja hasta enero: el calendario no decide por ti",
     "excerptCA": "Aguantar la parella fins al gener és més habitual del que sembla. Com sostenir l'espera de les festes i decidir després amb criteri, sense esgotament.",
-    "excerptES": "Aguantar la pareja hasta enero es más habitual de lo que parece. Cómo sostener la espera de las festes y decidir después con criterio, no con agotamiento.",
+    "excerptES": "Aguantar la pareja hasta enero es más habitual de lo que parece. Cómo sostener la espera de las fiestas y decidir después con criterio, no con agotamiento.",
     "datePublished": "2026-12-04"
   },
-
   {
     "slug": "ansiedad-por-el-dinero",
     "categoryCA": "Ansietat",
@@ -88,7 +92,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "La ansiedad por el dinero no siempre va de números: a veces hereda un clima familiar. Cómo se reconoce, de qué habla y cuándo ayuda la terapia.",
     "datePublished": "2026-12-03"
   },
-
   {
     "slug": "padres-se-separan-cuando-eres-adulto",
     "categoryCA": "Família",
@@ -99,7 +102,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Tus padres se separan y ya eres adulto: ninguna edad exime de ese duelo. Qué despierta en ti, cómo no ser el mediador y cuándo conviene consultar.",
     "datePublished": "2026-12-02"
   },
-
   {
     "slug": "alivio-cuando-cancelan-planes",
     "categoryCA": "Relacions",
@@ -110,7 +112,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Sentir alivio al cancelar planes no te hace raro: es información sobre lo que esa cita te costaba. Qué significa y cómo se lee en psicoterapia.",
     "datePublished": "2026-12-01"
   },
-
   {
     "slug": "miedo-al-silencio",
     "categoryCA": "Ansietat",
@@ -121,7 +122,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "El miedo al silencio se nota cuando necesitas ruido de fondo para todo: por qué la tele te acompaña a dormir y qué tapa ese zumbido que te calma.",
     "datePublished": "2026-11-30"
   },
-
   {
     "slug": "tu-pareja-tu-unica-amistad",
     "categoryCA": "Parella",
@@ -132,8 +132,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Cuando tu pareja es tu única amistad, el amor carga con todo el peso. Por qué la vida social se estrecha y cómo abrir de nuevo el mapa.",
     "datePublished": "2026-11-29"
   },
-
-
   {
     "slug": "propositos-de-ano-nuevo",
     "categoryCA": "Identitat",
@@ -144,7 +142,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Los propósitos de año nuevo se rompen pronto, y no es falta de voluntad: es la trampa de reinventarse por decreto. Cómo se sostiene un cambio real.",
     "datePublished": "2026-11-28"
   },
-
   {
     "slug": "no-se-que-decir-en-terapia",
     "categoryCA": "Com funciona la teràpia",
@@ -155,7 +152,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "«No sé qué decir en terapia» es la duda que más sesiones aplaza: no necesitas temas ni un guion, porque la sesión en blanco también habla.",
     "datePublished": "2026-11-27"
   },
-
   {
     "slug": "padres-venden-casa-familiar",
     "categoryCA": "Canvis vitals",
@@ -166,7 +162,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Vender la casa familiar de tus padres es un duelo sin pésame. Por qué un piso pesa tanto y cómo atravesar el adiós de adulto.",
     "datePublished": "2026-11-26"
   },
-
   {
     "slug": "suenos-recurrentes-edad-adulta",
     "categoryCA": "Ansietat",
@@ -177,7 +172,6 @@ export const articleMeta: ArticleMeta[] = [
     "excerptES": "Los sueños recurrentes se repiten año tras año y no son oráculos: hablan de lo que la vida despierta no resuelve. Qué cuentan y cómo se trabajan en terapia.",
     "datePublished": "2026-11-25"
   },
-
   {
     "slug": "en-que-idioma-hacer-terapia",
     "categoryCA": "Com funciona la teràpia",
