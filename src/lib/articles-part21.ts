@@ -2825,4 +2825,284 @@ export const articlesPart21: ArticleContent[] = [
       },
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 10. empezar-terapia-sentirse-peor (Com funciona la teràpia, 2026-12-11)
+  // --------------------------------------------------------------------------
+  {
+    slug: "empezar-terapia-sentirse-peor",
+    categoryCA: "Com funciona la teràpia",
+    categoryES: "Cómo funciona la terapia",
+    titleCA: "Començar una teràpia i sentir-se malament: no és un fracàs",
+    titleES: "Empezar terapia y sentirse peor: por qué no es un fracaso",
+    excerptCA:
+      "Començar una teràpia pot portar setmanes de malestar. Què és part del procés, què és una senyal d'alerta i com saber-ho abans d'abandonar.",
+    excerptES:
+      "Empezar terapia puede traer semanas de malestar. Qué es parte del proceso, qué es una señal de alerta y cómo saberlo antes de abandonar.",
+    datePublished: "2026-12-11",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Normalment, abans de començar una teràpia ningú no et diu que pots trobar-te més malament. Els estudis sobre resultats ho han mesurat: de fet, entre un 5% i un 10% de les persones que entren en tractament psicològic acaben pitjor del que havien començat, segons una estimació de Michael Lambert, un investigador que fa dècades que mesura resultats de psicoteràpia. A més, hi ha una segona dada que es comenta menys: els psicòlegs no arribem a detectar bona part d'aquests casos. Si et trobes més malament després d'unes setmanes de teràpia, no ho callis. El teu psicòleg necessita saber-ho, i no ha d'endevinar-ho.",
+      },
+      {
+        type: "paragraph",
+        text: "Et confesso per què començo amb aquesta dada. A la consulta de Barcelona sento cada mes, en veu baixa, la mateixa frase amb variacions petites: «Crec que estic pitjor que quan vaig venir». Gairebé tothom la diu demanant perdó, com si fos una queixa contra el psicòleg. T'hi reconeixes? Doncs bé, aquest malestar té explicacions molt diferents. Unes formen part de la feina i unes altres, en canvi, avisen que cal canviar alguna cosa.",
+      },
+      {
+        type: "paragraph",
+        text: "Començar una teràpia sol portar unes setmanes incòmodes, i la primera sessió no sembla el millor lloc per parlar-ne. De fet, jo ho esmento allà mateix, perquè prefereixo que la persona arribi avisada a la segona.",
+      },
+      {
+        type: "heading",
+        text: "Començar una teràpia és com obrir la finestra al gener",
+      },
+      {
+        type: "paragraph",
+        text: "Començar una teràpia amb un psicòleg és, en bona part, deixar d'esquivar. La persona consulta perquè alguna cosa li fa mal i, moltes vegades, feia anys que organitzava la vida per no tocar-ho, amb més hores de feina o amb la copa del vespre. En parlar-ne per primera vegada, allò que estava guardat, de fet, ocupa tot l'espai durant una estona. Per això té tanta importància començar una teràpia a un ritme que puguis sostenir: obrir-ho tot de cop passa factura.",
+      },
+      {
+        type: "paragraph",
+        text: "Pensa, per exemple, a ventilar la casa un dia de gener. Obres la finestra i entra fred. Durant uns minuts passes més fred que abans d'obrir-la. Tanmateix, l'aire d'una casa que feia mesos que estava tancada només es renova d'aquesta manera.",
+      },
+      {
+        type: "paragraph",
+        text: "A més, allò que s'ha parlat no es queda a la consulta. Després d'una sessió que ha tocat alguna cosa important, és habitual que el tema segueixi donant voltes unes hores i que aquesta nit aparegui en un somni. Sol durar poc.",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, hi ha una frase que s'ha fet popular: «si et trobes pitjor, és que la teràpia funciona». També apareix la contrària: «si empitjores, és que aquest psicòleg no encaixa amb tu». Jo, tanmateix, desconfio de les dues. Ni l'empitjorament certifica que vas bé ni et condemna a abandonar. «Estic pitjor», per si sola, diu molt poc. Cal mirar què empitjora, quan i fins on.",
+      },
+      {
+        type: "heading",
+        text: "Què miro quan algú em diu que està pitjor",
+      },
+      {
+        type: "paragraph",
+        text: "L'últim que m'ho va dir era un home de trenta-vuit anys. Havia començat per l'agobi a la feina. A la segona sessió vam parlar, per primera vegada en sis anys, de la mort del seu pare. Aquella nit va dormir malament. A més, al cinema, davant d'una pel·lícula que no fa plorar a ningú, es va posar a plorar. Va arribar a la tercera sessió amb la frase de sempre.",
+      },
+      {
+        type: "paragraph",
+        text: "No li vaig respondre amb teoria. Li vaig fer preguntes molt concretes. Com dorms? Com has rendit aquesta setmana a la feina? Has continuat quedant amb la gent amb qui sols quedar? Dormia pitjor, sí. En canvi, treballava com sempre. Seguia entrenant i havia quedat amb un amic. Al capdavall, la seva vida funcionava amb normalitat. El que s'havia mogut era el que duia a dins, tapat.",
+      },
+      {
+        type: "paragraph",
+        text: "El mateix mes, en canvi, en vaig escoltar una versió diferent. Una dona explicava que, després de cada sessió, sortia sentint-se petita, com si hagués dit bestieses. En el seu cas, el malestar venia de la relació amb mi, i no del tema que tocàvem. Són dos malestars amb cognoms diferents, i només un forma part del procés.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això el meu criteri a la consulta és la funció i no la intensitat. Que ploris més pot voler dir que estàs tocant alguna cosa de debò. Que deixis d'anar a treballar no. A quin costat ets tu?",
+      },
+      {
+        type: "heading",
+        text: "Què fer quan una sessió et remou per dins",
+      },
+      {
+        type: "paragraph",
+        text: "Primer, digues-ho. Porta a la propera sessió una frase concreta: «des de l'últim dia dormo pitjor» o «surto d'aquí amb la sensació que em jutges». Amb una línia n'hi ha prou. A més, un psicòleg amb experiència no s'ofèn per aquesta frase, i amb ella pot fer molt més que amb un «estic bé» de cortesia.",
+      },
+      {
+        type: "paragraph",
+        text: "També ajuda saber quan vas començar. Qui comença una teràpia dues setmanes després d'una ruptura viu unes setmanes difícils de desxifrar: el que sent aquest mes té a veure amb la ruptura i també amb la teràpia. El calendari ajuda a no culpar-se de tot.",
+      },
+      {
+        type: "paragraph",
+        text: "I, durant les primeres setmanes, mira l'agenda. Si pots, evita una reunió difícil o un sopar de Nadal just després de la sessió. La primera hora després de parlar del que fa mal no és bon moment per prendre decisions ni per llegir el correu de la feina.",
+      },
+      {
+        type: "heading",
+        text: "Quan el malestar no ve del procés",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha respostes que es queden curtes. Per exemple, si el teu psicòleg et contesta «és normal, segueix» sense preguntar-te res més, demana-li que ho mireu junts. I si et passa una vegada i una altra, potser aquest professional no és l'adequat per a tu. D'això en parlem a «Puc canviar de psicòleg si no encaixo?».",
+      },
+      {
+        type: "paragraph",
+        text: "Finalment, hi ha senyals que no esperen a la propera sessió. Portar setmanes dormint dues hores, beure més per aguantar, deixar de menjar o tenir idees de mort. Davant qualsevol d'elles, contacta el mateix dia amb el teu psicòleg o amb el teu metge i, si hi ha risc imminent, truca al 112. Així doncs, un empitjorament així és una urgència.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre començar una teràpia i sentir-se malament",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Quant de temps és normal sentir-se malament en començar una teràpia?",
+            answer:
+              "Normalment, uns quants dies després d'una sessió que ha tocat alguna cosa forta. Si fa tres o quatre setmanes que empitjores de forma seguida, ja no és una reacció puntual; per tant, cal mirar-ho amb el teu psicòleg. El calendari no ho explica tot, però ajuda a orientar-se.",
+          },
+          {
+            question: "I si hi ha cansament després de cada sessió?",
+            answer:
+              "Normalment, el cansament d'un dia és passatger. De fet, moltes persones dormen millor després de parlar a fons. Ara bé, si el cansament dura setmanes o cada sessió et deixa dies fora de joc, cal revisar dues coses: el ritme i també el que passa fora de la consulta.",
+          },
+          {
+            question: "He de dir al meu psicòleg que crec que la teràpia no em funciona?",
+            answer:
+              "Sí, i quant abans millor. És informació molt útil, per exemple, per ajustar el ritme o l'enfocament. A més, un professional amb experiència agraeix aquesta frase, perquè li permet veure el que veus tu. Si en lloc d'escoltar-la es molesta, ja has après alguna cosa valuosa d'aquesta relació.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una línia al dia fins a la propera sessió",
+      },
+      {
+        type: "paragraph",
+        text: "La proposta és senzilla. Des d'avui fins a la propera sessió, apunta al mòbil una frase al dia sobre com estàs. No cal cap diari. N'hi ha prou amb una línia: «He dormit malament», «He plorat al cinema» o «No he quedat amb ningú». Després porta-la a la sessió i deixa-la sobre la taula. Per tant, amb aquestes línies, el teu psicòleg i tu podeu distingir el que s'està movent del que s'està trencant. I aquesta diferència, moltes vegades, decideix si convé seguir o canviar de pas.",
+      },
+      {
+        type: "paragraph",
+        text: "Si encara no has donat el primer pas, potser et servirà «L'ansietat abans de la primera sessió de psicologia». I si, a més, et preocupa quant tardaràs a notar canvis, tens «Quantes sessions de psicologia necessito?».",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i per a parelles, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si fa temps que penses en començar una teràpia i et frena la por de trobar-t'hi més malament, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Podem mirar junts què esperar de les primeres setmanes.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/ansiedad-antes-primera-sesion-psicologia", label: "«L'ansietat abans de la primera sessió de psicologia», l'article" },
+          { url: "/blog/cuantas-sesiones-psicologia-necesito", label: "«Quantes sessions de psicologia necessito?», l'article" },
+          { url: "/blog/cambiar-psicologo-no-encajo", label: "«Puc canviar de psicòleg si no encaixo?», l'article" },
+          { url: "/blog/terapia-estancada", label: "«La teràpia estancada», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Normalmente, antes de empezar terapia nadie te cuenta que puedes encontrarte peor. Los estudios sobre resultados lo han medido: de hecho, entre un 5% y un 10% de las personas que entran en tratamiento psicológico acaban peor de lo que empezaron, según una estimación de Michael Lambert, un investigador que lleva décadas midiendo resultados en psicoterapia. Además, hay un segundo dato que se comenta menos: los psicólogos no llegamos a detectar buena parte de esos casos. Por eso, si llevas unas semanas en terapia, no te guardes el malestar. Tu psicólogo necesita saberlo, y no tiene por qué adivinarlo.",
+      },
+      {
+        type: "paragraph",
+        text: "Te confieso por qué empiezo con este dato. En la consulta de Barcelona escucho cada mes, en voz baja, la misma frase con pequeñas variaciones: «Creo que estoy peor que cuando vine». Casi todo el mundo la dice pidiendo perdón, como si fuera una queja contra el psicólogo. ¿Te suena? Pues bien, ese malestar tiene explicaciones muy distintas. Unas forman parte del trabajo y otras, en cambio, avisan de que hay que cambiar algo.",
+      },
+      {
+        type: "paragraph",
+        text: "Empezar terapia suele traer unas semanas incómodas, y la primera sesión no parece el mejor sitio para hablar de ello. De hecho, yo lo menciono allí mismo, porque prefiero que la persona llegue avisada a la segunda.",
+      },
+      {
+        type: "heading",
+        text: "Empezar terapia es como abrir la ventana en enero",
+      },
+      {
+        type: "paragraph",
+        text: "Empezar terapia con un psicólogo es, en buena parte, dejar de esquivar. La persona consulta porque algo duele y, muchas veces, llevaba años organizándose la vida para no tocarlo, con más horas de trabajo o con la copa de después. Al hablarlo por primera vez, lo que estaba guardado, de hecho, ocupa todo el espacio durante un rato. Ahí está la importancia de empezar terapia a un ritmo que puedas sostener, porque abrirlo todo de golpe pasa factura.",
+      },
+      {
+        type: "paragraph",
+        text: "Piensa, por ejemplo, en ventilar la casa un día de enero. Abres la ventana y entra frío. Durante unos minutos pasas más frío que antes de abrirla. Sin embargo, el aire de una casa que llevaba meses cerrada solo se renueva así.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, lo hablado no se queda en la consulta. Después de una sesión que ha tocado algo importante, es habitual que el tema siga dando vueltas unas horas y que esa noche aparezca en un sueño. Suele durar poco.",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, hay una frase que se ha hecho popular: «si te sientes peor, es que la terapia funciona». También aparece la contraria: «si empeoras, es que este psicólogo no va contigo». Yo, sin embargo, desconfío de las dos. Ni el empeoramiento certifica que vas bien ni te condena a abandonar. «Estoy peor», por sí sola, dice muy poco. Hay que mirar qué empeora, cuándo y hasta dónde.",
+      },
+      {
+        type: "heading",
+        text: "Qué miro cuando alguien me dice que está peor",
+      },
+      {
+        type: "paragraph",
+        text: "El último que me lo dijo era un hombre de treinta y ocho años. Había empezado por el agobio en el trabajo. En la segunda sesión hablamos, por primera vez en seis años, de la muerte de su padre. Aquella noche durmió mal. Además, en el cine, con una película que no hace llorar a nadie, se echó a llorar. Llegó a la tercera sesión con la frase de siempre.",
+      },
+      {
+        type: "paragraph",
+        text: "No le respondí con teoría. Le hice preguntas muy concretas. ¿Cómo estás durmiendo? ¿Cómo has rendido esta semana en el trabajo? ¿Has seguido quedando con la gente con la que sueles quedar? Dormía peor, sí. Sin embargo, trabajaba como siempre. Seguía entrenando y había quedado con un amigo. Al final, su vida funcionaba con normalidad. Lo que se había movido era lo que llevaba dentro, tapado.",
+      },
+      {
+        type: "paragraph",
+        text: "El mismo mes escuché, en cambio, una versión distinta. Una mujer contaba que después de cada sesión salía sintiéndose pequeña, como si hubiera dicho tonterías. En su caso, el malestar venía de la relación conmigo, y no del tema que tocábamos. Son dos malestares con apellidos diferentes, y solo uno forma parte del proceso.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso mi criterio en consulta es la función y no la intensidad. Que llores más puede significar que estás tocando algo de verdad. Que dejes de ir a trabajar, no. ¿En qué lado estás tú?",
+      },
+      {
+        type: "heading",
+        text: "Qué hacer cuando una sesión te remueve por dentro",
+      },
+      {
+        type: "paragraph",
+        text: "Primero, díselo. Lleva a la próxima sesión una frase concreta: «desde el último día duermo peor» o «salgo de aquí sintiéndome juzgada». Con una línea basta. Además, un psicólogo con experiencia no se ofende por esa frase, y con ella puede hacer mucho más que con un «estoy bien» de cortesía.",
+      },
+      {
+        type: "paragraph",
+        text: "También ayuda saber cuándo empezaste. Quien empieza una terapia dos semanas después de una ruptura vive unas semanas difíciles de descifrar: lo que siente ese mes tiene que ver con la ruptura y también con la terapia. El calendario ayuda a no culparse de todo.",
+      },
+      {
+        type: "paragraph",
+        text: "Y, durante las primeras semanas, mira la agenda. Si puedes, evita una reunión difícil o una cena de Navidad justo después de la sesión. La primera hora después de hablar de lo que duele no es buen momento para tomar decisiones ni para leer el correo del trabajo.",
+      },
+      {
+        type: "heading",
+        text: "Cuando el malestar no viene del proceso",
+      },
+      {
+        type: "paragraph",
+        text: "Hay respuestas que se quedan cortas. Por ejemplo, si tu psicólogo te contesta «es normal, sigue» sin preguntarte nada más, pide que lo miréis juntos. Y si te ocurre una y otra vez, puede que ese profesional no sea el adecuado para ti. De esto hablamos en «¿Puedo cambiar de psicólogo si no encajo?».",
+      },
+      {
+        type: "paragraph",
+        text: "Finalmente, hay señales que no esperan a la próxima sesión. Llevar semanas durmiendo dos horas, beber más para aguantar, dejar de comer o tener ideas de muerte. Ante cualquiera de ellas, contacta el mismo día con tu psicólogo o con tu médico y, si hay riesgo inminente, llama al 112. Así pues, un empeoramiento así es una urgencia.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre empezar terapia y sentirse peor",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Cuánto tiempo es normal sentirse peor al empezar terapia?",
+            answer:
+              "Con frecuencia, unos pocos días después de una sesión que ha tocado algo fuerte. Si llevas tres o cuatro semanas empeorando de forma seguida, ya no es una reacción puntual; por tanto, conviene mirarlo con tu psicólogo. El calendario no lo explica todo, pero ayuda a orientarse.",
+          },
+          {
+            question: "¿Y si hay cansancio después de cada sesión?",
+            answer:
+              "Normalmente, el cansancio de un día es pasajero. De hecho, muchas personas duermen mejor después de hablar a fondo. Ahora bien, si el agotamiento dura semanas o cada sesión te deja varios días fuera de juego, hay que revisar dos cosas: el ritmo y también lo que ocurre fuera de la consulta.",
+          },
+          {
+            question: "¿Debo decirle a mi psicólogo que creo que la terapia no me funciona?",
+            answer:
+              "Sí, y cuanto antes. Es información muy útil, por ejemplo, para ajustar el ritmo o el enfoque. Además, un profesional con experiencia agradece esa frase, porque le permite ver lo que tú ves. Si en lugar de escucharla se molesta, ya has aprendido algo valioso sobre esa relación.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una línea al día hasta la próxima sesión",
+      },
+      {
+        type: "paragraph",
+        text: "La propuesta es sencilla. Desde hoy hasta la próxima sesión, apunta en el móvil una frase al día sobre cómo estás. No hace falta un diario. Basta una línea: «Dormí mal», «Lloré en el cine» o «No quedé con nadie». Después llévala a la sesión y ponla sobre la mesa. Por tanto, con esas líneas, tu psicólogo y tú podéis distinguir lo que se está moviendo de lo que se está rompiendo. Y esa diferencia, muchas veces, decide si conviene seguir o cambiar de paso.",
+      },
+      {
+        type: "paragraph",
+        text: "Si aún no has dado el primer paso, quizá te sirva «La ansiedad antes de la primera sesión de psicología». Y si, además, te preocupa cuánto tardarás en notar cambios, tienes «¿Cuántas sesiones de psicología necesito?».",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y para parejas, con psicólogos colegiados, en consulta u online. Así pues, si llevas tiempo pensando en empezar terapia y te frena el miedo a encontrarte peor, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Podemos mirar juntos qué esperar de las primeras semanas.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/ansiedad-antes-primera-sesion-psicologia", label: "«La ansiedad antes de la primera sesión de psicología», el artículo" },
+          { url: "/blog/cuantas-sesiones-psicologia-necesito", label: "«¿Cuántas sesiones de psicología necesito?», el artículo" },
+          { url: "/blog/cambiar-psicologo-no-encajo", label: "«¿Puedo cambiar de psicólogo si no encajo?», el artículo" },
+          { url: "/blog/terapia-estancada", label: "«La terapia estancada», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

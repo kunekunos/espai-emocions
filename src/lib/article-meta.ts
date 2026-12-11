@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "empezar-terapia-sentirse-peor",
+    "categoryCA": "Com funciona la teràpia",
+    "categoryES": "Cómo funciona la terapia",
+    "titleCA": "Començar una teràpia i sentir-se malament: no és un fracàs",
+    "titleES": "Empezar terapia y sentirse peor: por qué no es un fracaso",
+    "excerptCA": "Començar una teràpia pot portar setmanes de malestar. Què és part del procés, què és una senyal d'alerta i com saber-ho abans d'abandonar.",
+    "excerptES": "Empezar terapia puede traer semanas de malestar. Qué es parte del proceso, qué es una señal de alerta y cómo saberlo antes de abandonar.",
+    "datePublished": "2026-12-11"
+  },
+  {
     "slug": "balance-de-fin-de-ano",
     "categoryCA": "Identitat",
     "categoryES": "Identidad",
