@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "miedo-a-hablar-en-publico",
+    "categoryCA": "Ansietat",
+    "categoryES": "Ansiedad",
+    "titleCA": "Por de parlar en públic: per què preparar-se més no basta",
+    "titleES": "Miedo a hablar en público: por qué prepararte más no basta",
+    "excerptCA": "La por de parlar en públic té molt a veure amb la mirada que poses sobre tu. Què passa en una reunió i com es treballa en teràpia.",
+    "excerptES": "El miedo a hablar en público tiene mucho que ver con la mirada que pones sobre ti. Qué pasa en una reunión y cómo se trabaja en terapia.",
+    "datePublished": "2026-12-12"
+  },
+  {
     "slug": "empezar-terapia-sentirse-peor",
     "categoryCA": "Com funciona la teràpia",
     "categoryES": "Cómo funciona la terapia",

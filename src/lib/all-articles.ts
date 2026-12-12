@@ -19,6 +19,7 @@ import { articlesPart18 } from "@/lib/articles-part18";
 import { articlesPart19 } from "@/lib/articles-part19";
 import { articlesPart20 } from "@/lib/articles-part20";
 import { articlesPart21 } from "@/lib/articles-part21";
+import { articlesPart22 } from "@/lib/articles-part22";
 
 export const allArticles = [
   ...articles,
@@ -42,4 +43,5 @@ export const allArticles = [
   ...articlesPart19,
   ...articlesPart20,
   ...articlesPart21,
+  ...articlesPart22,
 ];
