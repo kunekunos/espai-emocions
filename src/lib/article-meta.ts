@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "familia-sigue-en-contacte-con-ex",
+    "categoryCA": "Família",
+    "categoryES": "Familia",
+    "titleCA": "La família segueix en contacte amb l'ex: no és un veredicte",
+    "titleES": "Mi familia sigue en contacto con mi ex: no es un veredicto",
+    "excerptCA": "La família segueix en contacte amb l'ex i a tu et fa mal: per què ho fan, per què no és un veredicte sobre la teva decisió i què els pots demanar.",
+    "excerptES": "Si tu familia sigue en contacto con tu ex y a ti te duele, aquí va por qué lo hacen, por qué no es un veredicto sobre tu decisión y qué puedes pedirles.",
+    "datePublished": "2026-12-14"
+  },
+  {
     "slug": "miedo-a-hablar-en-publico",
     "categoryCA": "Ansietat",
     "categoryES": "Ansiedad",

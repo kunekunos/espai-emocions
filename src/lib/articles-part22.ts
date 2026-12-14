@@ -375,4 +375,349 @@ export const articlesPart22: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 2. familia-sigue-en-contacte-con-ex (Família, 2026-12-14)
+  // --------------------------------------------------------------------------
+  {
+    slug: "familia-sigue-en-contacte-con-ex",
+    categoryCA: "Família",
+    categoryES: "Familia",
+    titleCA: "La família segueix en contacte amb l'ex: no és un veredicte",
+    titleES: "Mi familia sigue en contacto con mi ex: no es un veredicto",
+    excerptCA:
+      "La família segueix en contacte amb l'ex i a tu et fa mal: per què ho fan, per què no és un veredicte sobre la teva decisió i què els pots demanar.",
+    excerptES:
+      "Si tu familia sigue en contacto con tu ex y a ti te duele, aquí va por qué lo hacen, por qué no es un veredicto sobre tu decisión y qué puedes pedirles.",
+    datePublished: "2026-12-14",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Hi ha dues pèrdues en una ruptura, i només una en té, de nom. La primera és la parella: se'n parla, se'n plora. Fins i tot ja té articles. La segona arriba setmanes o mesos després, quan descobreixes que la teva família segueix en contacte amb l'ex. A més, el teu pare encara li guarda un tros de coca de Sant Joan, com cada any. El teu germà encara veu els partits amb ell. A la consulta de psicologia de Barcelona, aquesta segona pèrdua arriba cada desembre, i gairebé sempre amb la mateixa pregunta: per què em fa tan mal, si ho havia deixat enrere?",
+      },
+      {
+        type: "paragraph",
+        text: "Et sona, aquesta escena? Doncs va d'això, aquest article.",
+      },
+      {
+        type: "heading",
+        text: "Quan la família segueix en contacte amb l'ex: la pèrdua que ningú no nomena",
+      },
+      {
+        type: "paragraph",
+        text: "La segona pèrdua és la pèrdua del lloc que l'ex ocupava dins la teva família. Així de senzill i així d'enrevessat. Quan una parella es trenca, el vincle amorós s'acaba; en canvi, el vincle que la teva família havia construït amb aquella persona no s'acaba necessàriament. Els teus pares l'estimaven per motius seus, i amb una història que també és seva. La importància d'aquesta segona pèrdua és que toca una cosa que donaves per teva: la casa d'on vens. Per tant, ja no saps qui hi és ben rebut i qui no, i aquesta incertesa no la recull cap dol que tingui manual.",
+      },
+      {
+        type: "paragraph",
+        text: "Ningú no t'ha explicat que la casa també es reparteix.",
+      },
+      {
+        type: "paragraph",
+        text: "La psicologia del dol ho descriu bé. A més de perdre la persona, perds el món compartit que havíeu construït: els amics, els llocs, la rutina del dissabte. La família d'origen formava part d'aquest món. De fet, quan la teva mare preguntava per l'ex, era una manera de preguntar per tu. Ara bé, ara la pregunta arriba per una altra porta, i ningú no t'ha ensenyat com respondre-la.",
+      },
+      {
+        type: "heading",
+        text: "Per què la família no talla el vincle",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta, quan surt aquest tema, la primera reacció acostuma a ser la ràbia. La pregunta és sempre la mateixa: de part de qui sou? Per tant, abans de demanar res, val la pena entendre què fa la família amb aquell contacte. Quan la família segueix en contacte amb l'ex, normalment hi ha diverses coses en joc, i cap no és un veredicte sobre tu.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera és que la família també ha perdut algú. L'ex va ser, durant anys, el noi que arreglava l'ordinador del pare o la noia que acompanyava la mare al metge. De fet, molts pares viuen la ruptura del fill com una pèrdua seva. En aquest sentit, mantenir el contacte és la seva manera de no perdre-ho tot.",
+      },
+      {
+        type: "paragraph",
+        text: "La segona és la informació. La família només coneix la seva versió de la història: la persona que venia a dinar els diumenges. En canvi, no va veure la cuina a les onze de la nit. Per tant, no té els motius pels quals vas marxar, i tu no li has donat. I no cal que ho facis. Aleshores el contacte els sembla el més natural del món.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha, a més, un tercer motiu, i de vegades és l'incòmode. El vincle amb l'ex pot ser la manera que té la família de dir-te, sense dir-ho, que no estava d'acord amb la ruptura, o que encara no accepta la teva soledat. Això no ho admetran, i tu tampoc no ho podràs demostrar. Tanmateix, ho notes. I quan ho notes, el que havies deixat tancat es torna a obrir.",
+      },
+      {
+        type: "heading",
+        text: "El dubte que torna quan el nom surt a taula",
+      },
+      {
+        type: "paragraph",
+        text: "Fa poc, una dona de quaranta-nou anys em va ensenyar una foto al mòbil. Separada feia divuit mesos, encara no havia vingut a consulta per això. La foto era el sopar d'aniversari de la seva mare. A la dreta de la mare, el seu ex, que havia portat el pastís. Ella no hi era. «No em molesta que el vegin», em va dir. «Em molesta saber-ho sempre l'últim».",
+      },
+      {
+        type: "paragraph",
+        text: "Vam estar una estona parlant de la foto i, de fet, el que li feia mal no era el pastís. Era una frase de la seva tieta: «ja veus, ell sempre ha estat tan bo». Una frase de res, dita amb afecte. Però ella se'n va anar a casa amb una pregunta que creia enterrada: si tothom el veu tan bé, em vaig equivocar jo?",
+      },
+      {
+        type: "paragraph",
+        text: "Quants cops has rumiat això mateix després d'un dinar familiar? Sospito que més d'una.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquesta és, de fet, la part que gairebé ningú no nomena. El que fa mal del contacte entre la família i l'ex té dues capes. Una és la lleialtat: la sensació que la teva família seu a l'altra banda de la taula. L'altra és el dubte sobre la teva decisió, que el dol ja havia anat tancant i que una foto reobre en un segon. Per això, de vegades, la ràbia que sents mira dues bandes: la de la família i la de tu.",
+      },
+      {
+        type: "heading",
+        text: "Què pots demanar i què no",
+      },
+      {
+        type: "paragraph",
+        text: "Anem al pràctic. Pots demanar coses a la teva família. Però no pots demanar-les totes, i saber quines sí és el que estalvia baralls.",
+      },
+      {
+        type: "paragraph",
+        text: "El que no pots demanar és que deixin de voler bé a l'ex. L'afecte no es gestiona per decret i, a més, si demanes que triïn entre vosaltres dos, normalment hi perds tu. Tampoc no pots demanar que canviïn d'opinió sobre la ruptura, ni que reconeguin que tenies raó. Això no depèn de tu.",
+      },
+      {
+        type: "paragraph",
+        text: "El que sí pots demanar té a veure amb la informació i amb la logística. Per exemple, que no et facin de missatger. També pots demanar que no et diguin res de l'ex si tu no ho demanes, perquè cada detall és una petita dosi. I que, si el conviden a un àpat on hi seràs tu, te'n parlin abans, no quan ja seu a taula.",
+      },
+      {
+        type: "paragraph",
+        text: "I si hi ha fills? Aleshores la cosa canvia de forma. De fet, el contacte de la família amb l'ex pot ser bo per a ells, i demanar que s'acabi seria demanar-los que triïn entre tu i el seu pare o la seva mare. En aquest sentit, el que pots demanar és una mica d'ordre: que els àpats no es converteixin en escenes i que ningú no us convidi tots dos sense avisar.",
+      },
+      {
+        type: "paragraph",
+        text: "Finalment, hi ha una cosa que gairebé sempre funciona millor que la prohibició: la transparència. A la consulta ho veig cada any. El que més fa mal, sovint, és descobrir-ho al mig del sopar. Saber-ho abans, amb naturalitat, ho canvia tot. Quina de les tres coses necessites tu, abans del proper àpat?",
+      },
+      {
+        type: "heading",
+        text: "Com es treballa quan això ja porta anys",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una part d'aquest dolor que no es resol amb una conversa. A vegades la família no canvia, i ho diu claríssimament: «és que ell és com un fill per a mi». Així doncs, quan la persona arriba a consulta amb això, la feina té dos fronts.",
+      },
+      {
+        type: "paragraph",
+        text: "El primer és separar els dos dols. El de la parella i el de la família que no et fa de banda. Sovint van barrejats, i la persona els sent com un sol malestar que no acaba de tancar. De fet, nomenar-los per separat ja alleuja, perquè cadascun demana coses diferents: un demana plorar i l'altre demana una posició.",
+      },
+      {
+        type: "paragraph",
+        text: "El segon és trobar la frase. Una frase sencera, dita sense càrrega, que digui el que necessites i el que no, sense acusar ningú. Per exemple: «No us demano que deixeu de veure'l. Us demano que no em conteu com li va, i que em parleu abans de convidar-lo». A la consulta l'assagem. La primera vegada surt amb ira; la tercera ja surt teva.",
+      },
+      {
+        type: "paragraph",
+        text: "I hi ha un tercer front, el més silenciós: el dol per la família que hauries volgut. La que et recolzés incondicionalment, la que escoltés la teva versió abans de jutjar. Aquesta família potser no existeix, i no perquè la teva sigui dolenta: perquè cap família no pertany a una sola persona. Acceptar-ho és deixar d'esperar un veredicte que no arribarà. Al capdavall, això deixa espai per a una altra cosa: viure la teva decisió sense necessitar l'aprovació de ningú.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre la família i l'ex",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És normal que la meva família segueixi veient el meu ex?",
+            answer:
+              "Sí, i de fet és molt més habitual del que es publica. Moltes vegades, les famílies mantenen el vincle amb una exparella que van estimar, sobretot si la relació va ser llarga. El que cal mirar és com ho fan, i si tenen en compte com t'afecta a tu.",
+          },
+          {
+            question: "Puc demanar que triïn entre jo i l'ex?",
+            answer:
+              "Pots, però gairebé mai surt bé. Per tant, et convido a demanar altres coses: que no et facin missatger i que no et donin notícies. Finalment, que t'avisin dels convidats. A més, si hi ha fills, el contacte amb l'ex forma part de la vida dels fills, i no convé convertir-lo en un camp de batalla.",
+          },
+          {
+            question: "Em fa mal perquè encara l'estimo?",
+            answer:
+              "A vegades sí, però no sempre. De fet, sovint el que fa mal és una altra cosa: la sensació que la teva família seu a l'altra banda, o el dubte sobre la teva decisió. En aquest sentit, el dolor per la foto del sopar parla més de la família que de l'ex.",
+          },
+          {
+            question: "Fa dos anys i encara em fa mal. És normal?",
+            answer:
+              "El dol no té calendari, però sí senyals. Si el malestar torna cada cop que el nom surt a taula, si evites trucar a casa o si la ràbia amb la teva família ha substituït la conversa, val la pena mirar-ho amb un psicòleg. Moltes vegades darrere d'això hi ha una ferida de lleialtat que encara no s'ha pogut dir, i això es treballa molt bé en teràpia.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "La propera vegada que el nom surti a taula",
+      },
+      {
+        type: "paragraph",
+        text: "Ja ve Nadal i, amb ell, les invitacions. Per tant, et proposo una cosa concreta per a aquest any. Abans del proper àpat familiar, decideix la frase que diràs quan el nom de l'ex aparegui. Curta, teva, sense càrrega. Per exemple: «Entenc que el veieu; jo prefereixo que no me n'expliqueu com li va». Després, digue-la en veu alta a la teva parella o a un amic abans del dinar. A la consulta ho fem cada desembre i, de fet, qui arriba amb la frase assajada arriba amb una altra postura.",
+      },
+      {
+        type: "paragraph",
+        text: "Si vols aprofundir en el dol de la ruptura, tens «El dol d'una ruptura de parella: quan la casa es buida». I si, a més, tens una relació amb la teva ex que tampoc no acaba de tancar, tens «Amistat amb una ex parella: quan el vincle no s'acaba». Per parlar amb els pares sense que es faci malbé, «Converses pendents amb els teus pares abans que sigui tard».",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i per a parelles, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si la família segueix en contacte amb l'ex i això et reobre cada vegada el que havies tancat, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Podem mirar junts què demanes i què ja pots deixar d'esperar.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/duelo-ruptura-de-pareja", label: "«El dol d'una ruptura de parella: quan la casa es buida», l'article" },
+          { url: "/blog/amistad-con-expareja", label: "«Amistat amb una ex parella: quan el vincle no s'acaba», l'article" },
+          { url: "/blog/conversaciones-pendientes-con-tus-padres", label: "«Converses pendents amb els teus pares abans que sigui tard», l'article" },
+          { url: "/terapia-duelo-barcelona", label: "Teràpia de dol a Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "En una ruptura hay dos pérdidas, y solo una tiene nombre. La primera es la pareja: se habla de ella, se llora. Hasta tiene artículos. La segunda llega semanas o meses después, cuando descubres que tu familia sigue en contacto con tu ex. Además, tu madre todavía le manda la felicitación de cumpleaños, como cada año. Tu hermano todavía ve los partidos con él. En la consulta de psicología de Barcelona, esta segunda pérdida llega cada diciembre, y casi siempre con la misma pregunta: por qué me duele tanto, si ya lo había dejado atrás.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Te suena esta escena? Pues de esto va este artículo.",
+      },
+      {
+        type: "heading",
+        text: "Cuando la familia sigue en contacto con tu ex: la pérdida que nadie nombra",
+      },
+      {
+        type: "paragraph",
+        text: "La segunda pérdida es la pérdida del lugar que tu ex ocupaba dentro de tu familia. Así de simple y así de enredado. Cuando una pareja se rompe, el vínculo amoroso se acaba; en cambio, el vínculo que tu familia había construido con esa persona no se acaba necesariamente. Tus padres le querían por motivos suyos, y con una historia que también es suya. La importancia de esta segunda pérdida es que toca algo que dabas por tuyo: la casa de la que vienes. Por tanto, ya no sabes quién es bien recibido allí y quién no, y esa incertidumbre no la recoge ningún duelo que tenga manual.",
+      },
+      {
+        type: "paragraph",
+        text: "Nadie te ha explicado que la casa también se reparte.",
+      },
+      {
+        type: "paragraph",
+        text: "La psicología del duelo lo describe bien. Además de perder a la persona, pierdes el mundo compartido que habíais construido: los amigos, los lugares, la rutina del sábado. La familia de origen formaba parte de ese mundo. De hecho, cuando tu madre preguntaba por tu ex, era una manera de preguntar por ti. Ahora bien, ahora la pregunta llega por otra puerta, y nadie te ha enseñado cómo responderla.",
+      },
+      {
+        type: "heading",
+        text: "Por qué la familia no corta el vínculo",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta, cuando sale este tema, la primera reacción suele ser la rabia. La pregunta es siempre la misma: ¿de parte de quién estáis? Por tanto, antes de pedir nada, vale la pena entender qué hace la familia con ese contacto. Cuando la familia sigue en contacto con tu ex, normalmente hay varias cosas en juego, y ninguna es un veredicto sobre ti.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera es que la familia también ha perdido a alguien. Tu ex fue, durante años, el chico que arreglaba el ordenador del padre o la chica que acompañaba a la madre al médico. De hecho, muchos padres viven la ruptura de su hijo como una pérdida propia. En este sentido, mantener el contacto es su manera de no perderlo todo.",
+      },
+      {
+        type: "paragraph",
+        text: "La segunda es la información. La familia solo conoce su versión de la historia: la persona que venía a comer los domingos. En cambio, no vio la cocina a las once de la noche. Por tanto, no tiene los motivos por los que te fuiste, y tú no se los has dado. Y no hace falta que lo hagas. Entonces el contacto les parece lo más natural del mundo.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay, además, un tercer motivo, y a veces es el incómodo. El vínculo con tu ex puede ser la manera que tiene la familia de decirte, sin decirlo, que no estaba de acuerdo con la ruptura, o que todavía no acepta tu soledad. Eso no lo van a admitir, y tú tampoco vas a poder demostrarlo. Sin embargo, lo notas. Y cuando lo notas, lo que habías dejado cerrado se vuelve a abrir.",
+      },
+      {
+        type: "heading",
+        text: "La duda que vuelve cuando el nombre sale en la mesa",
+      },
+      {
+        type: "paragraph",
+        text: "Hace poco, una mujer de cuarenta y nueve años me enseñó una foto en el móvil. Separada desde hacía dieciocho meses, todavía no había venido a consulta por esto. La foto era la cena de cumpleaños de su madre. A la derecha de la madre, su ex, que había traído la tarta. Ella no estaba. «No me molesta que le vean», me dijo. «Me molesta enterarme siempre la última».",
+      },
+      {
+        type: "paragraph",
+        text: "Estuvimos un rato hablando de la foto y, de hecho, lo que le dolía no era la tarta. Era una frase de su tía: «ya ves, él siempre ha sido tan bueno». Una frase de nada, dicha con cariño. Pero ella se fue a casa con una pregunta que creía enterrada: si todo el mundo le ve tan bien, ¿me equivoqué yo?",
+      },
+      {
+        type: "paragraph",
+        text: "¿Cuántas veces has rumiado esto mismo después de una comida familiar? Sospecho que más de una.",
+      },
+      {
+        type: "paragraph",
+        text: "Esta es, de hecho, la parte que casi nadie nombra. Lo que duele del contacto entre la familia y tu ex tiene dos capas. Una es la lealtad: la sensación de que tu familia se sienta en el otro lado de la mesa. La otra es la duda sobre tu decisión, que el duelo ya había ido cerrando y que una foto reabre en un segundo. Por eso, a veces, la rabia que sientes mira a dos bandas: la de la familia y la tuya.",
+      },
+      {
+        type: "heading",
+        text: "Qué puedes pedir y qué no",
+      },
+      {
+        type: "paragraph",
+        text: "Vamos a lo práctico. Puedes pedir cosas a tu familia. Pero no puedes pedirlas todas, y saber cuáles sí es lo que ahorra discusiones.",
+      },
+      {
+        type: "paragraph",
+        text: "Lo que no puedes pedir es que dejen de querer a tu ex. El afecto no se gestiona por decreto y, además, si pides que elijan entre vosotros dos, normalmente pierdes tú. Tampoco puedes pedir que cambien de opinión sobre la ruptura, ni que reconozcan que tenías razón. Eso no depende de ti.",
+      },
+      {
+        type: "paragraph",
+        text: "Lo que sí puedes pedir tiene que ver con la información y con la logística. Por ejemplo, que no te hagan de mensajero. También puedes pedir que no te digan nada de tu ex si tú no lo pides, porque cada detalle es una pequeña dosis. Y que, si le invitan a una comida donde estarás tú, te lo digan antes, no cuando ya está sentado a la mesa.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y si hay hijos? Entonces la cosa cambia de forma. De hecho, el contacto de la familia con tu ex puede ser bueno para ellos, y pedir que se acabe sería pedirles que elijan entre tú y su padre o su madre. En este sentido, lo que puedes pedir es un poco de orden: que las comidas no se conviertan en escenas y que nadie os invite a los dos sin avisar.",
+      },
+      {
+        type: "paragraph",
+        text: "Finalmente, hay una cosa que casi siempre funciona mejor que la prohibición: la transparencia. En consulta lo veo cada año. Lo que más duele, a menudo, es descubrirlo en mitad de la cena. Saberlo antes, con naturalidad, lo cambia todo. ¿Cuál de estas cosas necesitas tú antes de la próxima comida?",
+      },
+      {
+        type: "heading",
+        text: "Cómo se trabaja cuando esto ya lleva años",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una parte de este dolor que no se resuelve con una conversación. A veces la familia no cambia, y lo dice clarísimamente: «es que él es como un hijo para mí». Así pues, cuando la persona llega a consulta con eso, el trabajo tiene dos frentes.",
+      },
+      {
+        type: "paragraph",
+        text: "El primero es separar los dos duelos. El de la pareja y el de la familia que no se pone de tu parte. A menudo van mezclados, y la persona los siente como un solo malestar que no acaba de cerrar. De hecho, nombrarlos por separado ya alivia, porque cada uno pide cosas distintas: uno pide llorar y el otro pide una postura.",
+      },
+      {
+        type: "paragraph",
+        text: "El segundo es encontrar la frase. Una frase entera, dicha sin carga, que diga lo que necesitas y lo que no, sin acusar a nadie. Por ejemplo: «No os pido que dejéis de verle. Os pido que no me contéis cómo le va, y que me habléis antes de invitarle». En consulta la ensayo. La primera vez sale con rabia; la tercera ya sale tuya.",
+      },
+      {
+        type: "paragraph",
+        text: "Y hay un tercer frente, el más silencioso: el duelo por la familia que habrías querido. La que te respaldara incondicionalmente, la que escuchara tu versión antes de juzgar. Esa familia quizá no existe, y no porque la tuya sea mala: porque ninguna familia pertenece a una sola persona. Aceptarlo es dejar de esperar un veredicto que no llegará. Al final, eso deja espacio para otra cosa: vivir tu decisión sin necesitar la aprobación de nadie.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre la familia y tu ex",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es normal que mi familia siga viendo a mi ex?",
+            answer:
+              "Sí, y de hecho es mucho más habitual de lo que se publica. Muchas veces, las familias mantienen el vínculo con una expareja a la que quisieron, sobre todo si la relación fue larga. Lo que hay que mirar es cómo lo hacen, y si tienen en cuenta cómo te afecta a ti.",
+          },
+          {
+            question: "¿Puedo pedir que elijan entre yo y mi ex?",
+            answer:
+              "Puedes, pero casi nunca sale bien. Por tanto, te invito a pedir otras cosas: que no te hagan de mensajero y que no te den noticias. Finalmente, que te avisen de los invitados. Además, si hay hijos, el contacto con tu ex forma parte de la vida de los hijos, y no conviene convertirlo en un campo de batalla.",
+          },
+          {
+            question: "¿Me duele porque todavía le quiero?",
+            answer:
+              "A veces sí, pero no siempre. De hecho, a menudo lo que duele es otra cosa: la sensación de que tu familia se sienta en el otro lado, o la duda sobre tu decisión. En este sentido, el dolor por la foto de la cena habla más de la familia que de tu ex.",
+          },
+          {
+            question: "Hace dos años y todavía me duele. ¿Es normal?",
+            answer:
+              "El duelo no tiene calendario, pero sí señales. Si el malestar vuelve cada vez que el nombre sale en la mesa, si evitas llamar a casa o si la rabia con tu familia ha sustituido a la conversación, vale la pena mirarlo con un psicólogo. Muchas veces detrás de esto hay una herida de lealtad que todavía no se ha podido decir, y eso se trabaja muy bien en terapia.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "La próxima vez que el nombre salga en la mesa",
+      },
+      {
+        type: "paragraph",
+        text: "Ya llega la Navidad y, con ella, las invitaciones. Por tanto, te propongo algo concreto para este año. Antes de la próxima comida familiar, decide la frase que dirás cuando el nombre de tu ex aparezca. Corta, tuya, sin carga. Por ejemplo: «Entiendo que le veis; yo prefiero que no me contéis cómo le va». Después, dila en voz alta a tu pareja o a un amigo antes de la comida. En consulta lo hacemos cada diciembre y, de hecho, quien llega con la frase ensayada llega con otra postura.",
+      },
+      {
+        type: "paragraph",
+        text: "Si quieres profundizar en el duelo de la ruptura, tienes «El duelo de una ruptura de pareja: cuando la casa se vacía». Y si, además, tienes una relación con tu ex que tampoco acaba de cerrar, tienes «Amistad con una expareja: cuando el vínculo no termina». Para hablar con tus padres sin que se estropee, «Conversaciones pendientes con tus padres antes de que sea tarde».",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y para parejas, con psicólogos colegiados, en consulta u online. Así pues, si tu familia sigue en contacto con tu ex y eso te reabre cada vez lo que habías cerrado, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Podemos mirar juntos qué pides y qué ya puedes dejar de esperar.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/duelo-ruptura-de-pareja", label: "«El duelo de una ruptura de pareja: cuando la casa se vacía», el artículo" },
+          { url: "/blog/amistad-con-expareja", label: "«Amistad con una expareja: cuando el vínculo no termina», el artículo" },
+          { url: "/blog/conversaciones-pendientes-con-tus-padres", label: "«Conversaciones pendientes con tus padres antes de que sea tarde», el artículo" },
+          { url: "/terapia-duelo-barcelona", label: "Terapia de duelo en Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
