@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "dependencia-emocional",
+    "categoryCA": "Teràpia de parella",
+    "categoryES": "Terapia de pareja",
+    "titleCA": "Dependència emocional: quan la teva calma depèn de l'altre",
+    "titleES": "Dependencia emocional: cuando tu calma depende del otro",
+    "excerptCA": "La dependència emocional té poc a veure amb estimar molt i molt a veure amb com vas aprendre a calmar-te. Què la sosté i com es treballa en teràpia.",
+    "excerptES": "La dependencia emocional tiene poco que ver con amar mucho y mucho con cómo aprendiste a calmarte. Qué la sostiene y cómo se trabaja en terapia.",
+    "datePublished": "2026-12-16"
+  },
+  {
     "slug": "familia-sigue-en-contacte-con-ex",
     "categoryCA": "Família",
     "categoryES": "Familia",

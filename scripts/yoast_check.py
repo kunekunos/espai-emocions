@@ -63,7 +63,9 @@ def blocks_to_text(seg):
         if m.group(1):
             parts.append(("\n\n## " + m.group(1) + "\n\n"))
         elif m.group(2):
-            parts.append(m.group(2) + " ")
+            # cada parrafo es un bloque propio: separar con doble salto para que
+            # el umbral "parrafos <=150 palabras" mida parrafos reales, no secciones
+            parts.append(m.group(2) + "\n\n")
         else:
             parts.append("<h3>" + m.group(3) + "</h3><p>" + m.group(4) + "</p> ")
     return "".join(parts)

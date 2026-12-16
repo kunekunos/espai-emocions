@@ -720,4 +720,337 @@ export const articlesPart22: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 3. dependencia-emocional (Teràpia de parella, 2026-12-16)
+  // --------------------------------------------------------------------------
+  {
+    slug: "dependencia-emocional",
+    categoryCA: "Teràpia de parella",
+    categoryES: "Terapia de pareja",
+    titleCA: "Dependència emocional: quan la teva calma depèn de l'altre",
+    titleES: "Dependencia emocional: cuando tu calma depende del otro",
+    excerptCA:
+      "La dependència emocional té poc a veure amb estimar molt i molt a veure amb com vas aprendre a calmar-te. Què la sosté i com es treballa en teràpia.",
+    excerptES:
+      "La dependencia emocional tiene poco que ver con amar mucho y mucho con cómo aprendiste a calmarte. Qué la sostiene y cómo se trabaja en terapia.",
+    datePublished: "2026-12-16",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "A la consulta de Barcelona, la dependència emocional normalment no arriba amb aquest nom. Arriba amb una pregunta entrebaixada, després d'una pausa llarga: «estic demanant massa?». Fa poc la va fer un home de quaranta-dos anys amb una feina consolidada i una parella de sis anys. De fet, em va dir que no era gelós ni tòxic, i tenia raó en tots dos. Ara bé, cada vegada que ella trigava a respondre un missatge, ell ho deixava tot per mirar el mòbil. Tornava a mirar. I una tercera vegada. Quan la resposta arribava, el cos se li relaxava d'una manera que ell mateix trobava estranya.",
+      },
+      {
+        type: "paragraph",
+        text: "I tu, què fas quan triguen a respondre't? Per exemple, has comptat els minuts alguna vegada? Si és així, aquest article va per tu.",
+      },
+      {
+        type: "heading",
+        text: "Dependència emocional: què és i què no és",
+      },
+      {
+        type: "paragraph",
+        text: "La dependència emocional és una manera de regular les emocions en què la calma depèn d'una altra persona. La persona necessita saber que l'altra és a prop, disponible o d'acord per poder estar tranquil·la. La importància d'aquest patró és que no es queda a l'amor: normalment es desplaça a les decisions, als plans i a la manera de passar el dia.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha un mite que convé desfer de seguida: la idea que la dependència emocional és estimar massa. A la consulta veig persones que estimen amb la mateixa intensitat i que, tanmateix, viuen l'amor de manera molt diferent. La diferència no és la quantitat d'afecte. És si tens altres maneres de tornar a la calma quan l'altre no hi és.",
+      },
+      {
+        type: "paragraph",
+        text: "També cal dir què no és. No és una etiqueta per penjar a ningú ni una sentència sobre qui ets. De fet, és un patró après, i el que s'aprèn es pot reaprendre, encara que no sigui ràpid ni còmode. Ara bé, on ho notes tu: quan l'altre tarda a respondre, quan surt sense tu o quan diu que no?",
+      },
+      {
+        type: "heading",
+        text: "Com s'instal·la: el termòmetre prestat",
+      },
+      {
+        type: "paragraph",
+        text: "Tinc una imatge que m'ajuda a explicar-ho a la consulta. De fet, és la del termòmetre prestat. Qui viu una dependència emocional no porta el termòmetre a dins: el porta l'altre. Per saber si està bé, mira la cara de l'altre, el to del missatge, el temps que triga a respondre. Així doncs, la calma és sempre una informació que arriba de fora. I això esgota.",
+      },
+      {
+        type: "paragraph",
+        text: "Com s'arriba aquí? Normalment, de mica en mica. A vegades, a casa, la calma també era un afer extern: un ambient que canviava segons l'humor d'algú, i tu vas aprendre de jove a llegir-lo per poder-hi estar. En aquest sentit, el patró va ser una solució. Per exemple, la persona que anticipava els enfadaments de casa seva va aprendre una habilitat que avui li surt cara.",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, no tot és d'origen familiar. De fet, hi ha dependència emocional que arriba després d'una relació llarga en què tot es feia junts, o després d'una traïció que va deixar el terra insegur. Els estils d'apego expliquen una part, i si vols aprofundir-hi tens l'article «Estils d'apego en adults: per què reps els mateixos vincles». La resta l'explica el context actual.",
+      },
+      {
+        type: "heading",
+        text: "El que veig a la consulta: dues preguntes que ja ho diuen gairebé tot",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta no cal cap qüestionari per començar. Faig dues preguntes molt senzilles i, de fet, la primera ja diu molt. «Si li escrius i no et respon en dues hores, què fas?» Les respostes solen ser clares: tornar a escriure, mirar si està en línia, preguntar a algú si sap res de la seva parella. A més, algunes persones reconeixen que no poden concentrar-se en res fins que arriba la resposta.",
+      },
+      {
+        type: "paragraph",
+        text: "La segona pregunta és el mapa de decisions. Junts fem la llista de decisions de les darreres quatre setmanes. Per exemple: què sopar, quin regal comprar, si acceptar una feina nova, com respondre un correu difícil. Després marquem les que es van prendre sense consultar. Quan gairebé totes tenen marca, apareix el patró: la pròpia vida es decideix amb permís. De fet, l'home del principi va descobrir que no havia anat sol al cinema des feia sis anys, perquè sempre li havia semblat que una pel·lícula vista sense ella no comptava.",
+      },
+      {
+        type: "paragraph",
+        text: "Un pacient em va dir una cosa que ho resumeix força bé. «No sé si vull deixar la feina. Primer li ho he de dir a la meva dona, perquè sense la seva mirada no ho veig». Fixa-t'hi: la decisió era seva i el dubte era seu. De fet, necessitava l'altra mirada per poder pensar. Per a mi, el nucli de la dependència emocional és això: allò que no pots fer sense l'altre.",
+      },
+      {
+        type: "heading",
+        text: "El preu que no es veu: l'altre com a encarregat de la teva calma",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una part d'això que gairebé no s'explica: la dependència emocional també té un cost relacional. De fet, quan la teva calma depèn de l'altre, l'altre acaba sent l'encarregat de mantenir-la, i ningú no li ha demanat aquest paper. De mica en mica, el missatge que rep és clar: «si avui no estàs disponible, jo passo mala nit».",
+      },
+      {
+        type: "paragraph",
+        text: "A la teràpia de parella ho veig sovint des de les dues bandes. Una persona explica que l'altre no li deixa espai; l'altra, que l'any passat va demanar una mica de tranquil·litat i encara se'n sent culpable. Per tant, ningú no fa res de dolent. Normalment, el sistema s'ha anat ajustant fins que una persona fa de bombona d'oxigen i l'altra ha oblidat com respira sola.",
+      },
+      {
+        type: "paragraph",
+        text: "Quina de les dues posicions et sona més: la de qui demana o la de qui ho sosté? Ara bé, hi ha una paradoxa que val la pena dir. Molta gent amb dependència emocional controla per por de perdre, i el control, amb el temps, allunya el que volia retenir. Per exemple, l'altre necessita espai, i demanar-ne no és cap abandonament. Si aquesta part us toca de prop, tens «Necessitar espai en la parella sense que sigui abandó».",
+      },
+      {
+        type: "heading",
+        text: "Com es treballa la dependència emocional en teràpia",
+      },
+      {
+        type: "paragraph",
+        text: "T'ho confesso abans de començar: la feina no és espectacular. No hi ha cap frase ni cap exercici que ho canviï tot en una sessió. De fet, el canvi arriba de manera avorrida, repetint coses petites fins que deixen de fer por.",
+      },
+      {
+        type: "paragraph",
+        text: "Primer fem el mapa de quan passa: amb qui, a quines hores, després de què. A vegades el mapa ja mostra que la dependència no és a tot arreu, i això alleuja.",
+      },
+      {
+        type: "paragraph",
+        text: "Després venen els buits petits. Per exemple, esperar una resposta sense tornar a escriure durant vint minuts. O fer un pla en solitari un dissabte a la tarda i aguantar la sensació de buit que apareix a mig camí. Cada vegada, la persona comprova una cosa que el patró donava per impossible. Pot estar una estona sense saber. I no es trenca res.",
+      },
+      {
+        type: "paragraph",
+        text: "També treballem la frase pròpia: una frase que digui el que necessites sense demanar permís. «Avui no et trucaré per dir-te bona nit; t'ho diré demà al matí». La primera vegada costa molt. La tercera, tanmateix, surt sola.",
+      },
+      {
+        type: "paragraph",
+        text: "Finalment, ampliem el mapa de fonts de calma. Això vol dir recuperar amistats i projectes que havien quedat en suspens. Si vols mirar aquest costat, tens «Quan la teva parella és la teva única amistat».",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre la dependència emocional",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "La dependència emocional és el mateix que estimar molt?",
+            answer:
+              "No. Estimar molt és una qüestió d'intensitat; la dependència, de regulació. De fet, pots estimar amb tota l'ànima i, alhora, tenir vida pròpia. El senyal d'alerta és un altre: quan l'absència de l'altra persona et deixa sense recursos.",
+          },
+          {
+            question: "Puc tenir dependència emocional sense parella?",
+            answer:
+              "Sí. A vegades el patró apareix amb amistats o familiars, i també amb una feina que demana disponibilitat constant. Per tant, el que miro és què passa dins teu quan ningú no hi és, amb independència de qui tinguis al costat.",
+          },
+          {
+            question: "És culpa de la meva parella?",
+            answer:
+              "Normalment, no. El patró acostuma a ser anterior a aquesta relació. Ara bé, algunes relacions l'alimenten, sobretot les que van a cops de disponibilitat i de distància. En aquest cas, es treballa el vincle alhora que el patró.",
+          },
+          {
+            question: "I si, en començar a soltar, em trobo pitjor?",
+            answer:
+              "Pot passar, i no vol dir que ho estiguis fent malament. Quan el cos s'ha acostumat a calmar-se amb l'altre, quedar-se una estona sense aquest recurs es nota. Normalment la sensació baixa en pocs dies si no la foms enviant més missatges.",
+          },
+          {
+            question: "Quant de temps es tarda?",
+            answer:
+              "Depèn. Hi ha persones que en tres mesos ja han canviat les escenes principals; d'altres porten el patró des de fa molt i necessiten més temps. Així doncs, a la primera sessió acostumem a mirar on ets i a ajustar el ritme.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una nit sense comprovar el mòbil",
+      },
+      {
+        type: "paragraph",
+        text: "Si vols començar pel teu compte, agafa la nit més difícil de la setmana. Per exemple, la de dissabte. Aquella nit, no enviïs el missatge de comprovació, aquell que serveix per saber si tot va bé. Quan aparegui l'impuls d'escriure, atura't trenta segons. Mira on el notes al cos. Després escriu-ho en dues línies. L'endemà, torna a llegir el que vas escriure i comprova si allò que temies ha passat de debò.",
+      },
+      {
+        type: "paragraph",
+        text: "Si el mapa de decisions te surt gairebé tot marcat, o si això ja et dura anys, val la pena treballar-ho amb un psicòleg. No cal esperar a estar esgotat. Si, a més, et costa dir que no, tens l'article sobre la necessitat d'agradar i també «Dir que no costa més que qualsevol sí».",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i per a parelles, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si la dependència emocional et fa passar les nits comptant minuts, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Podem mirar junts on tens el termòmetre i com recuperar-lo.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/estilos-apego-adultos-por-que-repites-los-mismos-vinculos", label: "«Estils d'apego en adults: per què reps els mateixos vincles», l'article" },
+          { url: "/blog/necesitar-espacio-en-la-pareja", label: "«Necessitar espai en la parella sense que sigui abandó», l'article" },
+          { url: "/blog/tu-pareja-tu-unica-amistad", label: "«Quan la teva parella és la teva única amistat», l'article" },
+          { url: "/blog/necesidad-de-agradar", label: "«La necessitat d'agradar: quan el «sí» costa car», l'article" },
+          { url: "/terapia-pareja-barcelona", label: "Teràpia de parella a Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "En la consulta de Barcelona, la dependencia emocional normalmente no llega con ese nombre. Llega con una pregunta en voz baja, después de una pausa larga: «¿estoy pidiendo demasiado?». Hace poco la hizo un hombre de cuarenta y dos años con un trabajo consolidado y una pareja de seis años. De hecho, me dijo que no era celoso ni tóxico, y tenía razón en las dos cosas. Ahora bien, cada vez que ella tardaba en responder un mensaje, lo dejaba todo para mirar el móvil. Volvía a mirar. Y una tercera vez. Cuando la respuesta llegaba, el cuerpo se le relajaba de un modo que él mismo encontraba raro.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y tú qué haces cuando tardan en responderte? Por ejemplo, ¿has contado los minutos alguna vez? Si es así, este artículo va por ti.",
+      },
+      {
+        type: "heading",
+        text: "Dependencia emocional: qué es y qué no es",
+      },
+      {
+        type: "paragraph",
+        text: "La dependencia emocional es una manera de regular las emociones en la que la calma depende de otra persona. La persona necesita saber que la otra está cerca, disponible o de acuerdo para poder estar tranquila. La importancia de este patrón es que no se queda en el amor: normalmente se desplaza a las decisiones, a los planes y a la forma de pasar el día.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay un mito que conviene deshacer de entrada: la idea de que la dependencia emocional es amar demasiado. En consulta veo personas que aman con la misma intensidad y que, sin embargo, viven el amor de manera muy distinta. La diferencia no es la cantidad de afecto. Es si tienes otras maneras de volver a la calma cuando la otra persona no está.",
+      },
+      {
+        type: "paragraph",
+        text: "También conviene decir lo que no es. No es una etiqueta para colgar a nadie ni una sentencia sobre quién eres. De hecho, es un patrón aprendido, y lo que se aprende se puede reaprender, aunque no sea rápido ni cómodo. Ahora bien, ¿dónde lo notas tú: cuando tarda en responder, cuando sale sin ti o cuando dice que no?",
+      },
+      {
+        type: "heading",
+        text: "Cómo se instala: el termómetro prestado",
+      },
+      {
+        type: "paragraph",
+        text: "Tengo una imagen que me ayuda a explicarlo en consulta. De hecho, es la del termómetro prestado. Quien vive una dependencia emocional no lleva el termómetro dentro: lo lleva la otra persona. Para saber si está bien, mira su cara, el tono del mensaje, el tiempo que tarda en responder. Así pues, la calma es siempre una información que llega de fuera. Y eso agota.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Cómo se llega hasta aquí? Normalmente, poco a poco. A veces, en casa, la calma también era un asunto externo: un ambiente que cambiaba según el humor de alguien, y de joven aprendiste a leerlo para poder estar ahí. En este sentido, el patrón fue una solución. Por ejemplo, la persona que anticipaba los enfados de su familia aprendió una habilidad que hoy le sale cara.",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, no todo es de origen familiar. De hecho, hay dependencia emocional que llega después de una relación larga en la que todo se hacía juntos, o después de una traición que dejó el suelo inseguro. Los estilos de apego explican una parte, y si quieres profundizar tienes el artículo «Estilos de apego en adultos: por qué repites los mismos vínculos». El resto lo explica el contexto actual.",
+      },
+      {
+        type: "heading",
+        text: "Lo que veo en consulta: dos preguntas que ya lo dicen casi todo",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta no hace falta ningún cuestionario para empezar. Hago dos preguntas muy sencillas y, de hecho, la primera ya dice mucho. «Si le escribes y no te responde en dos horas, ¿qué haces?». Las respuestas suelen ser claras: volver a escribir, mirar si está en línea, preguntar a alguien si sabe algo de su pareja. Además, algunas personas reconocen que no pueden concentrarse en nada hasta que llega la respuesta.",
+      },
+      {
+        type: "paragraph",
+        text: "La segunda pregunta es el mapa de decisiones. Juntos hacemos la lista de decisiones de las últimas cuatro semanas. Por ejemplo: qué cenar, qué regalo comprar, si aceptar un trabajo nuevo, cómo responder un correo difícil. Después marcamos las que se tomaron sin consultar. Cuando casi todas tienen marca, aparece el patrón: la vida propia se decide con permiso. De hecho, el hombre del principio descubrió que no había ido solo al cine desde hacía seis años, porque siempre le había parecido que una película vista sin ella no contaba.",
+      },
+      {
+        type: "paragraph",
+        text: "Un paciente me dijo algo que lo resume bastante bien. «No sé si quiero dejar el trabajo. Primero tengo que decírselo a mi mujer, porque sin su mirada no lo veo». Fíjate: la decisión era suya y la duda también. De hecho, necesitaba la otra mirada para poder pensar. Para mí, el núcleo de la dependencia emocional es eso: aquello que no puedes hacer sin la otra persona.",
+      },
+      {
+        type: "heading",
+        text: "El precio que no se ve: la otra persona como encargada de tu calma",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una parte de esto que casi no se explica: la dependencia emocional también tiene un coste relacional. De hecho, cuando tu calma depende de la otra persona, esa persona acaba siendo la encargada de mantenerla, y nadie le ha pedido ese papel. Poco a poco, el mensaje que recibe es claro: «si hoy no estás disponible, yo paso mala noche».",
+      },
+      {
+        type: "paragraph",
+        text: "En terapia de pareja lo veo a menudo desde las dos orillas. Una persona explica que la otra no le deja espacio; la otra, que el año pasado pidió un poco de tranquilidad y todavía se siente culpable. Por tanto, nadie hace nada malo. Normalmente, el sistema se ha ido ajustando hasta que una persona hace de bombona de oxígeno y la otra ha olvidado cómo respira sola.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Cuál de las dos posiciones te suena más: la de quien pide o la de quien lo sostiene? Ahora bien, hay una paradoja que vale la pena decir. Mucha gente con dependencia emocional controla por miedo a perder, y el control, con el tiempo, aleja lo que quería retener. Por ejemplo, la otra persona necesita espacio, y pedirlo no es ningún abandono. Si esta parte os toca de cerca, tienes «Necesitar espacio en la pareja sin que sea abandono».",
+      },
+      {
+        type: "heading",
+        text: "Cómo se trabaja la dependencia emocional en terapia",
+      },
+      {
+        type: "paragraph",
+        text: "Te lo confieso antes de empezar: el trabajo no es espectacular. No hay ninguna frase ni ningún ejercicio que lo cambie todo en una sesión. De hecho, el cambio llega de manera aburrida, repitiendo cosas pequeñas hasta que dejan de dar miedo.",
+      },
+      {
+        type: "paragraph",
+        text: "Primero hacemos el mapa de cuándo pasa: con quién, a qué horas, después de qué. A veces el mapa ya muestra que la dependencia no está en todas partes, y eso alivia.",
+      },
+      {
+        type: "paragraph",
+        text: "Después vienen los huecos pequeños. Por ejemplo, esperar una respuesta sin volver a escribir durante veinte minutos. O hacer un plan en solitario un sábado por la tarde y aguantar la sensación de vacío que aparece a mitad de camino. Cada vez, la persona comprueba algo que el patrón daba por imposible. Puede estar un rato sin saber. Y no se rompe nada.",
+      },
+      {
+        type: "paragraph",
+        text: "También trabajamos la frase propia: una frase que diga lo que necesitas sin pedir permiso. «Hoy no te llamo para desearte buenas noches; te lo diré mañana por la mañana». La primera vez cuesta mucho. La tercera, sin embargo, sale sola.",
+      },
+      {
+        type: "paragraph",
+        text: "Finalmente, ampliamos el mapa de fuentes de calma. Esto significa recuperar amistades y proyectos que habían quedado en suspenso. Si quieres mirar este lado, tienes «Cuando tu pareja es tu única amistad».",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre la dependencia emocional",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿La dependencia emocional es lo mismo que amar mucho?",
+            answer:
+              "No. Amar mucho es una cuestión de intensidad; la dependencia, de regulación. De hecho, puedes amar con toda el alma y, a la vez, tener vida propia. La señal de alerta es otra: cuando la ausencia de la otra persona te deja sin recursos.",
+          },
+          {
+            question: "¿Puedo tener dependencia emocional sin pareja?",
+            answer:
+              "Sí. A veces el patrón aparece con amistades o familiares, y también con un trabajo que exige disponibilidad constante. Por tanto, lo que miro es qué pasa dentro de ti cuando no hay nadie, con independencia de a quién tengas al lado.",
+          },
+          {
+            question: "¿Es culpa de mi pareja?",
+            answer:
+              "Normalmente, no. El patrón suele ser anterior a esta relación. Ahora bien, algunas relaciones lo alimentan, sobre todo las que van a golpes de disponibilidad y de distancia. En ese caso, se trabaja el vínculo a la vez que el patrón.",
+          },
+          {
+            question: "¿Y si, al empezar a soltar, me encuentro peor?",
+            answer:
+              "Puede pasar, y no significa que lo estés haciendo mal. Cuando el cuerpo se ha acostumbrado a calmarse con la otra persona, quedarse un rato sin ese recurso se nota. Normalmente la sensación baja en pocos días si no la alimentas enviando más mensajes.",
+          },
+          {
+            question: "¿Cuánto tiempo se tarda?",
+            answer:
+              "Depende. Hay personas que en tres meses ya han cambiado las escenas principales; otras llevan el patrón desde hace mucho y necesitan más tiempo. Así pues, en la primera sesión solemos mirar dónde estás y ajustar el ritmo.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Una noche sin comprobar el móvil",
+      },
+      {
+        type: "paragraph",
+        text: "Si quieres empezar por tu cuenta, elige la noche más difícil de la semana. Por ejemplo, la del sábado. Esa noche, no envíes el mensaje de comprobación, ese que sirve para saber si todo va bien. Cuando aparezca el impulso de escribir, detente treinta segundos. Mira dónde lo notas en el cuerpo. Después escríbelo en dos líneas. Al día siguiente, vuelve a leer lo que escribiste y comprueba si aquello que temías ha pasado de verdad.",
+      },
+      {
+        type: "paragraph",
+        text: "Si el mapa de decisiones te sale casi todo marcado, o si esto ya te dura años, vale la pena trabajarlo con un psicólogo. No hace falta esperar a estar agotado. Si, además, te cuesta decir que no, tienes el artículo sobre la necesidad de agradar y también «Decir no cuesta más que cualquier sí».",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y para parejas, con psicólogos colegiados, en consulta u online. Así pues, si la dependencia emocional te hace pasar las noches contando minutos, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Podemos mirar juntos dónde tienes el termómetro y cómo recuperarlo.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/estilos-apego-adultos-por-que-repites-los-mismos-vinculos", label: "«Estilos de apego en adultos: por qué repites los mismos vínculos», el artículo" },
+          { url: "/blog/necesitar-espacio-en-la-pareja", label: "«Necesitar espacio en la pareja sin que sea abandono», el artículo" },
+          { url: "/blog/tu-pareja-tu-unica-amistad", label: "«Cuando tu pareja es tu única amistad: el amor no basta», el artículo" },
+          { url: "/blog/necesidad-de-agradar", label: "«La necesidad de agradar: cuando el «sí» sale caro», el artículo" },
+          { url: "/terapia-pareja-barcelona", label: "Terapia de pareja en Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
