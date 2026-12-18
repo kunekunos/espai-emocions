@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "agotamiento-trabajo-descanso-no-repone",
+    "categoryCA": "Identitat",
+    "categoryES": "Identidad",
+    "titleCA": "Agotament a la feina: quan dormir més no et refas",
+    "titleES": "Agotamiento en el trabajo: cuando dormir más no te repone",
+    "excerptCA": "L'agotament a la feina no sempre ve de les hores. Quan cada dia fas allò en què no creus, dormir més no refa. Què ho sosté i com es treballa.",
+    "excerptES": "El agotamiento en el trabajo no siempre viene del exceso. Si haces cada día algo en lo que no crees, descansar no repone. Qué lo sostiene y cómo se trabaja.",
+    "datePublished": "2026-12-18"
+  },
+  {
     "slug": "dependencia-emocional",
     "categoryCA": "Teràpia de parella",
     "categoryES": "Terapia de pareja",

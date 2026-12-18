@@ -1053,4 +1053,359 @@ export const articlesPart22: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 4. agotamiento-trabajo-descanso-no-repone (Identitat, 2026-12-18)
+  // --------------------------------------------------------------------------
+  {
+    slug: "agotamiento-trabajo-descanso-no-repone",
+    categoryCA: "Identitat",
+    categoryES: "Identidad",
+    titleCA: "Agotament a la feina: quan dormir més no et refas",
+    titleES: "Agotamiento en el trabajo: cuando dormir más no te repone",
+    excerptCA:
+      "L'agotament a la feina no sempre ve de les hores. Quan cada dia fas allò en què no creus, dormir més no refa. Què ho sosté i com es treballa.",
+    excerptES:
+      "El agotamiento en el trabajo no siempre viene del exceso. Si haces cada día algo en lo que no crees, descansar no repone. Qué lo sostiene y cómo se trabaja.",
+    datePublished: "2026-12-18",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Diumenge al vespre, dos quarts de nou. El sopar ja és fet, el correu de la feina calla i demà no hi ha res que no puguis controlar. I, tanmateix, des de fa setmanes et passa una cosa: un plom a l'estómac quan penses en dilluns. L'agotament a la feina acostuma a arribar així, sense cap setmana catastròfica que ho expliqui.",
+      },
+      {
+        type: "paragraph",
+        text: "Has mirat de resoldre-ho com es resol sempre. Has dormit més, has deixat el mòbil fora de l'habitació, has marxat un cap de setmana. I has tornat amb la mateixa cara. El cos havia reposat una mica. Però el plom era al mateix lloc.",
+      },
+      {
+        type: "paragraph",
+        text: "Si et reconeixes, aquest article parla d'aquest cansament i d'una pregunta que gairebé ningú no es fa quan arriba per primera vegada a un psicòleg a Barcelona: d'on ve l'esforç de veritat.",
+      },
+      {
+        type: "heading",
+        text: "Agotament a la feina: quan l'esforç no és el que creus",
+      },
+      {
+        type: "paragraph",
+        text: "L'agotament a la feina és una sensació de forces acabades que el descans no retorna. Quan l'origen és la quantitat d'hores, el cos es refa en pocs dies. Aleshores el cansament es queda enrere. La importància de distingir-ho és que hi ha un altre cansament, més silenciós, que ve d'allò que la feina et demana callar cada dia.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una imatge que ho explica molt bé: un got amb una escletxa. Hi pots abocar tanta aigua com vulguis: dormir, vacances, esport, un cap de setmana fora. L'aigua entra, el got sembla ple un instant i, al cap d'una estona, la base és igual de seca. Per tant, el problema no és quant aboques. És on se'n va.",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, això no vol dir que el descans no serveixi. Serveix, i de fet en necessites. El que no pot fer és tancar una escletxa. Per això, quan l'agotament a la feina no cedeix, abans de mirar les hores val la pena mirar què fas amb elles.",
+      },
+      {
+        type: "heading",
+        text: "Allò que la feina et demana callar",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta ho veig sovint: persones amb feines estables que arriben amb un agotament a la feina que no saben explicar. Cap d'elles diria que té la feina més dura de l'oficina. Hi ha una cosa que es repeteix: durant la setmana fan alguna cosa que no firmarien amb el seu nom. Signar un informe que saben que diu el que convé. Riure's d'una broma que no els fa gràcia. Vendre un producte que no comprarien. Callar en una reunió on algú diu una injustícia.",
+      },
+      {
+        type: "paragraph",
+        text: "Cadascuna d'aquestes coses dura segons. Tanmateix, el que et costa és l'esforç de fer dues coses alhora: mirar la situació i fer veure que no la veus. Ho fas tan bé que ningú no se n'adona. Per això, el que comença com una discrepància petita entre el que creus i el que fas es torna una manera d'estar tot el dia.",
+      },
+      {
+        type: "paragraph",
+        text: "En psicologia això té nom: lesió moral. La recerca amb personal sanitari també n'ha parlat molt. La ferida que apareix quan saps quin seria l'acte correcte i les circumstàncies et fan fer-ne un altre. El terme va néixer als hospitals, però el fenomen no s'hi queda: també el trobo a les asseguradores, a l'administració, a les cuines dels restaurants. On hi ha algú que sap què hauria de fer i no pot fer-ho.",
+      },
+      {
+        type: "paragraph",
+        text: "I el cos ho apunta. El plom del dilluns, el son que no va enlloc, la irritabilitat de divendres a la tarda amb la parella. T'ho confesso: quan algú ve amb «estic cansat, però no sé de què», és una de les primeres coses que miro. Per tant, et demano que pensis en la teva setmana. Quin dia et va costar més fer la teva feina?",
+      },
+      {
+        type: "heading",
+        text: "El got buit no és burnout",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí cal ser just amb el cansament clàssic, el que ve de la càrrega d'hores. Existeix, i té tractament. Si vols mirar la diferència entre cansar-se i patir burnout, tens l'article «Burnout o cansament: com distingir l'agotament del cansament normal». Ara bé, hi ha una diferència que m'interessa en aquest article.",
+      },
+      {
+        type: "paragraph",
+        text: "El burnout es nodreix de l'excés. L'altre, del que jo anomenaria la discrepància. Per tant, el consell habitual de baixar el ritme i posar límits s'hi queda curt. Pots reduir hores i mantenir l'escletxa oberta. De fet, hi ha persones que baixen a mitja jornada i es senten pitjor, perquè ara tenen més temps per notar allò que no els encaixa.",
+      },
+      {
+        type: "paragraph",
+        text: "També hi ha una cosa que aquestes persones no solen fer: queixar-se. Normalment, són les que aguanten i no donen problemes. Per això aquest agotament a la feina arriba tard a la consulta i, normalment, amb una pregunta vergonyosa: «no tinc cap motiu per estar així, oi?». Sí que en tens. Encara no l'has posat en paraules.",
+      },
+      {
+        type: "paragraph",
+        text: "I mai no falta una objecció: «hauria d'estar agraït, tinc sort». En part és veritat. Ara bé, l'agraïment no tapa una escletxa. Les dues coses caben alhora.",
+      },
+      {
+        type: "heading",
+        text: "El que veig a la consulta: dues llistes i una pregunta",
+      },
+      {
+        type: "paragraph",
+        text: "Quan sospito que l'agotament a la feina ve d'una escletxa, faig dues llistes amb el pacient. La primera és la setmana que ha fet, dia a dia, sense embellir-la ni jutjar-la. La segona, en canvi, és la feina que creu que és bona, la que faria si només depengués d'ell. Després les posem l'una al costat de l'altra i busquem on no es toquen.",
+      },
+      {
+        type: "paragraph",
+        text: "La pregunta que va després és ben curta. Quina cosa has fet aquesta setmana que no firmaries amb el teu nom? Normalment surt de seguida. I gairebé sempre és una cosa petita.",
+      },
+      {
+        type: "paragraph",
+        text: "Fa poc va venir un home de cinquanta-dos anys que treballa com a cap d'equip en una empresa de serveis. Va arribar per cansament i, de fet, la seva agenda era impossible. Tanmateix, quan vam fer les dues llistes, el que va aparèixer va ser una altra cosa. Cada divendres havia d'enviar a la direcció una llista amb els errors dels seus companys. Ho feia molt bé. De fet, era el millor de l'equip en aquesta tasca. Ara bé, ell s'havia fet cap d'equip perquè li agradava ensenyar, i ara ensenya incidències. Després, quan prem «enviar», divendres a la tarda, sent una punyida que no sap on posar.",
+      },
+      {
+        type: "paragraph",
+        text: "Em va dir una cosa que gairebé no necessita res més. «Em paguen per ser el que vigila, però jo volia ser el que acompanya». Mira-ho: no es va queixar de les hores en cap moment.",
+      },
+      {
+        type: "heading",
+        text: "Què es pot moure quan l'empresa no canvia",
+      },
+      {
+        type: "paragraph",
+        text: "L'empresa no canviarà perquè tu vagis a teràpia. Ho dic sempre, perquè hi ha molt de discurs que promet que, si canvies la mirada, tot flueix. Jo no ho veig així. Hi ha tres llocs on es pot moure una cosa, i val la pena mirar-los per ordre.",
+      },
+      {
+        type: "paragraph",
+        text: "El primer és l'acte. De vegades hi ha una part concreta de la feina que es pot fer d'una altra manera, negociar o deixar de fer. L'home del divendres, per exemple, va aconseguir que la llista d'incidències l'enviés directament qui havia comès l'error, i que ell només hi afegís una valoració general. Al capdavall, no va canviar l'empresa. Va canviar el que firmava. I l'agotament a la feina, en aquests casos, baixa sense que ningú ho celebri.",
+      },
+      {
+        type: "paragraph",
+        text: "El segon és el marc. Quan l'acte no es pot moure, cal preguntar-se si el càrrec, l'equip o el lloc encaixen amb tu. A vegades hi ha una conversa pendent amb un responsable; a vegades, un canvi de banda que porta anys ajornat. Si vols mirar-ho a fons, tens «Canviar de professió en l'edat adulta: quan l'ofici ja no diu qui ets».",
+      },
+      {
+        type: "paragraph",
+        text: "El tercer és la decisió. Hi ha escletxes que no es poden tancar des de dins, i l'única manera coherent de tancar-les és marxar. No és una fugida si s'ha pensat. De fet, és una de les decisions més madures que veig a la consulta.",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, hi ha una cosa que cap moviment resol i convé dir. La coherència no exigeix fer sempre el que creus. Demana saber què estàs pagant quan no ho fas. Amb això al davant, una persona pot aguantar molt més del que creia, o pot decidir marxar abans del que pensava. Les dues coses són seves.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre l'agotament a la feina",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Si descanso i no em refaço, cal anar al metge?",
+            answer:
+              "Sí, cal començar per aquí. Un cansament que no marxa amb el descans també pot tenir causes físiques, i convé descartar-les abans de mirar res més. Si el cos està bé, llavors val la pena preguntar-se què hi ha a la feina.",
+          },
+          {
+            question: "Fa falta deixar la feina?",
+            answer:
+              "No necessàriament. De fet, la majoria de persones que veig no ho fan: troben una part que poden moure i el cansament baixa. Ara bé, si res no es pot moure, si la factura es paga setmana rere setmana, deixar-ho pot ser l'opció més sana.",
+          },
+          {
+            question: "Si el problema és l'empresa, de què serveix anar al psicòleg?",
+            answer:
+              "Perquè l'empresa no canviarà, però tu pots deixar de sostenir la discrepància com si no existís. La teràpia ajuda a posar paraules a allò que pesa i a distingir el que es pot moure. Després, si cal, ajuda a decidir sense culpes afegides.",
+          },
+          {
+            question: "Quant de temps triga?",
+            answer:
+              "No t'ho puc dir amb xifres. Normalment, el mapa de les dues llistes ja surt en poques sessions. La decisió, si n'hi ha, va més lent, i és normal que així sigui.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Diumenge vinent, abans del sopar",
+      },
+      {
+        type: "paragraph",
+        text: "Si el got amb escletxa et sona, si aquest agotament a la feina que no cedeix és el teu, fes una cosa aquesta setmana. Agafa un paper i escriu-hi la pregunta del divendres: quina cosa he fet que no firmaria amb el meu nom? No cal que resolguis res avui. De fet, et demano que no ho facis. Però deixa de dir que és cansament de diumenge, perquè allò que no es nomena no es pot moure.",
+      },
+      {
+        type: "paragraph",
+        text: "I si vols mirar-ho amb companyia, llegeix també «Els valors que van canviar sense avisar: quan allò que importava ja no importa igual», perquè de vegades l'escletxa és entre tu i una feina que vas triar fa vint anys. I si et costa parar encara que el cos demani alto, tens «Quan parar fa por: el descans que no arriba».",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i per a parelles, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si aquest cansament que no reposa et pesa cada dilluns, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Podem mirar junts on és l'escletxa.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/burnout-o-cansancio-como-distinguir", label: "«Burnout o cansament: com distingir l'agotament del cansament normal», l'article" },
+          { url: "/blog/valores-que-cambiaron-sin-avisar", label: "«Els valors que van canviar sense avisar: quan allò que importava ja no importa igual», l'article" },
+          { url: "/blog/cambiar-de-profesion-edad-adulta", label: "«Canviar de professió en l'edat adulta: quan l'ofici ja no diu qui ets», l'article" },
+          { url: "/blog/cuando-parar-da-miedo-el-descanso-que-no-llega", label: "«Quan parar fa por: el descans que no arriba», l'article" },
+          { url: "/crisis-vital-barcelona", label: "Teràpia per a crisis vitals a Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Domingo por la noche, las ocho y media. La cena está hecha, el correo del trabajo calla y mañana no hay nada que no puedas controlar. Y, sin embargo, desde hace semanas te pasa algo: un plomo en el estómago cuando piensas en el lunes. El agotamiento en el trabajo suele llegar así, sin ninguna semana catastrófica que lo explique.",
+      },
+      {
+        type: "paragraph",
+        text: "Has intentado resolverlo como se resuelve siempre. Has dormido más, has dejado el móvil fuera de la habitación, te has escapado un fin de semana. Y has vuelto con la misma cara. El cuerpo había reposado un poco. Pero el plomo seguía en el mismo sitio.",
+      },
+      {
+        type: "paragraph",
+        text: "Si te reconoces, este artículo va de ese cansancio y de una pregunta que casi nadie se hace cuando llega por primera vez a un psicólogo en Barcelona: de dónde viene el esfuerzo de verdad.",
+      },
+      {
+        type: "heading",
+        text: "Agotamiento en el trabajo: cuando el esfuerzo no es el que crees",
+      },
+      {
+        type: "paragraph",
+        text: "El agotamiento en el trabajo es una sensación de fuerzas acabadas que el descanso no devuelve. Cuando el origen es la cantidad de horas, el cuerpo se recompone en pocos días. Entonces el cansancio se queda atrás. La importancia de distinguirlo es que hay otro cansancio, más silencioso, que viene de aquello que el trabajo te pide callar cada día.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una imagen que lo explica muy bien: un vaso con una grieta. Puedes echarle toda el agua que quieras: dormir, vacaciones, deporte, un fin de semana fuera. El agua entra, el vaso parece lleno un instante y, al rato, el fondo está igual de seco. Por tanto, el problema no es cuánto echas. Es adónde se va.",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, esto no quiere decir que el descanso no sirva. Sirve, y de hecho lo necesitas. Lo que no puede hacer es cerrar una grieta. Por eso, cuando el agotamiento en el trabajo no cede, antes de mirar las horas vale la pena mirar qué haces con ellas.",
+      },
+      {
+        type: "heading",
+        text: "Aquello que el trabajo te pide callar",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta lo veo a menudo: personas con trabajos estables que llegan con un agotamiento en el trabajo que no saben explicar. Ninguna diría tener el puesto más duro de la oficina. Hay algo que se repite: durante la semana hacen algo que no firmarían con su nombre. Firmar un informe que saben que dice lo que conviene. Reírse de una broma que no les hace gracia. Vender un producto que no comprarían. Callarse en una reunión donde alguien comete una injusticia.",
+      },
+      {
+        type: "paragraph",
+        text: "Cada una de esas cosas dura segundos. Sin embargo, lo que te cuesta es el esfuerzo de hacer dos cosas a la vez: mirar la situación y fingir que no la ves. Lo haces tan bien que nadie lo nota. Por eso, lo que empieza como una discrepancia pequeña entre lo que crees y lo que haces se convierte en una manera de estar todo el día.",
+      },
+      {
+        type: "paragraph",
+        text: "En psicología esto tiene nombre: lesión moral. La investigación con personal sanitario también ha hablado mucho de ello. La herida que aparece cuando sabes cuál sería el acto correcto y las circunstancias te hacen hacer otro. El término nació en los hospitales, pero el fenómeno no se queda ahí: también lo encuentro en aseguradoras, en la administración, en las cocinas de los restaurantes. Donde hay alguien que sabe qué debería hacer y no puede hacerlo.",
+      },
+      {
+        type: "paragraph",
+        text: "Y el cuerpo lo apunta. El plomo del lunes, el sueño que no va a ninguna parte, la irritabilidad del viernes por la tarde con tu pareja. Te lo confieso: cuando alguien llega con «estoy cansado, pero no sé de qué», es una de las primeras cosas que miro. Así que te pido que pienses en tu semana. ¿Qué día te costó más hacer tu trabajo?",
+      },
+      {
+        type: "heading",
+        text: "El vaso vacío no es burnout",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí hay que ser justo con el cansancio clásico, el que viene de la carga de horas. Existe, y tiene tratamiento. Si quieres ver la diferencia entre cansarse y sufrir burnout, tienes el artículo «Burnout o cansancio: cómo distinguir el agotamiento del cansancio normal». Ahora bien, hay una diferencia que me interesa en este artículo.",
+      },
+      {
+        type: "paragraph",
+        text: "El burnout se alimenta del exceso. El otro, de lo que yo llamaría la discrepancia. Por tanto, el consejo habitual de bajar el ritmo y poner límites se queda corto. Puedes reducir horas y mantener la grieta abierta. De hecho, a veces quien baja a media jornada se siente peor, porque ahora tiene más tiempo para notar aquello que no les encaja.",
+      },
+      {
+        type: "paragraph",
+        text: "También hay algo que estas personas no suelen hacer: quejarse. Normalmente, son las que aguantan y no dan problemas. Por eso este agotamiento en el trabajo llega tarde a consulta y, normalmente, con una pregunta vergonzosa: «no tengo ningún motivo para estar así, ¿verdad?». Sí lo tienes. Todavía no lo has puesto en palabras.",
+      },
+      {
+        type: "paragraph",
+        text: "Y nunca falta una objeción: «debería estar agradecido, tengo suerte». En parte es verdad. Ahora bien, el agradecimiento no tapa una grieta. Las dos cosas caben a la vez.",
+      },
+      {
+        type: "heading",
+        text: "Lo que veo en consulta: dos listas y una pregunta",
+      },
+      {
+        type: "paragraph",
+        text: "Cuando sospecho que el agotamiento en el trabajo viene de una grieta, hago dos listas con el paciente. La primera es la semana que ha hecho, día a día, sin embellecerla ni juzgarla. La segunda, en cambio, es el trabajo que cree que es bueno, el que haría si solo dependiera de él. Después las ponemos una al lado de la otra y buscamos dónde no se tocan.",
+      },
+      {
+        type: "paragraph",
+        text: "La pregunta que va después es bien corta. ¿Qué cosa has hecho esta semana que no firmarías con tu nombre? Normalmente sale enseguida. Y casi siempre es algo pequeño.",
+      },
+      {
+        type: "paragraph",
+        text: "Hace poco vino un hombre de cincuenta y dos años que trabaja como jefe de equipo en una empresa de servicios. Llegó por cansancio y, de hecho, su agenda era imposible. Sin embargo, cuando hicimos las dos listas, lo que apareció fue otra cosa. Cada viernes tenía que enviar a la dirección una lista con los errores de sus compañeros. Lo hacía muy bien. De hecho, era el mejor del equipo en esa tarea. Ahora bien, él se había hecho jefe de equipo porque le gustaba enseñar, y ahora enseña incidencias. Después, cuando pulsa «enviar», el viernes por la tarde, siente un apretón que no sabe dónde poner.",
+      },
+      {
+        type: "paragraph",
+        text: "Me dijo algo que casi no necesita nada más. «Me pagan por ser el que vigila, pero yo quería ser el que acompaña». Fíjate en que no se quejó de las horas en ningún momento.",
+      },
+      {
+        type: "heading",
+        text: "Qué se puede mover cuando la empresa no cambia",
+      },
+      {
+        type: "paragraph",
+        text: "La empresa no cambiará porque tú vayas a terapia. Lo digo siempre, porque hay mucho discurso que promete que, si cambias la mirada, todo fluye. Yo no lo veo así. Hay tres sitios donde algo se puede mover, y vale la pena mirarlos por orden.",
+      },
+      {
+        type: "paragraph",
+        text: "El primero es el acto. A veces hay una parte concreta del trabajo que se puede hacer de otra manera, negociar o dejar de hacer. El hombre del viernes, por ejemplo, consiguió que la lista de incidencias la enviara directamente quien había cometido el error, y que él solo añadiera una valoración general. Al final, no cambió la empresa. Cambió lo que firmaba. Y el agotamiento en el trabajo, en estos casos, baja sin que nadie lo celebre.",
+      },
+      {
+        type: "paragraph",
+        text: "El segundo es el marco. Cuando el acto no se puede mover, hay que preguntarse si el cargo, el equipo o el sitio encajan contigo. A veces hay una conversación pendiente con un responsable; a veces, un cambio de lado que lleva años aplazado. Si quieres mirarlo a fondo, tienes «Cambiar de profesión en la edad adulta: cuando el oficio ya no dice quién eres».",
+      },
+      {
+        type: "paragraph",
+        text: "El tercero es la decisión. Hay grietas que no se pueden cerrar desde dentro, y la única manera coherente de cerrarlas es irse. No es una huida si se ha pensado. De hecho, es una de las decisiones más maduras que veo en consulta.",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, conviene decir algo que ningún movimiento resuelve. La coherencia no exige hacer siempre lo que crees. Pide saber qué estás pagando cuando no lo haces. Con eso delante, una persona puede aguantar mucho más de lo que creía, o puede decidir irse antes de lo que pensaba. Las dos cosas son suyas.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre el agotamiento en el trabajo",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Si descanso y no me repongo, hay que ir al médico?",
+            answer:
+              "Sí, hay que empezar por ahí. Un cansancio que no se va con el descanso también puede tener causas físicas, y conviene descartarlas antes de mirar nada más. Si el cuerpo está bien, entonces vale la pena preguntarse qué hay en el trabajo.",
+          },
+          {
+            question: "¿Hace falta dejar el trabajo?",
+            answer:
+              "No necesariamente. De hecho, la mayoría de personas que veo no lo hacen: encuentran una parte que pueden mover y el cansancio baja. Ahora bien, si nada se puede mover, si la factura se paga semana tras semana, irse puede ser la opción más sana.",
+          },
+          {
+            question: "¿Si el problema es la empresa, de qué sirve ir al psicólogo?",
+            answer:
+              "Porque la empresa no cambiará, pero tú puedes dejar de sostener la discrepancia como si no existiera. La terapia ayuda a poner palabras a lo que pesa y a distinguir lo que se puede mover. Después, si hace falta, ayuda a decidir sin culpas añadidas.",
+          },
+          {
+            question: "¿Cuánto tiempo tarda?",
+            answer:
+              "No te lo puedo decir con cifras. Normalmente, el mapa de las dos listas sale en pocas sesiones. La decisión, si la hay, va más despacio, y es normal que así sea.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "El domingo que viene, antes de cenar",
+      },
+      {
+        type: "paragraph",
+        text: "Si el vaso con grieta te suena, si este agotamiento en el trabajo que no cede es el tuyo, haz una cosa esta semana. Coge un papel y escribe la pregunta del viernes: ¿qué cosa he hecho que no firmaría con mi nombre? No hace falta que resuelvas nada hoy. De hecho, te pido que no lo hagas. Pero deja de decir que es cansancio de domingo, porque aquello que no se nombra no se puede mover.",
+      },
+      {
+        type: "paragraph",
+        text: "Y si quieres mirarlo con compañía, lee también «Los valores que cambiaron sin avisar: cuando lo que importaba ya no importa igual», porque a veces la grieta está entre tú y un trabajo que elegiste hace veinte años. Y si te cuesta parar aunque el cuerpo pida alto, tienes «Cuando parar da miedo: el descanso que no llega».",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y para parejas, con psicólogos colegiados, en consulta u online. Así pues, si este cansancio que no repone te pesa cada lunes, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Podemos mirar juntos dónde está la grieta.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/burnout-o-cansancio-como-distinguir", label: "«Burnout o cansancio: cómo distinguir el agotamiento del cansancio normal», el artículo" },
+          { url: "/blog/valores-que-cambiaron-sin-avisar", label: "«Los valores que cambiaron sin avisar: cuando lo que importaba ya no importa igual», el artículo" },
+          { url: "/blog/cambiar-de-profesion-edad-adulta", label: "«Cambiar de profesión en la edad adulta: cuando el oficio ya no dice quién eres», el artículo" },
+          { url: "/blog/cuando-parar-da-miedo-el-descanso-que-no-llega", label: "«Cuando parar da miedo: el descanso que no llega», el artículo" },
+          { url: "/crisis-vital-barcelona", label: "Terapia para crisis vitales en Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
