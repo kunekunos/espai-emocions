@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "no-pasar-la-navidad-con-la-familia",
+    "categoryCA": "Família",
+    "categoryES": "Familia",
+    "titleCA": "No passar el Nadal amb la família: culpa i autonomia",
+    "titleES": "No pasar la Navidad con la familia: culpa y autonomía",
+    "excerptCA": "No passar el Nadal amb la família és una decisió adulta que gairebé ningú no explica. Què hi ha sota la culpa i com es treballa en psicoteràpia.",
+    "excerptES": "No pasar la Navidad con la familia es una decisión adulta que casi nadie explica en voz alta. Qué hay debajo de la culpa y cómo se trabaja en psicoterapia.",
+    "datePublished": "2026-12-20"
+  },
+  {
     "slug": "agotamiento-trabajo-descanso-no-repone",
     "categoryCA": "Identitat",
     "categoryES": "Identidad",

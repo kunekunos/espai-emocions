@@ -1408,4 +1408,417 @@ export const articlesPart22: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------
+  // 5. no-pasar-la-navidad-con-la-familia (Família, 2026-12-20)
+  // --------------------------------------------------------------------------
+  {
+    slug: "no-pasar-la-navidad-con-la-familia",
+    categoryCA: "Família",
+    categoryES: "Familia",
+    titleCA: "No passar el Nadal amb la família: culpa i autonomia",
+    titleES: "No pasar la Navidad con la familia: culpa y autonomía",
+    excerptCA:
+      "No passar el Nadal amb la família és una decisió adulta que gairebé ningú no explica. Què hi ha sota la culpa i com es treballa en psicoteràpia.",
+    excerptES:
+      "No pasar la Navidad con la familia es una decisión adulta que casi nadie explica en voz alta. Qué hay debajo de la culpa y cómo se trabaja en psicoterapia.",
+    datePublished: "2026-12-20",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Faràs Nadal aquest any a casa dels teus pares, o t'has plantejat no passar el Nadal amb la família? Si la resposta és la segona i, només de llegir-la, ja t'ha vingut un pes a l'estómac, aquest article va per tu.",
+      },
+      {
+        type: "paragraph",
+        text: "No passar el Nadal amb la família és una decisió que cada desembre prenen més adults dels que sembla, i gairebé ningú no l'explica en veu alta. A la consulta d'un psicòleg a Barcelona ho sento cada any. Normalment en veu baixa, i després d'una pausa llarga. Com qui confessa una falta.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això volem mirar aquesta decisió de cara: què hi ha realment sota la culpa, i com es treballa en psicoteràpia quan el cap ho ha decidit però el cos encara no ho ha acceptat.",
+      },
+      {
+        type: "heading",
+        text: "No passar el Nadal amb la família: què és i què no és",
+      },
+      {
+        type: "paragraph",
+        text: "No passar el Nadal amb la família és, al capdavall, una qüestió de calendari. Una persona adulta decideix que aquest any no seurà a la taula de sempre, i aquesta decisió té una importància que desmenteix la seva senzillesa: toca el lloc que ocupes en la teva família. Per això la gent ho rumia durant setmanes. També el cos s'hi apunta.",
+      },
+      {
+        type: "paragraph",
+        text: "També convé dir què no és. No és una sentència. Tampoc una declaració d'amor trencat. De fet, qui ho decideix gairebé mai no vol deixar de veure la seva família; vol deixar de tornar a ser algú que ja no és durant dos dies. Ho vaig sentir així fa poques setmanes, d'un home de trenta-vuit anys nascut a Saragossa i amb quinze anys a Barcelona: «No és que no els estimi. És que allà torna a sortir el noi callat que jo vaig deixar de ser».",
+      },
+      {
+        type: "paragraph",
+        text: "El que tampoc no és: un acte heroic. De fet, és una elecció, i com totes les eleccions té una factura. Aquest article vol mirar-la sencera.",
+      },
+      {
+        type: "heading",
+        text: "Qui no va, i per què ho fa",
+      },
+      {
+        type: "paragraph",
+        text: "Sota aquesta mateixa frase hi ha situacions molt diferents. Hi ha qui no va perquè la taula li fa mal: una discussió amb un germà que no es resol, o un pare que beu més del compte cada 24 de desembre. Hi ha qui no va perquè la seva vida ja no hi cap, ara que té la seva parella i la família política també demana el seu dia. I, finalment, hi ha qui no va perquè està esgotat, i el sopar de dotze persones és l'última cosa que necessita.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una idea que corre per les famílies i que convé desmentir: que qui no va és que no vol. A vegades és així. Tanmateix, en la majoria dels casos qui no va és algú que ha arribat al límit d'un paper que li tocava de bon grat fa vint anys i que ara li pesa. Per això la decisió de no passar el Nadal amb la família arriba quan aquest paper ja no es pot sostenir. Per exemple, si vols saber quant pesa el teu, pensa en quantes vegades has explicat el sopar de Nadal com una representació on tothom fa el seu paper.",
+      },
+      {
+        type: "heading",
+        text: "La culpa té un paper assignat: el fill que sempre hi és",
+      },
+      {
+        type: "paragraph",
+        text: "La culpa no neix del dinar. Neix d'un paper que la família et va donar fa molt de temps i que tu vas acceptar sense adonar-te'n. En algunes famílies hi ha algú que sempre hi és: el que fa de pont entre el germà i la mare i que, a sobre, organitza la taula. Quan aquesta persona diu que no hi va, la resta sent que la festa no es pot fer.",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta ho veig sovint. La persona creu que, si ella no va, els pares no es veuran amb els altres fills, o que la conversa serà un camp minat. De fet, de vegades és veritat. Ara bé, la pregunta que fem a la sessió és una altra: qui et va carregar aquesta tasca? I qui diu que és teva per sempre?",
+      },
+      {
+        type: "heading",
+        text: "El que va marxar sempre fa el viatge",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una regla silenciosa que a Barcelona es nota molt. Qui va marxar del poble o de la ciutat on viu la família és el que sempre fa el viatge. Per exemple, el dia 23 l'estació de Sants s'omple de maletes. Hi ha capses de torrons que tornen cap a casa, i ningú no pregunta per què la taula no es pot moure cap aquí. Aquesta part del paper no es posa en qüestió mai, i per això és la que més desgasta quan la decisió és no passar el Nadal amb la família per primer cop.",
+      },
+      {
+        type: "paragraph",
+        text: "Si vols aprofundir en aquests mandats que no es veuen, llegeix «Les lleialtats invisibles que heretem sense saber-ho», perquè el Nadal és el moment de l'any en què es fan més evidents. Però no cal creure-s'ho tot: hi ha famílies en què el fill que sempre hi era ha deixat d'anar, i al cap d'un any la resta ha trobat una altra manera de reunir-se.",
+      },
+      {
+        type: "heading",
+        text: "Quan els pares són vells: la pregunta que no té resposta bona",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una situació que canvia el compte, i convé dir-la sense rodeigs. Quan els pares ja són vells, la decisió de no passar el Nadal amb la família pesa una mica més cada any, perquè ningú no sap quants sopars queden.",
+      },
+      {
+        type: "paragraph",
+        text: "Una pacient em va preguntar, amb la mare de vuitanta-dos anys: «I si em mor i no la torna a veure?». No hi ha cap resposta còmoda per a això. Jo no en tinc. El que sí que podem fer a la sessió és mirar què et cansa de veritat. Normalment, el que esgota és el format sencer: el viatge i les dues nits al dormitori de la infantesa. Veure la mare és la part que vols conservar, i aleshores la pregunta canvia: com anar-hi d'una manera que no us esgoti.",
+      },
+      {
+        type: "paragraph",
+        text: "Per exemple, hi ha persones que han trobat la seva resposta baixant menys nits i dormint a un hotel del costat, perquè el que no podien era el sofà-llit a dos quarts d'una. D'altres han convidat els pares a Barcelona. Han descobert que la mare, amb gairebé vuitanta anys, s'ho havia passat bé amb la ciutat engalanada. Altres, finalment, han acceptat que hi haurà incomoditat, tant si van com si no van. Aquesta última opció no és una derrota. És la més honesta.",
+      },
+      {
+        type: "heading",
+        text: "El missatge del 15 de desembre: com ho dius",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé. Decidir-ho és una cosa. Dir-ho, una altra. La majoria de persones espera massa. De fet, el missatge arriba el 22 al vespre, quan ja no hi ha lloc per negociar res, i la família el rep com un ultimàtum.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera temptació és inventar una excusa: una reunió urgent o una grip oportuna. Funciona dos dies. Tanmateix, després comença una segona feina, que és mantenir la mentida; i la persona que ha mentit se sent més culpable que abans de decidir res.",
+      },
+      {
+        type: "paragraph",
+        text: "Per exemple, una manera honesta de dir-ho és aquesta: «Enguany el Nadal el fem a Barcelona, nosaltres sols. Ja us trucaré el dia 25 al matí». Curta i clara. Això no vol dir que la família no demani explicacions; les demanarà. Però tu no has de convertir-te en l'advocat de tu mateix. Per tant, una frase és suficient. I el silenci després també.",
+      },
+      {
+        type: "heading",
+        text: "Després del missatge: la reacció de la família",
+      },
+      {
+        type: "paragraph",
+        text: "I després, què? Normalment, una onada de retrets: «tu sempre hi eres», «i els avis?». A vegades ve un silenci de setmanes. En canvi, d'altres vegades no passa res: la família renega dos dies. Després troba una altra manera de fer, i el dia de Reis ja ningú no se'n recorda.",
+      },
+      {
+        type: "paragraph",
+        text: "Compta també amb el missatge de la germana que fa de missatgera: «La mare està molt dolguda». És el moment més difícil, perquè et parlen d'una persona que estimes i que pateix. Així doncs, ho pots escoltar sense acceptar la missió de consolar-la per telèfon aquella mateixa nit. D'acord, doncs. Truca-li tu l'endemà, amb calma.",
+      },
+      {
+        type: "paragraph",
+        text: "Jo sempre demano a la persona que esperi la reacció sense respondre en calent. Si la mare plora al telèfon, la temptació és anul·lar-ho tot per acabar amb la incomoditat d'un minut. Però aquesta incomoditat no diu res sobre la decisió, i cedir-hi només ensenya a la família que les llàgrimes obren la porta. Per això, el dia que comuniquis que no passar el Nadal amb la família és la teva decisió, el millor és haver decidit abans quant suportaràs.",
+      },
+      {
+        type: "heading",
+        text: "El que es treballa en teràpia quan la decisió ja està presa",
+      },
+      {
+        type: "paragraph",
+        text: "En psicoteràpia, el treball arriba quan la decisió ja està presa. I això sorprèn a tothom. Moltes persones venen esperant que el psicòleg les convenci d'anar, o de no anar. Jo no faig ni l'una ni l'altra. El que treballem és la distància entre el que el cap ha decidit i el que el cos encara sent.",
+      },
+      {
+        type: "paragraph",
+        text: "Normalment, el cos s'hi apunta el 24 al vespre. Un buit a l'estómac cap a dos quarts de deu, quan imagines la taula sense tu i la cadira que ningú no haurà mogut. Els psicòlegs en diem dol, i de fet és això: també s'enyora el que es deixa. La culpa i el dol se senten semblants, però demanen coses diferents. La culpa et demana que tornis. El dol, en canvi, vol que ho reconeguis. I que, després, ho deixis passar.",
+      },
+      {
+        type: "heading",
+        text: "Decisió o càstig: el mòbil del dia 24",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una distinció que faig sovint i que canvia el treball: la diferència entre una decisió i un càstig. La decisió es pot explicar en una frase i aguanta el pas del temps. El càstig, en canvi, necessita que l'altre sàpiga que pateix; per això el missatge arriba tard, ambigu, o no arriba. Si el 24 et trobes mirant el mòbil esperant que et truquin per no contestar, potser no passar el Nadal amb la família no és una decisió. Això no es jutja a la consulta: s'ha de mirar, perquè darrere d'un càstig gairebé sempre hi ha una ràbia que no ha tingut lloc.",
+      },
+      {
+        type: "paragraph",
+        text: "Això es treballa amb poc espectacle. Mirem què et dius el dia 24, ho escrivim, i ho comparem amb el que li diries a un amic que hagués pres la mateixa decisió. Normalment, el que et dius a tu és molt més dur. El que li diries a ell, en canvi, és la veritat. I no se t'acut dir-te-la.",
+      },
+      {
+        type: "paragraph",
+        text: "El dia 25 hi ha una prova que gairebé ningú no preveu: el grup de WhatsApp de la família. Arriben les fotos de la taula i el brindis. No et demanaré que silenciïs el grup, perquè seria demanar-te que tallis. Però mira com mires les fotos. Si les mires com qui mira una prova de què has fallat, allò no és curiositat.",
+      },
+      {
+        type: "heading",
+        text: "El primer any, el segon i el tercer",
+      },
+      {
+        type: "paragraph",
+        text: "El primer any que decideixes no passar el Nadal amb la família és el més dur. El segon any, la família ja ho sap. El missatge surt amb menys tremolor; el tercer gairebé és una tradició nova. De fet, hi ha persones que, en no passar el Nadal amb la família, descobreixen que el dia 25 també pot ser seu: sense tren ni agenda, i amb un sopar que no ha hagut de negociar ningú.",
+      },
+      {
+        type: "paragraph",
+        text: "I hi ha una altra cosa que canvia: la família, de mica en mica, aprèn que l'estimació no depèn de la cadira buida. Algunes trucaran el 25 al matí per primera vegada en anys, només per preguntar com has dormit. Altres trigaran més. El que passa, però, és que la relació deixa de mesurar-se només en sopars.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "He d'explicar els motius?",
+            answer: "No cal que justifiquis res. Una frase clara és suficient, per exemple «enguany el passem a Barcelona». Si la família torna a preguntar, pots repetir la mateixa frase sense afegir-hi res. De fet, allò que sent la incomoditat no ets tu sol.",
+          },
+          {
+            question: "I si la meva parella vol anar a casa seva?",
+            answer: "Aleshores no passar el Nadal amb la família ja no és una decisió teva sola. En teràpia de parella ho treballem com una negociació de calendari: alternar anys o repartir-se els dies de festa. El que no ajuda és callar-ho fins al dia 20.",
+          },
+          {
+            question: "I si me'n penedeixo a mitja nit del 24?",
+            answer: "Pot passar. Hi ha persones que al final agafen el tren el dia 25 al matí, i d'altres que no. Cap de les dues coses és un fracàs. El que importa, al capdavall, és que aquell matí la decisió sigui teva, i no una fugida.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "El missatge, aquesta setmana",
+      },
+      {
+        type: "paragraph",
+        text: "Si aquest any no passar el Nadal amb la família és la teva decisió, fes una cosa aquesta setmana: escriu el missatge. Cinc frases com a màxim, sense excuses llargues. Envia'l abans del dia 22, perquè després ja serà tard. Després, pensa què faràs el dia 25 al matí, perquè un dia en blanc és on més creix la culpa.",
+      },
+      {
+        type: "paragraph",
+        text: "I si fa anys que cada desembre et promets que l'any vinent no hi aniràs i sempre hi vas, val la pena mirar-ho amb companyia. Llegeix també «Ansietat pel Nadal: quan la taula et torna als quinze», perquè de vegades la decisió de no passar el Nadal amb la família és el final d'una ansietat que porta anys creixent. I si el que et pesa és més aviat la culpa en general, tens «La culpa que no descansa».",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults, per a parelles i per a famílies, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si aquest Nadal el que pesa és una decisió que ja has pres, demana una primera visita des de la pàgina de contacte o escriu-nos per WhatsApp. Podem mirar junts què hi ha sota el pes.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/ansiedad-por-la-navidad", label: "«Ansietat pel Nadal: quan la taula et torna als quinze», l'article" },
+          { url: "/blog/lealtades-invisibles-que-heredamos-sin-saber", label: "«Les lleialtats invisibles que heretem sense saber-ho», l'article" },
+          { url: "/blog/culpa-que-no-descansa-adultos", label: "«La culpa que no descansa: quan sentir-se responsable es converteix en càrrega», l'article" },
+          { url: "/blog/familia-politica-suegros-pareja", label: "«La família política: quan els sogres entren a la parella», l'article" },
+          { url: "/blog/conversaciones-pendientes-con-tus-padres", label: "«Converses pendents amb els teus pares abans que sigui tard», l'article" },
+          { url: "/terapia-familiar-barcelona", label: "Teràpia familiar a Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "¿Pasarás esta Navidad en casa de tus padres, o te has planteado no pasar la Navidad con la familia? Si la respuesta es la segunda y, solo de leerla, ya te ha venido un peso al estómago, este artículo va por ti.",
+      },
+      {
+        type: "paragraph",
+        text: "No pasar la Navidad con la familia es una decisión que cada diciembre toman más adultos de los que parece, y casi nadie la cuenta en voz alta. En la consulta de un psicólogo en Barcelona lo escucho cada año. Normalmente en voz baja, y después de una pausa larga. Como quien confiesa una falta.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso queremos mirar esta decisión de frente: qué hay realmente debajo de la culpa, y cómo se trabaja en psicoterapia cuando la cabeza ya lo ha decidido pero el cuerpo todavía no.",
+      },
+      {
+        type: "heading",
+        text: "No pasar la Navidad con la familia: qué es y qué no es",
+      },
+      {
+        type: "paragraph",
+        text: "No pasar la Navidad con la familia es, al final, una cuestión de calendario. Una persona adulta decide que este año no se sentará en la mesa de siempre, y esa decisión tiene una importancia que desmiente su sencillez: toca el lugar que ocupas en tu familia. Por eso la gente le da vueltas durante semanas. También el cuerpo se apunta.",
+      },
+      {
+        type: "paragraph",
+        text: "También conviene decir lo que no es. No es una sentencia. Tampoco una declaración de amor roto. De hecho, quien lo decide casi nunca quiere dejar de ver a su familia; quiere dejar de volver a ser alguien que ya no es durante dos días. Lo oí así hace unas semanas, de un hombre de treinta y ocho años nacido en Zaragoza y con quince años en Barcelona: «No es que no los quiera. Es que allí vuelve a salir el chico callado que yo dejé de ser».",
+      },
+      {
+        type: "paragraph",
+        text: "Lo que tampoco es: un acto heroico. De hecho, es una elección, y como todas las elecciones tiene una factura. Este artículo quiere mirarla entera.",
+      },
+      {
+        type: "heading",
+        text: "Quien no va, y por qué lo hace",
+      },
+      {
+        type: "paragraph",
+        text: "Bajo esa misma frase hay situaciones muy distintas. Hay quien no va porque la mesa le hace daño: una discusión con un hermano que no se resuelve, o un padre que bebe más de la cuenta cada 24 de diciembre. Hay quien no va porque su vida ya no cabe allí, ahora que tiene su pareja y la familia política también reclama su día. Y, por último, hay quien no va porque está agotado, y la cena de doce personas es lo último que necesita.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una idea que corre por las familias y conviene desmentir: que quien no va es porque no quiere. A veces es así. Sin embargo, en la mayoría de los casos quien no va es alguien que ha llegado al límite de un papel que hace veinte años le tocaba de buen grado y que ahora le pesa. Por eso la decisión de no pasar la Navidad con la familia llega cuando ese papel ya no se puede sostener. Por ejemplo, si quieres saber cuánto pesa el tuyo, piensa en cuántas veces has contado la cena de Navidad como una representación donde cada uno hace su papel.",
+      },
+      {
+        type: "heading",
+        text: "La culpa tiene un papel asignado: el hijo que siempre está",
+      },
+      {
+        type: "paragraph",
+        text: "La culpa no nace de la cena. Nace de un papel que tu familia te dio hace mucho tiempo y que tú aceptaste sin darte cuenta. En algunas familias hay alguien que siempre está: el que hace de puente entre el hermano y la madre y que, encima, organiza la mesa. Cuando esa persona dice que no va, el resto siente que la fiesta no se puede hacer.",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta lo veo a menudo. La persona cree que, si ella no va, sus padres no se verán con los otros hijos, o que la conversa será un campo minado. De hecho, a veces es verdad. Ahora bien, la pregunta que hacemos en la sesión es otra: ¿quién te cargó esta tarea? Y ¿quién dice que es tuya para siempre?",
+      },
+      {
+        type: "heading",
+        text: "El que se marchó siempre hace el viaje",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una regla silenciosa que en Barcelona se nota mucho. Quien se marchó del pueblo o de la ciudad donde vive la familia es quien siempre hace el viaje. Por ejemplo, el día 23 la estación de Sants se llena de maletas. Hay cajas de turrón que vuelven a casa, y nadie pregunta por qué la mesa no se puede mover hacia aquí. Esta parte del papel no se pone en cuestión nunca, y por eso es la que más desgasta cuando la decisión es no pasar la Navidad con la familia por primera vez.",
+      },
+      {
+        type: "paragraph",
+        text: "Si quieres profundizar en estos mandatos que no se ven, lee «Las lealtades invisibles que heredamos sin saberlo», porque la Navidad es el momento del año en que se hacen más evidentes. Pero no hay que creérselo todo: hay familias en las que el hijo que siempre estaba ha dejado de ir, y al año siguiente el resto ha encontrado otra manera de reunirse.",
+      },
+      {
+        type: "heading",
+        text: "Cuando los padres son mayores: la pregunta sin buena respuesta",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una situación que cambia las cuentas, y conviene decirlo sin rodeos. Cuando los padres ya son mayores, la decisión de no pasar la Navidad con la familia pesa un poco más cada año, porque nadie sabe cuántas cenas quedan.",
+      },
+      {
+        type: "paragraph",
+        text: "Una paciente me lo preguntó con su madre de ochenta y dos años: «¿Y si se muere y no la vuelvo a ver?». No hay ninguna respuesta cómoda para eso. Yo no la tengo. Lo que sí podemos hacer en la sesión es mirar qué te cansa de verdad. Normalmente, lo que agota es el formato completo: el viaje y las dos noches en el dormitorio de la infancia. Ver a tu madre es la parte que quieres conservar, y entonces la pregunta cambia: cómo ir de una manera que no os agote.",
+      },
+      {
+        type: "paragraph",
+        text: "Por ejemplo, hay personas que han encontrado su respuesta bajando menos noches y durmiendo en un hotel cercano, porque lo que no podían era el sofá-cama a las doce y media de la noche. Otras han invitado a sus padres a Barcelona. Han descubierto que la madre, con casi ochenta años, se lo había pasado bien con la ciudad engalanada. Otras, por último, han aceptado que habrá incomodidad, tanto si van como si no van. Esta última opción no es una derrota. Es la más honesta.",
+      },
+      {
+        type: "heading",
+        text: "El mensaje del 15 de diciembre: cómo lo dices",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien. Decidirlo es una cosa. Decirlo, otra. La mayoría de la gente espera demasiado. De hecho, el mensaje llega el 22 por la noche, cuando ya no hay lugar para negociar nada, y la familia lo recibe como un ultimátum.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera tentación es inventar una excusa: una reunión urgente o una gripe oportuna. Funciona dos días. Sin embargo, después empieza un segundo trabajo, que es mantener la mentira; y la persona que ha mentido se siente más culpable que antes de decidir nada.",
+      },
+      {
+        type: "paragraph",
+        text: "Por ejemplo, una manera honesta de decirlo es esta: «Este año la Navidad la pasamos en Barcelona, nosotros solos. Ya os llamaré el día 25 por la mañana». Corta y clara. Eso no significa que la familia no pida explicaciones; las pedirá. Pero tú no tienes que convertirte en el abogado de ti mismo. Por tanto, una frase es suficiente. Y el silencio después también.",
+      },
+      {
+        type: "heading",
+        text: "Después del mensaje: la reacción de la familia",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y después qué? Normalmente, una ola de reproches: «tú siempre estabas», «¿y los abuelos?». A veces llega un silencio de semanas. En cambio, otras veces no pasa nada: la familia refunfuña dos días. Después encuentra otra manera de hacer, y el día de Reyes ya nadie se acuerda.",
+      },
+      {
+        type: "paragraph",
+        text: "Cuenta también con el mensaje de la hermana que hace de mensajera: «Mamá está muy dolida». Es el momento más difícil, porque te hablan de una persona a la que quieres y que sufre. Así pues, puedes escucharlo sin aceptar la misión de consolarla por teléfono esa misma noche. De acuerdo, pues. Llámala tú al día siguiente, con calma.",
+      },
+      {
+        type: "paragraph",
+        text: "Yo siempre pido a la persona que espere la reacción sin responder en caliente. Si tu madre llora al teléfono, la tentación es anularlo todo para terminar con la incomodidad de un minuto. Pero esa incomodidad no dice nada sobre la decisión, y ceder a ella solo le enseña a la familia que las lágrimas abren la puerta. Por eso, el día que comuniques que no pasar la Navidad con la familia es tu decisión, lo mejor es haber decidido antes cuánto aguantarás.",
+      },
+      {
+        type: "heading",
+        text: "Lo que se trabaja en terapia cuando la decisión ya está tomada",
+      },
+      {
+        type: "paragraph",
+        text: "En psicoterapia, el trabajo llega cuando la decisión ya está tomada. Y eso sorprende a todos. Muchas personas vienen esperando que el psicólogo las convenza de ir, o de no ir. Yo no hago ni una cosa ni la otra. Lo que trabajamos es la distancia entre lo que la cabeza ha decidido y lo que el cuerpo todavía siente.",
+      },
+      {
+        type: "paragraph",
+        text: "Normalmente, el cuerpo se apunta el 24 por la noche. Un vacío en el estómago hacia las diez menos cuarto, cuando imaginas la mesa sin ti y la silla que nadie habrá movido. Los psicólogos lo llamamos duelo, y de hecho es eso: también se echa de menos lo que se deja. La culpa y el duelo se sienten parecidos, pero piden cosas distintas. La culpa te pide que vuelvas. El duelo, en cambio, quiere que lo reconozcas. Y que, después, lo dejes pasar.",
+      },
+      {
+        type: "heading",
+        text: "Decisión o castigo: el móvil del día 24",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una distinción que hago a menudo y que cambia el trabajo: la diferencia entre una decisión y un castigo. La decisión se puede explicar en una frase y aguanta el paso del tiempo. El castigo, en cambio, necesita que el otro sepa que sufres; por eso el mensaje llega tarde, ambiguo, o no llega. Si el 24 te encuentras mirando el móvil esperando que te llamen para no contestar, quizá no pasar la Navidad con la familia no es una decisión. Eso no se juzga en consulta: hay que mirarlo, porque detrás de un castigo casi siempre hay una rabia que no ha tenido lugar.",
+      },
+      {
+        type: "paragraph",
+        text: "Esto se trabaja con poco espectáculo. Miramos qué te dices el día 24, lo escribimos, y lo comparamos con lo que le dirías a un amigo que hubiera tomado la misma decisión. Normalmente, lo que te dices a ti es mucho más duro. Lo que le dirías a él, en cambio, es la verdad. Y no se te ocurre decírtela.",
+      },
+      {
+        type: "paragraph",
+        text: "El día 25 hay una prueba que casi nadie prevé: el grupo de WhatsApp de la familia. Llegan las fotos de la mesa y el brindis. No te pediré que silencies el grupo, porque sería pedirte que cortes. Pero mira cómo miras las fotos. Si las miras como quien mira una prueba de que has fallado, eso no es curiosidad.",
+      },
+      {
+        type: "heading",
+        text: "El primer año, el segundo y el tercero",
+      },
+      {
+        type: "paragraph",
+        text: "El primer año que decides no pasar la Navidad con la familia es el más duro. El segundo año, la familia ya lo sabe. El mensaje sale con menos temblor; el tercero casi es una tradición nueva. De hecho, hay personas que, al no pasar la Navidad con la familia, descubren que el día 25 también puede ser suyo: sin tren ni agenda, y con una cena que no ha tenido que negociar nadie.",
+      },
+      {
+        type: "paragraph",
+        text: "Y hay otra cosa que cambia: la familia, poco a poco, aprende que el cariño no depende de la silla vacía. Algunas llamarán el 25 por la mañana por primera vez en años, solo para preguntar cómo has dormido. Otras tardarán más. Lo que ocurre, en cualquier caso, es que la relación deja de medirse solo en cenas.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Tengo que explicar los motivos?",
+            answer: "No hace falta que justifiques nada. Una frase clara es suficiente, por ejemplo «este año la pasamos en Barcelona». Si la familia vuelve a preguntar, puedes repetir la misma frase sin añadir nada. De hecho, lo que siente la incomodidad no eres tú solo.",
+          },
+          {
+            question: "¿Y si mi pareja quiere ir a casa de sus padres?",
+            answer: "Entonces no pasar la Navidad con la familia ya no es una decisión solo tuya. En terapia de pareja lo trabajamos como una negociación de calendario: alternar años o repartirse los días de fiesta. Lo que no ayuda es callarlo hasta el día 20.",
+          },
+          {
+            question: "¿Y si me arrepiento a media noche del 24?",
+            answer: "Puede pasar. Hay personas que al final cogen el tren el día 25 por la mañana, y otras que no. Ninguna de las dos cosas es un fracaso. Lo que importa, al final, es que aquella mañana la decisión sea tuya, y no una huida.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "El mensaje, esta semana",
+      },
+      {
+        type: "paragraph",
+        text: "Si este año no pasar la Navidad con la familia es tu decisión, haz una cosa esta semana: escribe el mensaje. Cinco frases como máximo, sin excusas largas. Envíalo antes del día 22, porque después ya será tarde. Después, piensa qué harás el día 25 por la mañana, porque un día en blanco es donde más crece la culpa.",
+      },
+      {
+        type: "paragraph",
+        text: "Y si llevas años prometiéndote cada diciembre que el año que viene no irás y siempre vas, vale la pena mirarlo con compañía. Lee también «Ansiedad en Navidad: la mesa que te devuelve a los quince», porque a veces la decisión de no pasar la Navidad con la familia es el final de una ansiedad que lleva años creciendo. Y si lo que te pesa es más bien la culpa en general, tienes «La culpa que no descansa».",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos, para parejas y para familias, con psicólogos colegiados, en consulta u online. Así pues, si esta Navidad lo que pesa es una decisión que ya has tomado, pide una primera visita desde la página de contacto o escríbenos por WhatsApp. Podemos mirar juntos qué hay debajo del peso.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/ansiedad-por-la-navidad", label: "«Ansiedad en Navidad: la mesa que te devuelve a los quince», el artículo" },
+          { url: "/blog/lealtades-invisibles-que-heredamos-sin-saber", label: "«Las lealtades invisibles que heredamos sin saberlo», el artículo" },
+          { url: "/blog/culpa-que-no-descansa-adultos", label: "«La culpa que no descansa: cuando sentirse responsable se convierte en carga», el artículo" },
+          { url: "/blog/familia-politica-suegros-pareja", label: "«La familia política: cuando los suegros entran en la pareja», el artículo" },
+          { url: "/blog/conversaciones-pendientes-con-tus-padres", label: "«Conversaciones pendientes con tus padres antes de que sea tarde», el artículo" },
+          { url: "/terapia-familiar-barcelona", label: "Terapia familiar en Barcelona" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona — Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];
