@@ -1821,4 +1821,327 @@ export const articlesPart22: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------  
+  // 6. empezar-terapia-en-enero (Com funciona la teràpia, 2026-12-22)
+  // --------------------------------------------------------------------------  
+  {
+    slug: "empezar-terapia-en-enero",
+    categoryCA: "Com funciona la teràpia",
+    categoryES: "Cómo funciona la terapia",
+    titleCA: "Començar teràpia el gener: propòsit o decisió",
+    titleES: "Empezar terapia en enero: propósito o decisión",
+    excerptCA:
+      "Començar teràpia el gener és més habitual del que sembla. Com saber si el que et mou és un propòsit d'any nou o una decisió que aguanta fins al febrer.",
+    excerptES:
+      "Empezar terapia en enero es más habitual de lo que parece. Cómo saber si lo que te mueve es un propósito de año nuevo o una decisión que aguanta.",
+    datePublished: "2026-12-22",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Cada gener passa el mateix. La bústia de la consulta es torna a omplir de primeres visites. Començar teràpia el gener és més habitual del que sembla. Si preguntes a psicòlegs de Barcelona en quin mes en reben més, bona part et donarà el mateix nom: el gener. No el setembre, quan arrenca el curs. No el maig, quan la gent ja sap què li pesa. El gener, quan el calendari canvia. Quan sembla que tot pot començar de nou.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí a Barcelona, a més, el gener de debò no arriba el dia 1. Arriba quan passen Reis i els nens tornen a l'escola. La casa torna a estar buida i els llums s'apaguen. El cap torna a tenir lloc per a tot allò que les festes havien tapat.",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta ho veig cada any. I fa temps que em crida l'atenció una cosa: la manera de començar canvia molt segons d'on surt la decisió. Per això volem mirar per què el gener té aquesta força. I, sobretot, què separa començar teràpia perquè toca de fer-ho perquè ho has decidit. No és el mateix, i el febrer ho deixa clar.",
+      },
+      {
+        type: "heading",
+        text: "Començar teràpia el gener: per què aquest mes omple les consultes de psicologia",
+      },
+      {
+        type: "paragraph",
+        text: "Començar teràpia el gener és una decisió que pren molta gent alhora, i en això no hi ha res misteriós. El calendari nou ofereix una pàgina en blanc, i la ment se n'aprofita: necessita dates per marcar un abans i un després. Moltes persones porten mesos pensant a demanar cita i esperen un moment que els doni permís per fer-ho. El gener és aquest moment.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha un segon motiu, i el coneixes si has passat les festes amb la família. El Nadal ens posa davant del mirall. Uns quants dies amb els pares, amb els sogres o amb els germans. I allò que la resta de l'any es pot aguantar de sobte pesa molt. Ho sento a les primeres sessions de gener, gairebé amb les mateixes paraules. «Després d'aquestes festes m'he adonat que no puc seguir així».",
+      },
+      {
+        type: "paragraph",
+        text: "El tercer motiu és de clima cultural. El gener és el mes de la llista de la compra sense torrons. També és el mes dels gens d'alcohol i dels propòsits: salut, esport, descans. La teràpia hi encaixa perquè tothom, aquella setmana, parla de començar coses.",
+      },
+      {
+        type: "heading",
+        text: "La taula de Nadal com a mirall",
+      },
+      {
+        type: "paragraph",
+        text: "Val la pena aturar-se en el segon motiu, perquè és el que més explica. Les festes no creen el malestar. El deixen veure. Una persona pot passar-se l'any amb una feina que l'assecar, o amb una parella amb la qual ja no parla. I tirar endavant, perquè cada setmana té una excusa per no mirar-ho. Aleshores arriben cinc dies seguits a la mateixa taula. Sense reunions ni gimnàs. I no queda lloc on amagar-se.",
+      },
+      {
+        type: "paragraph",
+        text: "A Barcelona, a més, tot això passa amb els llums encara encesos. El primer dilluns de gener la ciutat encara té els llums de Nadal a dalt. Normalment no s'apaguen fins que han passat Reis. La ciutat també fa com si el curs no hagués començat.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això, quan algú em diu que vol començar teràpia el gener, li demano una cosa molt senzilla. Què ha passat aquestes festes perquè ara ho vulguis fer? De vegades la resposta és un fet. Una discussió el dia 25, una frase d'un pare, un brindis que ha costat aixecar. Altres vegades és més difús: una sensació d'estranyor, com si hagués tornat a una casa on ja no hi viu.",
+      },
+      {
+        type: "paragraph",
+        text: "Llavors la conversa ja és útil abans de començar. El que passa no és que el gener tingui poders màgics. És que has vist una cosa que feia temps que era allà.",
+      },
+      {
+        type: "heading",
+        text: "Propòsit o decisió: la prova d'octubre",
+      },
+      {
+        type: "paragraph",
+        text: "Així arribem a la diferència que importa. Un propòsit necessita el calendari. Una decisió, no. El propòsit és una data. La decisió és una frase que es pot dir en un alè: «Vull començar teràpia perquè fa un any que no dormo i ja sé que no és qüestió de més vacances».",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta faig servir una prova molt simple. Et plantejaries començar teràpia l'octubre? Si la resposta és que no, perquè l'octubre no és el moment, mira-ho bé. Potser el que tens és un propòsit. I això no és cap defecte. Moltes decisions bones han començat sent un propòsit de gener. L'única cosa que canvia és què fas quan l'empenta del moment baixa.",
+      },
+      {
+        type: "paragraph",
+        text: "I baixa. Sempre baixa.",
+      },
+      {
+        type: "paragraph",
+        text: "L'empenta de gener és com la del gimnàs. El gener s'ha de demanar hora per a la cinta de córrer i al març hi ha lloc de sobra. No tinc xifres sobre quantes persones deixen la teràpia al febrer. No les vull inventar. El que sí que veig és com es deixa: no és amb un adéu. És cancel·lant la tercera sessió, amb un missatge educat. L'agenda, de sobte, s'ha omplert.",
+      },
+      {
+        type: "heading",
+        text: "Quan l'empenta baixa: què fer amb la tercera setmana",
+      },
+      {
+        type: "paragraph",
+        text: "I què hi ha darrere d'una cancel·lació d'aquestes? Normalment dues coses. La primera és que la setmana real ha tornat: la feina, els nens, el sopar a les deu. La sessió de dimecres a les set era una cosa que només cabia en una setmana de vacances. La segona és que les primeres sessions han mogut alguna cosa, i moure deixa cansat.",
+      },
+      {
+        type: "paragraph",
+        text: "Cap de les dues coses és un motiu per deixar-ho. Són un motiu per dir-ho. De fet, la sessió en què algú explica que ha pensat en cancel·lar acostuma a ser més útil que la primera. Ja no parlem de propòsits: parlem del que et costa sostenir. Si les primeres setmanes et deixen més cansat del que esperaves, no ets l'única persona. Llegeix «Començar una teràpia i sentir-se malament: no és un fracàs».",
+      },
+      {
+        type: "heading",
+        text: "Com començar perquè aguanti el febrer",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha poques coses que es puguin fer abans de començar. Totes són senzilles. La primera és escriure, abans de la primera sessió, les dues frases que expliquen per què comences. No per ensenyar-les a ningú: per tenir-les el febrer, quan l'empenta de gener ja no hi sigui.",
+      },
+      {
+        type: "paragraph",
+        text: "La segona és triar un dia i una hora que servinguin en una setmana normal, no en una de vacances. Si l'única hora que et va bé és el dimecres a les set, pensa-ho. Quantes setmanes a l'any et vindrà bé un dimecres a les set? Val més un dimarts a les vuit que aguanta que un dimecres perfecte que no.",
+      },
+      {
+        type: "paragraph",
+        text: "La tercera és preguntar, a la primera sessió, el que et farà falta saber. Amb quina freqüència ens veurem? Quantes setmanes sol durar un procés com el teu? Com sabrem si avancem? Si vols arribar amb la feina feta, tens «Quantes sessions de psicologia necessito?» i «Amb quina freqüència anar al psicòleg». No és desconfiança: és el començament d'una relació entre adults.",
+      },
+      {
+        type: "paragraph",
+        text: "I una última cosa: cap a la sisena setmana, mira què has fet diferent fora de la sessió. No què has pensat: què has fet. El canvi, quan arriba, es nota a la cuina i al llit abans que a la cadira de la consulta.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre començar teràpia el gener",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Val més esperar que passin les festes?",
+            answer: "No cal. Pots escriure ara mateix i començar quan acabin Reis. Demanar informació no t'obliga a res, i arriba una setmana que la resta del món també tindrà la mateixa idea.",
+          },
+          {
+            question: "He tornat a la feina i no tinc una hora lliure. Puc començar al febrer?",
+            answer: "Sí. El mes no decideix res: decideix el motiu. De fet, qui comença al febrer sovint arriba amb una agenda més honesta. Ja sap quines hores de veritat aguanta.",
+          },
+          {
+            question: "Puc començar en línia?",
+            answer: "Sí. Moltes persones comencen en línia i continuen a la consulta, o al revés. Si vols comparar, llegeix «Teràpia online vs presencial: quina et convé més?».",
+          },
+          {
+            question: "Com sabré, al cap d'un mes, si he triat bé?",
+            answer: "Per dues coses. Has de sortir de la sessió amb la sensació que t'han escoltat. I has de tenir clar cap on anem. Al cap de quatre o cinc sessions, si tens la sensació d'haver estat a una classe, ho pots dir. Digues-ho a la sessió. I si no canvia, tens «Puc canviar de psicòleg si no encaixo?».",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Aquesta setmana, abans de Reis",
+      },
+      {
+        type: "paragraph",
+        text: "Si vols començar teràpia el gener, fes una cosa aquesta setmana, abans de Reis: escriu les dues frases. Per què comences, i què vols que passi abans de la primavera. Guarda-les al mòbil, on les trobaràs.",
+      },
+      {
+        type: "paragraph",
+        text: "I si el que t'ha decidit ha estat la taula de Nadal? Et servirà «Ansietat pel Nadal: quan la taula et torna als quinze». I si el que et pesa és el balanç de l'any? Tens «El balanç de final d'any: quan sembla que no has fet res». I si fa temps que dones voltes a la idea, «Com triar un psicòleg a Barcelona: guia pràctica».",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i per a parelles, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si aquest gener el que has decidit és començar, demana una primera visita des de la pàgina de contacte. O escriu-nos per WhatsApp. Podem mirar junts si el que tens és un propòsit o una decisió, i com fer que aguanti.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/empezar-terapia-sentirse-peor", label: "«Començar una teràpia i sentir-se malament: no és un fracàs», l'article" },
+          { url: "/blog/cuantas-sesiones-psicologia-necesito", label: "«Quantes sessions de psicologia necessito?», l'article" },
+          { url: "/blog/elegir-psicologo-barcelona", label: "«Com triar un psicòleg a Barcelona: guia pràctica», l'article" },
+          { url: "/blog/cambiar-psicologo-no-encajo", label: "«Puc canviar de psicòleg si no encaixo?», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona: Espai Emocions" },
+          { url: "/psicoterapia-online", label: "Psicoteràpia online: Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Cada enero pasa lo mismo. El correo de la consulta vuelve a llenarse de primeras visitas. Empezar terapia en enero es más habitual de lo que parece. Si preguntas a psicólogos de Barcelona en qué mes reciben más, buena parte te dará el mismo nombre: enero. No septiembre, cuando arranca el curso. No mayo, cuando la gente ya sabe lo que le pesa. Enero, cuando el calendario cambia. Cuando parece que todo puede empezar de nuevo.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí en Barcelona, además, el enero de verdad no llega el día 1. Llega cuando pasan Reyes y los niños vuelven al colegio. La casa vuelve a estar vacía y las luces se apagan. La cabeza vuelve a tener sitio para todo aquello que las fiestas habían tapado.",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta lo veo cada año. Y hace tiempo que me llama la atención una cosa: la manera de empezar cambia mucho según de dónde salga la decisión. Por eso queremos mirar por qué enero tiene esa fuerza. Y, sobre todo, qué separa empezar terapia porque toca de hacerlo porque lo has decidido. No es lo mismo, y febrero lo deja claro.",
+      },
+      {
+        type: "heading",
+        text: "Empezar terapia en enero: por qué este mes llena las consultas de psicología",
+      },
+      {
+        type: "paragraph",
+        text: "Empezar terapia en enero es una decisión que toma mucha gente a la vez, y en eso no hay nada misterioso. El calendario nuevo ofrece una página en blanco, y la mente se aprovecha de ello: necesita fechas para marcar un antes y un después. Muchas personas llevan meses pensando en pedir cita y esperan un momento que les dé permiso para hacerlo. Enero es ese momento.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay un segundo motivo, y lo conoces si has pasado las fiestas con la familia. La Navidad nos pone delante del espejo. Unos días con los padres, con los suegros o con los hermanos. Y aquello que el resto del año se puede aguantar de repente pesa mucho. Lo escucho en las primeras sesiones de enero, casi con las mismas palabras. «Después de estas fiestas me he dado cuenta de que no puedo seguir así».",
+      },
+      {
+        type: "paragraph",
+        text: "El tercer motivo es de clima cultural. Enero es el mes de la lista de la compra sin turrón. También es el mes de los meses sin alcohol y de los propósitos: salud, deporte, descanso. La terapia encaja ahí porque todo el mundo, esa semana, habla de empezar cosas.",
+      },
+      {
+        type: "heading",
+        text: "La mesa de Navidad como espejo",
+      },
+      {
+        type: "paragraph",
+        text: "Vale la pena detenerse en el segundo motivo, porque es el que más explica. Las fiestas no crean el malestar. Lo dejan ver. Una persona puede pasarse el año con un trabajo que la seca, o con una pareja con la que ya no habla. Y tirar adelante, porque cada semana tiene una excusa para no mirarlo. Entonces llegan cinco días seguidos en la misma mesa. Sin reuniones ni gimnasio. Y no queda sitio donde esconderse.",
+      },
+      {
+        type: "paragraph",
+        text: "En Barcelona, además, todo esto pasa con las luces aún encendidas. El primer lunes de enero la ciudad todavía tiene arriba las luces de Navidad. Normalmente no se apagan hasta que han pasado Reyes. La ciudad también finge que el curso no ha empezado.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso, cuando alguien me dice que quiere empezar terapia en enero, le pido una cosa muy sencilla. ¿Qué ha pasado estas fiestas para que ahora quieras hacerlo? A veces la respuesta es un hecho. Una discusión el día 25, una frase de un padre, un brindis que ha costado levantar. Otras veces es más difuso: una sensación de extrañeza, como si hubiera vuelto a una casa en la que ya no vive.",
+      },
+      {
+        type: "paragraph",
+        text: "Entonces la conversación ya es útil antes de empezar. Lo que ocurre no es que enero tenga poderes mágicos. Es que has visto algo que llevaba tiempo ahí.",
+      },
+      {
+        type: "heading",
+        text: "Propósito o decisión: la prueba de octubre",
+      },
+      {
+        type: "paragraph",
+        text: "Así llegamos a la diferencia que importa. Un propósito necesita el calendario. Una decisión, no. El propósito es una fecha. La decisión es una frase que se puede decir en un suspiro: «Quiero empezar terapia porque llevo un año sin dormir y ya sé que no es cuestión de más vacaciones».",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta uso una prueba muy simple. ¿Te planteabas empezar terapia en octubre? Si la respuesta es que no, porque octubre no es el momento, míralo bien. Quizá lo que tienes es un propósito. Y eso no es ningún defecto. Muchas decisiones buenas han empezado siendo un propósito de enero. Lo único que cambia es qué haces cuando el ímpetu del momento baja.",
+      },
+      {
+        type: "paragraph",
+        text: "Y baja. Siempre baja.",
+      },
+      {
+        type: "paragraph",
+        text: "El ímpetu de enero es como el del gimnasio. En enero hay que pedir hora para la cinta de correr y en marzo hay sitio de sobra. No tengo cifras sobre cuántas personas dejan la terapia en febrero. No las quiero inventar. Lo que sí veo es cómo se deja: no es con un adiós. Es cancelando la tercera sesión, con un mensaje educado. La agenda, de repente, se ha llenado.",
+      },
+      {
+        type: "heading",
+        text: "Cuando el ímpetu baja: qué hacer con la tercera semana",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y qué hay detrás de una cancelación así? Normalmente dos cosas. La primera es que la semana real ha vuelto: el trabajo, los niños, la cena a las diez. La sesión del miércoles a las siete era algo que solo cabía en una semana de vacaciones. La segunda es que las primeras sesiones han movido algo, y mover deja cansado.",
+      },
+      {
+        type: "paragraph",
+        text: "Ninguna de las dos cosas es un motivo para dejarlo. Son un motivo para decirlo. De hecho, la sesión en la que alguien explica que ha pensado en cancelar suele ser más útil que la primera. Ya no hablamos de propósitos: hablamos de lo que te cuesta sostener. Si las primeras semanas te dejan más cansado de lo que esperabas, no eres la única persona. Lee «Empezar terapia y sentirse peor: por qué no es un fracaso».",
+      },
+      {
+        type: "heading",
+        text: "Cómo empezar para que aguante febrero",
+      },
+      {
+        type: "paragraph",
+        text: "Hay pocas cosas que se puedan hacer antes de empezar. Todas son sencillas. La primera es escribir, antes de la primera sesión, las dos frases que explican por qué empiezas. No para enseñárselas a nadie: para tenerlas en febrero, cuando el ímpetu de enero ya no esté.",
+      },
+      {
+        type: "paragraph",
+        text: "La segunda es elegir un día y una hora que sirvan en una semana normal, no en una de vacaciones. Si la única hora que te va bien es el miércoles a las siete, piénsalo. ¿Cuántas semanas al año te vendrá bien un miércoles a las siete? Vale más un martes a las ocho que aguanta que un miércoles perfecto que no.",
+      },
+      {
+        type: "paragraph",
+        text: "La tercera es preguntar, en la primera sesión, lo que te hará falta saber. ¿Con qué frecuencia nos veremos? ¿Cuántas semanas suele durar un proceso como el tuyo? ¿Cómo sabremos si avanzamos? Si quieres llegar con la tarea hecha, tienes «¿Cuántas sesiones de psicología necesito?» y «¿Con qué frecuencia ir al psicólogo?». No es desconfianza: es el comienzo de una relación entre adultos.",
+      },
+      {
+        type: "paragraph",
+        text: "Y una última cosa: hacia la sexta semana, mira qué has hecho distinto fuera de la sesión. No qué has pensado: qué has hecho. El cambio, cuando llega, se nota en la cocina y en la cama antes que en la silla de la consulta.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre empezar terapia en enero",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es mejor esperar a que pasen las fiestas?",
+            answer: "No hace falta. Puedes escribir ahora mismo y empezar cuando acaben Reyes. Pedir información no te obliga a nada, y llega una semana en la que el resto del mundo tendrá la misma idea.",
+          },
+          {
+            question: "He vuelto al trabajo y no tengo una hora libre. ¿Puedo empezar en febrero?",
+            answer: "Sí. El mes no decide nada: decide el motivo. De hecho, quien empieza en febrero suele llegar con una agenda más honesta. Ya sabe qué horas aguanta de verdad.",
+          },
+          {
+            question: "¿Puedo empezar online?",
+            answer: "Sí. Muchas personas empiezan en línea y siguen en consulta, o al revés. Si quieres comparar, lee «Terapia online vs presencial: ¿cuál te conviene más?».",
+          },
+          {
+            question: "¿Cómo sabré, al cabo de un mes, si he elegido bien?",
+            answer: "Por dos cosas. Tienes que salir de la sesión con la sensación de que te han escuchado. Y tienes que tener claro hacia dónde vamos. Al cabo de cuatro o cinco sesiones, si tienes la sensación de haber estado en una clase, puedes decirlo. Dilo en la sesión. Y si no cambia, tienes «¿Puedo cambiar de psicólogo si no encajo?».",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Esta semana, antes de Reyes",
+      },
+      {
+        type: "paragraph",
+        text: "Si quieres empezar terapia en enero, haz una cosa esta semana, antes de Reyes: escribe las dos frases. Por qué empiezas, y qué quieres que pase antes de la primavera. Guárdalas en el móvil, donde las encontrarás.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Y si lo que te ha decidido ha sido la mesa de Navidad? Te servirá «Ansiedad en Navidad: la mesa que te devuelve a los quince». ¿Y si lo que te pesa es el balance del año? Tienes «El balance de fin de año: cuando parece que no hiciste nada». Y si llevas tiempo dándole vueltas a la idea, «Cómo elegir un psicólogo en Barcelona: guía práctica».",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y para parejas, con psicólogos colegiados, en consulta o en línea. Así pues, si este enero lo que has decidido es empezar, pide una primera visita desde la página de contacto. O escríbenos por WhatsApp. Podemos mirar juntos si lo que tienes es un propósito o una decisión, y cómo hacer que aguante.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/empezar-terapia-sentirse-peor", label: "«Empezar terapia y sentirse peor: por qué no es un fracaso», el artículo" },
+          { url: "/blog/cuantas-sesiones-psicologia-necesito", label: "«¿Cuántas sesiones de psicología necesito?», el artículo" },
+          { url: "/blog/elegir-psicologo-barcelona", label: "«Cómo elegir un psicólogo en Barcelona: guía práctica», el artículo" },
+          { url: "/blog/cambiar-psicologo-no-encajo", label: "«¿Puedo cambiar de psicólogo si no encajo?», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona: Espai Emocions" },
+          { url: "/psicoterapia-online", label: "Psicoterapia online: Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

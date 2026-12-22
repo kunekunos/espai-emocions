@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "empezar-terapia-en-enero",
+    "categoryCA": "Com funciona la teràpia",
+    "categoryES": "Cómo funciona la terapia",
+    "titleCA": "Començar teràpia el gener: propòsit o decisió",
+    "titleES": "Empezar terapia en enero: propósito o decisión",
+    "excerptCA": "Començar teràpia el gener és més habitual del que sembla. Com saber si el que et mou és un propòsit d'any nou o una decisió que aguanta fins al febrer.",
+    "excerptES": "Empezar terapia en enero es más habitual de lo que parece. Cómo saber si lo que te mueve es un propósito de año nuevo o una decisión que aguanta.",
+    "datePublished": "2026-12-22"
+  },
+  {
     "slug": "no-pasar-la-navidad-con-la-familia",
     "categoryCA": "Família",
     "categoryES": "Familia",
