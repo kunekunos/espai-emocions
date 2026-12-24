@@ -2144,4 +2144,285 @@ export const articlesPart22: ArticleContent[] = [
       },
     ],
   },
+  // --------------------------------------------------------------------------  
+  // 7. terapia-individual-o-de-pareja (Teràpia de parella, 2026-12-24)
+  // --------------------------------------------------------------------------  
+  {
+    slug: "terapia-individual-o-de-pareja",
+    categoryCA: "Teràpia de parella",
+    categoryES: "Terapia de pareja",
+    titleCA: "Teràpia individual o de parella: per on començar",
+    titleES: "Terapia individual o de pareja: por dónde empezar",
+    excerptCA: "Si la relació falla, el dubte arriba abans que la cita: anar-hi sol o tots dos. Com es decideix a consulta entre teràpia individual o de parella.",
+    excerptES: "Si la relación falla, la duda llega antes que la cita: ir solo o ir los dos. Cómo se decide en consulta entre terapia individual o de pareja.",
+    datePublished: "2026-12-24",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "La teràpia de parella té un pacient que no seu a cap cadira. El pacient és la relació: allò que passa entre tu i l'altra persona, i que cap dels dos no pot canviar tot sol. Per això, quan la relació falla, la pregunta arriba abans que la cita: teràpia individual o de parella? Vaig jo, o hi anem tots dos? Si tens el telèfon a la mà i encara no saps a qui trucar, aquest article va per tu. A la consulta de psicologia de Barcelona ho sentim gairebé cada setmana. La resposta, de fet, no és la mateixa per a tothom.",
+      },
+      {
+        type: "heading",
+        text: "Teràpia individual o de parella: el dubte que arriba abans de la cita",
+      },
+      {
+        type: "paragraph",
+        text: "El dubte no és trivial, i et diré per què. Si tries malament, perds mesos. Per exemple, si el problema és de la relació i vas sol, entendràs molt bé per què actues com actues. La relació, però, continua exactament igual. En canvi, si el que et passa és teu i hi aneu tots dos, la sessió canvia de forma. Un estat depressiu que durava anys, per exemple, no es treballa discutint qui ha fet què. La sessió es converteix en una llista de queixes creuades. Tothom explica la seva part. Ningú no surt guanyant.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una manera senzilla de mirar-ho, i a la consulta la fem servir sovint. Pregunta't: si l'altra persona canviés demà del tot, el teu problema desapareixeria? Si la resposta és sí, el pacient és la relació. Si la resposta és no, perquè hi ha alguna cosa que et pesa també sol, cal mirar què és. De fet, a vegades és el primer que s'ha de fer. També hi ha cops que es fan les dues coses. Aleshores el que cal és decidir-ho abans de començar, no després.",
+      },
+      {
+        type: "heading",
+        text: "El que veig a la consulta: tres trucades diferents",
+      },
+      {
+        type: "paragraph",
+        text: "Quan el tema de fons és la parella, les persones que escriuen a la consulta són, més o menys, de tres maneres. La primera és la d'algú que truca perquè la parella no vol venir. Vol saber una cosa. Té sentit començar sense l'altra? De fet, n'hem parlat a «La meva parella no vol anar a teràpia: quan un dels dos diu que no».",
+      },
+      {
+        type: "paragraph",
+        text: "La segona manera és la d'algú que ja fa teràpia individual, normalment amb un altre professional. Pensa que el que li passa té molt a veure amb la relació. Em pregunta si pot fer les dues coses alhora. La tercera és una parella que demana hora plegats. De fet, però, una de les dues persones ve perquè l'altra li ha dit que vindria. Normalment ho diu en els primers cinc minuts. Ho diu en veu baixa, com qui demana perdó.",
+      },
+      {
+        type: "heading",
+        text: "Quan convé anar sol primer",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha situacions en què la teràpia individual va primer, i val la pena reconèixer-les abans de trucar. Un estat depressiu fort, per exemple, n'és una. Quan algú està així, arribar a una sessió de parella és arribar sense forces. L'altra persona parla i demana; tu no pots sostenir res. Aleshores la teràpia individual va primer, també per a aquesta persona, i la parella pot esperar unes setmanes.",
+      },
+      {
+        type: "paragraph",
+        text: "La seguretat n'és una altra. Si a casa hi ha por, amenaces o violència, la teràpia de parella no és el lloc per començar. La persona que té por necessita, abans, un lloc on parlar sense risc. Primer això. No obstant això, la relació no queda fora del treball. Simplement hi ha un ordre, i l'ordre no es negocia.",
+      },
+      {
+        type: "paragraph",
+        text: "I la tercera és el dubte. A vegades tu mateix encara no saps què vols. Quedar-te o marxar. Anar a una sessió de parella quan encara no has dit, ni a tu mateix, què vols és portar-hi un convidat que seu i calla. I fa pesar. Aleshores val més un temps de teràpia individual per dir-ho primer a tu. Després ja ho diràs a la sessió de parella, si és que n'hi ha. Si és el teu cas, tens «Quan no saps si separar-te».",
+      },
+      {
+        type: "heading",
+        text: "L'error més freqüent: anar sol per preparar-se",
+      },
+      {
+        type: "paragraph",
+        text: "Ara bé, l'error més freqüent és el contrari. Consisteix a començar una teràpia individual amb la idea, poques vegades dita així, de preparar-se. Després, es pensa, ja vindrà la de parella. La preparació dura mesos. Després dura un any. La sessió de parella no arriba, perquè sempre queda una cosa més per entendre d'un mateix.",
+      },
+      {
+        type: "paragraph",
+        text: "No dic que la teràpia individual no serveixi per a res d'això. Serveix, i molt. Però hi ha una cosa que no pot fer: canviar una relació on l'altra persona no hi és. Tu pots aprendre a no pujar al rampell. L'altra persona, en canvi, continuarà igual, perquè no sap res del que has après tu. De fet, podeu tenir raó cadascú a la seva cadira, i el sopar del dissabte continuarà sent el mateix.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquesta preparació, a més, sovint amaga una altra cosa: por. Por que la sessió de parella faci visible allò que prefereixes no veure. Per exemple, que l'altra també té la seva part de raó. O que la relació ja no té remei. Ho entenc. És una por amb sentit. Però val més saber-ho avui que d'aquí a tres anys.",
+      },
+      {
+        type: "heading",
+        text: "Com es decideix a la primera sessió",
+      },
+      {
+        type: "paragraph",
+        text: "Quan una parella arriba per primera vegada a la consulta, dediquem una estona a decidir entre tots qui és el pacient. Normalment ho veiem aviat, perquè la manera d'explicar el problema ja ho diu. Hi ha persones que expliquen la història de la relació com una cosa que els passa a tots dos i que va d'un principi compartit fins a un final que encara no està escrit. N'hi ha d'altres que l'expliquen com una llista de faltes de l'altra. La primera manera ja és feina de parella. La segona, normalment, necessita abans una estona per mirar què passa a dins de qui no pot sortir de la llista.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha una regla que mantinc, i explico sempre. No faig alhora teràpia individual d'una de les persones i teràpia de parella amb les dues. Per què? Perquè el vincle que es crea en la teràpia individual és d'una altra naturalesa. A més, l'altra persona ho sap. A la sessió de parella hi hauria un seient buit però ple: el de tot allò que m'han explicat a soles. Tanmateix, la regla no vol dir que no es puguin fer les dues teràpies. Es poden fer, i de fet moltes persones ho fan, amb professionals diferents.",
+      },
+      {
+        type: "paragraph",
+        text: "Cada teràpia té el seu lloc, i cap de les dues es fa servir per guanyar terreny a l'altra. De fet, quan cal, a més, i sempre amb permís de tots dos, els professionals es parlen una estona. No per compartir allò que s'ha dit a soles: per no treballar cadascú en una direcció oposada.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre teràpia individual o de parella",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Puc començar jo i que la meva parella s'afegeixi més tard?",
+            answer: "Sí, i de fet és habitual. Val la pena dir-ho a la primera sessió. Així es decideix des del principi. El teu psicòleg podrà fer després la teràpia de parella, o caldrà un altre professional. De fet, les dues coses es poden fer; el que no convé és improvisar-les.",
+          },
+          {
+            question: "La teràpia de parella és per a parelles que es volen separar?",
+            answer: "No necessàriament. També hi venen parelles que s'estimen i que volen estar millor, no marxar. De fet, la majoria arriben quan encara hi ha molt que les uneix. Però hi ha una cosa que ja no funciona. La sessió, llavors, no va de decidir qui té la raó: va de tornar a parlar-se.",
+          },
+          {
+            question: "I si la meva parella no hi vol anar?",
+            answer: "Llavors tu pots començar sol. De fet, és millor que no començar. Però fes-ho sabent que no canviaràs la relació tot sol: canviaràs la teva manera d'habitar-la. Si vols mirar-ho a fons, llegeix «La meva parella no vol anar a teràpia».",
+          },
+          {
+            question: "Quant dura una teràpia de parella?",
+            answer: "Depèn, i no tinc una xifra única per donar-te. Normalment, a la tercera o quarta sessió hauries de tenir clar quin és el focus. També hauries de saber com veurem si avancem. Si no ho tens, pregunta-ho allà mateix. Després, si vols comparar, tens «Quantes sessions de psicologia necessito?».",
+          },
+          {
+            question: "Es pot fer en línia?",
+            answer: "Sí. La teràpia de parella en línia funciona bé quan tots dos sou a la mateixa habitació. A vegades també funciona quan esteu en llocs diferents. Per exemple, quan un dels dos viatja per feina. Si tens dubtes entre les dues modalitats, llegeix «Teràpia online vs presencial: quina et convé més?».",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Abans de demanar cita",
+      },
+      {
+        type: "paragraph",
+        text: "Si dubtes entre teràpia individual o de parella, fes una cosa aquesta setmana: escriu en una frase qui és el pacient. No el que et passa a tu, ni el que fa l'altra persona. El que passa entre tots dos. Per exemple, «allò que ens passa els diumenges al vespre». A vegades la frase no surt, i també és una resposta.",
+      },
+      {
+        type: "paragraph",
+        text: "Després, quan demanis la primera visita, porta aquesta frase escrita. A la sessió informativa de trenta minuts es pot mirar justament això: si cal començar sol o plegats, o per ambdues bandes amb professionals diferents. També et pot servir llegir abans «Com és una sessió de teràpia de parella: què passa a dins». I si fa temps que la relació et fa patir, «Quan no saps si separar-te».",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia individual per a adults, teràpia de parella i teràpia familiar, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si aquesta és la pregunta que tens pendent, escriu-nos. Pots fer-ho per WhatsApp o demanant una primera visita des de la pàgina de contacte. També ho podem mirar junts abans de començar.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/como-es-una-sesion-de-terapia-de-pareja", label: "«Com és una sessió de teràpia de parella: què passa a dins», l'article" },
+          { url: "/blog/mi-pareja-no-quiere-ir-a-terapia", label: "«La meva parella no vol anar a teràpia: quan un dels dos diu que no», l'article" },
+          { url: "/blog/cuantas-sesiones-psicologia-necesito", label: "«Quantes sessions de psicologia necessito?», l'article" },
+          { url: "/blog/cuando-no-sabes-si-separarte", label: "«Quan no saps si separar-te», l'article" },
+          { url: "/terapia-pareja-barcelona", label: "Teràpia de parella a Barcelona: Espai Emocions" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "La terapia de pareja tiene un paciente que no se sienta en ninguna silla. El paciente es la relación: aquello que pasa entre tú y la otra persona, y que ninguno de los dos puede cambiar solo. Por eso, cuando la relación falla, la pregunta llega antes que la cita: ¿terapia individual o de pareja? ¿Voy yo, o vamos los dos? Si tienes el teléfono en la mano y aún no sabes a quién llamar, este artículo va por ti. En la consulta de psicología de Barcelona lo oímos casi cada semana. La respuesta, de hecho, no es la misma para todos.",
+      },
+      {
+        type: "heading",
+        text: "Terapia individual o de pareja: la duda que llega antes que la cita",
+      },
+      {
+        type: "paragraph",
+        text: "La duda no es trivial, y te diré por qué. Si eliges mal, pierdes meses. Por ejemplo, si el problema es de la relación y vas solo, entenderás muy bien por qué actúas así. La relación, sin embargo, sigue exactamente igual. En cambio, si lo que te pasa es tuyo y vais los dos, la sesión cambia de forma. Un estado depresivo que llevaba años, por ejemplo, no se trabaja discutiendo quién ha hecho qué. La sesión se convierte en una lista de quejas cruzadas. Todo el mundo explica su parte. Nadie sale ganando.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una manera sencilla de verlo, y en consulta la usamos a menudo. Pregúntate: si la otra persona cambiara mañana del todo, ¿tu problema desaparecería? Si la respuesta es sí, el paciente es la relación. Si la respuesta es no, porque hay algo que te pesa también cuando estás solo, hay que mirar qué es. De hecho, a veces es lo primero que hay que hacer. También hay veces que se hacen las dos cosas. Entonces lo que toca es decidirlo antes de empezar, no después.",
+      },
+      {
+        type: "heading",
+        text: "Lo que veo en consulta: tres llamadas distintas",
+      },
+      {
+        type: "paragraph",
+        text: "Cuando el tema de fondo es la pareja, quien escribe a la consulta suele ser, más o menos, de tres maneras. La primera es la de alguien que llama porque su pareja no quiere venir. Quiere saber una cosa. ¿Tiene sentido empezar sin la otra persona? De hecho, de esto hablamos en «Mi pareja no quiere ir a terapia: cuando uno de los dos dice que no».",
+      },
+      {
+        type: "paragraph",
+        text: "La segunda manera es la de alguien que ya hace terapia individual, normalmente con otro profesional. Piensa que lo que le pasa tiene mucho que ver con la relación. Me pregunta si puede hacer las dos cosas a la vez. La tercera es una pareja que pide hora juntos. Ahora bien, una de las dos personas, en realidad, viene porque la otra le ha dicho que vendría. Normalmente lo dice en los primeros cinco minutos. Lo dice en voz baja, como quien pide perdón.",
+      },
+      {
+        type: "heading",
+        text: "Cuándo conviene ir solo primero",
+      },
+      {
+        type: "paragraph",
+        text: "Hay situaciones en las que la terapia individual va primero, y vale la pena reconocerlas antes de llamar. Un estado depresivo fuerte, por ejemplo, es una. Cuando alguien está así, llegar a una sesión de pareja es llegar sin fuerzas. La otra persona habla y pide; tú no puedes sostener nada. Entonces la terapia individual va primero, también para esa persona, y la pareja puede esperar unas semanas.",
+      },
+      {
+        type: "paragraph",
+        text: "La seguridad es otra. Si en casa hay miedo, amenazas o violencia, la terapia de pareja no es donde hay que empezar. La persona que tiene miedo necesita, antes, un lugar donde hablar sin riesgo. Primero eso. Sin embargo, la relación no queda fuera del trabajo. Simplemente hay un orden, y el orden no se negocia.",
+      },
+      {
+        type: "paragraph",
+        text: "Y la tercera es la duda. A veces tú mismo aún no sabes lo que quieres. ¿Quedarte o irte? Ir a una sesión de pareja cuando aún no has dicho, ni a ti mismo, qué quieres es llevar un invitado que se sienta y calla. Y pesa. Entonces vale más un tiempo de terapia individual para decírtelo primero a ti. Después ya lo dirás en la sesión de pareja, si es que la hay. Si es tu caso, tienes «Cuando no sabes si separarte».",
+      },
+      {
+        type: "heading",
+        text: "El error más frecuente: ir solo para prepararse",
+      },
+      {
+        type: "paragraph",
+        text: "Ahora bien, el error más frecuente es el contrario. Consiste en empezar una terapia individual con la idea, pocas veces dicha así, de prepararse. Después, se piensa, ya vendrá la de pareja. La preparación dura meses. Después dura un año. La sesión de pareja no llega, porque siempre queda una cosa más por entender de uno mismo.",
+      },
+      {
+        type: "paragraph",
+        text: "No digo que la terapia individual no sirva para nada de esto. Sirve, y mucho. Pero hay una cosa que no puede hacer: cambiar una relación donde la otra persona no está. Tú puedes aprender a no picarte. La otra persona, en cambio, seguirá igual, porque no sabe nada de lo que has aprendido tú. De hecho, podéis tener razón cada uno en su silla, y la cena del sábado seguirá siendo la misma.",
+      },
+      {
+        type: "paragraph",
+        text: "Esa preparación, además, a menudo esconde otra cosa: miedo. Miedo a que la sesión de pareja haga visible lo que prefieres no ver. Por ejemplo, que la otra persona también tiene su parte de razón. O que la relación ya no tiene remedio. Lo entiendo. Es un miedo con sentido. Pero vale más saberlo hoy que dentro de tres años.",
+      },
+      {
+        type: "heading",
+        text: "Cómo se decide en la primera sesión",
+      },
+      {
+        type: "paragraph",
+        text: "Cuando una pareja llega por primera vez a la consulta, dedicamos un rato a decidir quién es el paciente. Normalmente lo vemos rápido, porque la manera de explicar el problema ya lo dice. Hay personas que explican la historia de la relación como algo que les pasa a los dos y que va de un principio compartido a un final que aún no está escrito. Hay otras que la explican como una lista de faltas de la otra. La primera manera ya es trabajo de pareja. La segunda, normalmente, necesita antes un rato para mirar qué pasa dentro de quien no puede salir de la lista.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay una regla que mantengo, y explico siempre. No hago a la vez terapia individual de una de las personas y terapia de pareja con las dos. ¿Por qué? Porque el vínculo que se crea en la terapia individual es de otra naturaleza. Además, la otra persona lo sabe. En la sesión de pareja habría un asiento vacío pero lleno: el de todo aquello que me han contado a solas. Sin embargo, la regla no quiere decir que no se puedan hacer las dos terapias. Se pueden hacer, y de hecho mucha gente lo hace, con profesionales distintos.",
+      },
+      {
+        type: "paragraph",
+        text: "Cada terapia tiene su lugar, y ninguna de las dos se usa para ganar terreno a la otra. De hecho, cuando hace falta, y siempre con permiso de ambos, los profesionales se hablan un rato. No para compartir lo que se ha dicho a solas: para no trabajar cada uno en una dirección opuesta.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre terapia individual o de pareja",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Puedo empezar yo y que mi pareja se una más adelante?",
+            answer: "Sí, y de hecho es habitual. Vale la pena decirlo en la primera sesión. Así se decide desde el principio. Tu psicólogo podrá hacer después la terapia de pareja, o hará falta otro profesional. Además, las dos cosas se pueden hacer; lo que no conviene es improvisarlas.",
+          },
+          {
+            question: "¿La terapia de pareja es para parejas que quieren separarse?",
+            answer: "No necesariamente. También vienen parejas que se quieren y que quieren estar mejor, no irse. De hecho, la mayoría llega cuando todavía hay mucho que las une. Pero hay algo que ya no funciona. Entonces la sesión no va de decidir quién tiene razón: va de volver a hablarse.",
+          },
+          {
+            question: "¿Y si mi pareja no quiere ir?",
+            answer: "Entonces tú puedes empezar solo. De hecho, es mejor que no empezar. Pero hazlo sabiendo que no cambiarás la relación tú solo: cambiará tu manera de habitarla. Si quieres mirarlo a fondo, lee «Mi pareja no quiere ir a terapia».",
+          },
+          {
+            question: "¿Cuánto dura una terapia de pareja?",
+            answer: "Depende, y no tengo una cifra única para darte. Normalmente, en la tercera o cuarta sesión deberías tener claro cuál es el foco. También deberías saber cómo veremos si avanzamos. Si no lo tienes, pregúntalo allí mismo. Después, si quieres comparar, tienes «¿Cuántas sesiones de psicología necesito?».",
+          },
+          {
+            question: "¿Se puede hacer en línea?",
+            answer: "Sí. De hecho, la terapia de pareja en línea funciona bien cuando los dos estáis en la misma habitación. A veces también funciona cuando estáis en lugares distintos, por ejemplo si uno de los dos viaja por trabajo. Si tienes dudas entre las dos modalidades, lee «Terapia online vs presencial: ¿cuál es mejor para ti?».",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Antes de pedir cita",
+      },
+      {
+        type: "paragraph",
+        text: "Si dudas entre terapia individual o de pareja, haz una cosa esta semana: escribe en una frase quién es el paciente. No lo que te pasa a ti, ni lo que hace la otra persona. Lo que pasa entre los dos. Por ejemplo, «lo que nos pasa los domingos por la noche». A veces la frase no sale, y también es una respuesta.",
+      },
+      {
+        type: "paragraph",
+        text: "Después, cuando pidas la primera visita, lleva esa frase escrita. En la sesión informativa de treinta minutos se puede mirar justamente eso: si hace falta empezar solos o juntos, o por ambas partes con profesionales distintos. También te puede servir leer antes «Cómo es una sesión de terapia de pareja: qué pasa dentro». Y si llevas tiempo sufriendo por la relación, «Cuando no sabes si separarte».",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia individual para adultos, terapia de pareja y terapia familiar, con psicólogos colegiados, en consulta o en línea. Así pues, si esta es la pregunta que tienes pendiente, escríbenos. Puedes hacerlo por WhatsApp o pidiendo una primera visita desde la página de contacto. También lo podemos mirar juntos antes de empezar.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/como-es-una-sesion-de-terapia-de-pareja", label: "«Cómo es una sesión de terapia de pareja: qué pasa dentro», el artículo" },
+          { url: "/blog/mi-pareja-no-quiere-ir-a-terapia", label: "«Mi pareja no quiere ir a terapia: cuando uno de los dos dice que no», el artículo" },
+          { url: "/blog/cuantas-sesiones-psicologia-necesito", label: "«¿Cuántas sesiones de psicología necesito?», el artículo" },
+          { url: "/blog/cuando-no-sabes-si-separarte", label: "«Cuando no sabes si separarte», el artículo" },
+          { url: "/terapia-pareja-barcelona", label: "Terapia de pareja en Barcelona: Espai Emocions" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
+  },
 ];

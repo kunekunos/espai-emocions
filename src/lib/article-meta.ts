@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "terapia-individual-o-de-pareja",
+    "categoryCA": "Teràpia de parella",
+    "categoryES": "Terapia de pareja",
+    "titleCA": "Teràpia individual o de parella: per on començar",
+    "titleES": "Terapia individual o de pareja: por dónde empezar",
+    "excerptCA": "Si la relació falla, el dubte arriba abans que la cita: anar-hi sol o tots dos. Com es decideix a consulta entre teràpia individual o de parella.",
+    "excerptES": "Si la relación falla, la duda llega antes que la cita: ir solo o ir los dos. Cómo se decide en consulta entre terapia individual o de pareja.",
+    "datePublished": "2026-12-24"
+  },
+  {
     "slug": "empezar-terapia-en-enero",
     "categoryCA": "Com funciona la teràpia",
     "categoryES": "Cómo funciona la terapia",
