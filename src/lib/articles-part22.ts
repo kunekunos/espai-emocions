@@ -2425,4 +2425,322 @@ export const articlesPart22: ArticleContent[] = [
       },
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 8. ataques-de-panic (Ansietat, 2026-12-26)
+  // --------------------------------------------------------------------------
+  {
+    slug: "ataques-de-panic",
+    categoryCA: "Ansietat",
+    categoryES: "Ansiedad",
+    titleCA: "Atacs de pànic: quan la por més gran és que torni",
+    titleES: "Ataques de pánico: cuando el miedo más grande es que vuelva",
+    excerptCA: "Un atac de pànic dura minuts; la por que torni pot durar mesos. Què passa al cos, per què no és perillós i com es treballa en psicoteràpia.",
+    excerptES: "Un ataque de pánico dura minutos; el miedo a que vuelva, meses. Qué pasa en el cuerpo, por qué no es peligroso y cómo se trabaja en psicoterapia.",
+    datePublished: "2026-12-26",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Un atac de pànic dura minuts. La por que torni pot durar mesos. Així de simple i, per a qui el viu, això de feixuc. De fet, el que porta tanta gent a la consulta de psicologia de Barcelona no acostuma a ser el quart d'hora en què el cor se'n va pel seu compte. És tot el que ve després: el cos revisat cada matí, el metro que ja no puges, la sensació d'anar pel món amb una alarma enganxada al pit.",
+      },
+      {
+        type: "paragraph",
+        text: "Si t'ha passat un cop i no ho has explicat a ningú, aquest article va per tu. També si va passar fa setmanes i encara hi penses. Aquí expliquem què és un atac de pànic i per què el cos reacciona així. Sobretot, però, t'expliquem com es treballa en psicoteràpia quan la por a repetir-se s'ha instal·lat. La resposta curta ja te la podem avançar: no, no és perillós. En canvi, la part llarga, la de tornar a confiar en el propi cos, és la que val la pena llegir amb calma.",
+      },
+      {
+        type: "heading",
+        text: "Què és un atac de pànic",
+      },
+      {
+        type: "paragraph",
+        text: "Un atac de pànic és, de fet, una resposta d'alarma del cos que s'activa sense cap perill a la vista. El cor s'accelera. Falta l'aire. El pit s'oprimeix, les mans formiguegen, una calor estranya puja pel coll i, de sobte, arriba el pensament que ho capgira tot: «m'estic morint».",
+      },
+      {
+        type: "paragraph",
+        text: "El pic arriba en pocs minuts i, normalment, baixa abans de mitja hora. Després queda un esgotament estrany, com si haguéssim corregut una cursa que no recordes haver començat. Qui el viu per primera vegada, a més, no se'n oblida. No s'assembla a les altres pors: és una cosa física, brutal, que sembla venir de fora.",
+      },
+      {
+        type: "paragraph",
+        text: "I la pregunta que tothom fa en veu baixa: per què s'activa una alarma si no hi ha res de què fugir? El cos té un sistema que el prepara per a l'amenaça. Aquest sistema, però, no pregunta. Rep un senyal, encara que sigui fals, i posa en marxa tots els recursos per córrer.",
+      },
+      {
+        type: "paragraph",
+        text: "Pensa, per exemple, en l'alarma de fum de la cuina que salta perquè has torrat el pa. El detector no està trencat. Per tant, ha fet la seva feina amb un senyal que no era cap incendi.",
+      },
+      {
+        type: "paragraph",
+        text: "De fet, el que fa l'atac és desagradable, no perillós. El cor bomba amb força perquè creu que has de córrer, no perquè s'estigui avariant. Aquesta distinció, que pot semblar un detall, és la meitat de tot el treball.",
+      },
+      {
+        type: "heading",
+        text: "La por que ve després: tenir por de la por",
+      },
+      {
+        type: "paragraph",
+        text: "L'atac dura minuts, ho dèiem. El que dura setmanes o mesos, en canvi, és la por que torni. A la consulta ho resumeixo amb una frase que moltes persones reconeixen a l'instant: no es té por del túnel, ni del metro, ni del mercat ple. Es té por de la sensació.",
+      },
+      {
+        type: "paragraph",
+        text: "Quan aquesta por s'instal·la, la vida comença a canviar de forma discreta. Primer, el cos es converteix en una cosa que cal vigilar. Cada batec fort és un avís. Cada falta d'aire, també, una prova que alguna cosa no rutlla. Després arriben les decisions petites: no agafar el metro en hora punta, anar en taxi a una reunió, seure a prop de la sortida al cinema. Cada decisió aporta un alleujament immediat. Però, alhora, confirma la idea que la sensació era perillosa.",
+      },
+      {
+        type: "paragraph",
+        text: "Els psicòlegs en diem evitació: és el que manté viu el problema. A més, n'hem parlat a fons a «La vida es fa més petita: quan evites per por». Ara bé, aquí només vull afegir-hi una cosa: la persona que evita no és dèbil. És algú que ha trobat una manera de no passar por, i funciona tan bé a curt termini que ningú no li ha explicat el seu cost.",
+      },
+      {
+        type: "paragraph",
+        text: "Fa poc, un pacient em va fer la pregunta que gairebé ningú no s'atreveix a dir en veu alta: «I si em torna a passar al mig del carrer i em desmaio?». Et diria el que li vaig respondre: no és habitual que un atac de pànic faci perdre el coneixement. El que es sent és un mareig i un cap estrany. I, tot i això, el cos segueix dempeus i et sosté.",
+      },
+      {
+        type: "heading",
+        text: "Respira fondo: per què el consell de sempre no arriba a tot arreu",
+      },
+      {
+        type: "paragraph",
+        text: "Quantes vegades t'han dit que respiris fondo i et calmis? Segur que masses, i amb tota la bona intenció del món. El consell, tanmateix, no és dolent, vaja. Respirar a poc a poc baixa l'activació del cos, i per això forma part dels exercicis d'arrelament que moltes persones fan servir quan l'ansietat puja.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha un moment, però, en què aquest consell deixa de servir, i convé entendre per què. Quan respires fondo perquè necessites que la sensació marxi ara mateix, envies al cos un missatge molt clar: això que sento és una amenaça. La respiració es converteix en una urgència més: una cosa que has de fer bé, i de pressa. I el missatge, repetit setmanes, alimenta la mateixa por que volies apagar.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això, quan algú arriba a consulta amb aquesta por, no comencem per la respiració. Comencem, en canvi, per mirar la sensació de front: què passa si, en lloc de fer-la marxar, la deixes ser durant un minut? Et sona contradictori? Una mica ho és. Però és el que després es converteix en la feina principal, i a la secció següent t'explico com.",
+      },
+      {
+        type: "heading",
+        text: "Com es treballa un atac de pànic en psicoteràpia",
+      },
+      {
+        type: "paragraph",
+        text: "El primer pas no és meu, i ho repeteixo cada vegada que cal. Si has tingut un episodi així i no has passat pel metge, comença per allà. Sempre. Cal una revisió que descarti una causa física, i cap psicòleg amb criteri et demanarà que te la saltis. A vegades, la primera recomanació que fem des de la consulta és aquesta, tal qual: ves al teu metge, torna, i fem la resta junts.",
+      },
+      {
+        type: "paragraph",
+        text: "El segon pas té a veure amb entendre l'alarma. Parlem del que va passar i li donem nom. També mirem què hi havia al voltant: setmanes de mal dormir, una pèrdua recent, una feina que s'ha empassat la resta de la vida. Per exemple, molts primers atacs arriben després d'un període llarg de tensió que la persona ha anat aguantant com si fos normal. De fet, sovint el cos fa temps que avisa per una altra via. N'hem parlat a «Quan el cos diu el que el cap calla: somatitzar la tensió emocional».",
+      },
+      {
+        type: "heading",
+        text: "Pujar a propòsit per aprendre a baixar",
+      },
+      {
+        type: "paragraph",
+        text: "I la tercera part és la més concreta, i també la que més preguntes genera. Per què provocar a propòsit una sensació que ja temo? Perquè la por a la sensació es desactiva amb experiències, no amb raons. A la sessió fem pujar la sensació. Primer ho acordem amb tu; després ho fem de mica en mica.",
+      },
+      {
+        type: "paragraph",
+        text: "Per exemple, pugem i baixem escales, respirem ràpid durant un minut o girem sobre nosaltres mateixos. Després mirem què has sentit i què has pensat. També comptem quant de temps ha trigat a baixar.",
+      },
+      {
+        type: "paragraph",
+        text: "L'objectiu és que el cos ho comprovi per si mateix: la sensació puja i també baixa. Tu ets allà mentre puja i mentre baixa. L'orgull no hi té res a veure. El cos aprèn, i això és tot.",
+      },
+      {
+        type: "paragraph",
+        text: "Amb el temps, i acompanyat, es repeteixen fora de la sessió les situacions que s'havien deixat de fer. A mesura que la vida recupera lloc, la por va perdent pes. No perquè algú t'hagi convençut. Al capdavall, ho has vist amb el teu cos.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre els atacs de pànic",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Puc morir durant un atac de pànic?",
+            answer: "No. A més, és la por més freqüent i la que més convé desmentir. La sensació d'infart és real com a sensació, però l'alarma del cos, per intensa que sigui, no és letal. Si el metge ha descartat un problema cardíac, el cor fa exactament el que ha de fer: bombar amb força.",
+          },
+          {
+            question: "Com sé que no és un problema del cor?",
+            answer: "La primera vegada no ho saps, i per això cal anar al metge o a urgències. Quan la revisió ha sortit bé, la pregunta canvia: per què continuo revisant el cor cada setmana si ja sé que està bé? Aquesta segona pregunta, en canvi, ja és feina de psicoteràpia.",
+          },
+          {
+            question: "Em tornarà a passar?",
+            answer: "Potser. No te l'ho prometo, perquè ningú no ho pot garantir. De fet, desconfia de qui t'ho garanteixi. El que sí que es treballa és una altra cosa: que, si torna, no s'endugui la teva setmana per endavant. Un atac aïllat i una vida organitzada al voltant de la por són dues coses diferents, i la segona es pot canviar.",
+          },
+          {
+            question: "Quan convé demanar cita amb un psicòleg?",
+            answer: "Quan notes que evites llocs o plans per por de tornar-lo a viure, o quan el cos s'ha convertit en una cosa que vigiles tot el dia. També si l'atac va ser fa temps i encara hi penses gairebé cada dia. No cal arribar a no sortir de casa.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Abans de demanar cita",
+      },
+      {
+        type: "paragraph",
+        text: "Si això que has llegit t'ha sonat, fes una cosa aquesta setmana. Per exemple, escriu en un paper com va anar la primera vegada: on eres, què senties, què pensaves, quant de temps va trigar a baixar. Sense adjectius. Només el que va passar.",
+      },
+      {
+        type: "paragraph",
+        text: "Ho dic per una raó pràctica. Quan ho veus escrit, el que vas viure agafa forma. La forma, normalment, és la d'un atac de pànic, i no la d'una cosa estranya que no té nom. A més, aquest paper és un bon punt de partida per a la primera visita, que a Espai Emocions pot ser una sessió informativa de trenta minuts.",
+      },
+      {
+        type: "paragraph",
+        text: "A Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia individual per a adults, teràpia de parella i teràpia familiar, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, si la por que torni et comença a decidir els dies, escriu-nos per WhatsApp o demana una primera visita des de la pàgina de contacte. Ho podem mirar abans de començar.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/vida-se-hace-pequena-evitacion", label: "«La vida es fa més petita: quan evites per por», l'article" },
+          { url: "/blog/cuerpo-dice-cabeza-calla-somatizar-tension", label: "«Quan el cos diu el que el cap calla», l'article" },
+          { url: "/terapia-ansiedad-barcelona", label: "Teràpia per a l'ansietat a Barcelona: Espai Emocions" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Un ataque de pánico dura minutos. El miedo a que vuelva puede durar meses. Así de simple y, para quien lo vive, así de agotador. De hecho, lo que trae a tanta gente a la consulta de psicología de Barcelona no suele ser el cuarto de hora en que el corazón se va por su cuenta. Es todo lo que viene después: el cuerpo revisado cada mañana, el metro que ya no coges, la sensación de ir por el mundo con una alarma pegada al pecho.",
+      },
+      {
+        type: "paragraph",
+        text: "Si te ha pasado una vez y no se lo has contado a nadie, este artículo va por ti. También si pasó hace semanas y aún piensas en ello. Aquí explicamos qué es un ataque de pánico y por qué el cuerpo reacciona así. Sobre todo, pero, te explicamos cómo se trabaja en psicoterapia cuando el miedo a que se repita se ha instalado. La respuesta corta te la adelantamos: no, no es peligroso. En cambio, la parte larga, la de volver a confiar en el propio cuerpo, es la que merece leerse con calma.",
+      },
+      {
+        type: "heading",
+        text: "Qué es un ataque de pánico",
+      },
+      {
+        type: "paragraph",
+        text: "Un ataque de pánico es, de hecho, una respuesta de alarma del cuerpo que se activa sin ningún peligro a la vista. El corazón se acelera. Falta el aire. El pecho se oprime, las manos hormiguean, un calor extraño sube por el cuello y, de pronto, llega el pensamiento que lo tuerce todo: «me estoy muriendo».",
+      },
+      {
+        type: "paragraph",
+        text: "El pico llega en pocos minutos y, normalmente, baja antes de media hora. Después queda un agotamiento extraño, como si hubiéramos corrido una carrera que no recuerdas haber empezado. Quien lo vive por primera vez, además, no lo olvida. No se parece a los otros miedos: es algo físico, brutal, que parece venir de fuera.",
+      },
+      {
+        type: "paragraph",
+        text: "Y la pregunta que todo el mundo hace en voz baja: ¿por qué se activa una alarma si no hay nada de lo que huir? El cuerpo tiene un sistema que lo prepara para la amenaza. Ese sistema, sin embargo, no pregunta. Recibe una señal, aunque sea falsa, y pone en marcha todos los recursos para correr.",
+      },
+      {
+        type: "paragraph",
+        text: "Piensa, por ejemplo, en la alarma de humo de la cocina que salta porque has tostado el pan. El detector no está roto. Por tanto, ha hecho su trabajo con una señal que no era un incendio.",
+      },
+      {
+        type: "paragraph",
+        text: "De hecho, lo que hace el ataque es desagradable, no peligroso. El corazón bombea con fuerza porque cree que tienes que correr, no porque se esté averiando. Esa distinción, que puede parecer un detalle, es la mitad de todo el trabajo.",
+      },
+      {
+        type: "heading",
+        text: "El miedo que viene después: tener miedo al miedo",
+      },
+      {
+        type: "paragraph",
+        text: "El ataque dura minutos, lo decíamos. Lo que dura semanas o meses, en cambio, es el miedo a que vuelva. En consulta lo resumo con una frase que muchas personas reconocen al instante: no se tiene miedo al túnel, ni al metro, ni al mercado lleno. Se tiene miedo a la sensación.",
+      },
+      {
+        type: "paragraph",
+        text: "Cuando ese miedo se instala, la vida empieza a cambiar de forma discreta. Primero, el cuerpo se convierte en algo que hay que vigilar. Cada latido fuerte es un aviso. Cada falta de aire, también, una prueba de que algo no funciona. Después llegan las decisiones pequeñas: no coger el metro en hora punta, ir en taxi a una reunión, sentarse cerca de la salida en el cine. Cada decisión aporta un alivio inmediato. Pero, a la vez, confirma la idea de que la sensación era peligrosa.",
+      },
+      {
+        type: "paragraph",
+        text: "Los psicólogos lo llamamos evitación: es lo que mantiene vivo el problema. Además, hemos hablado de ello a fondo en «La vida se hace más pequeña: cuando evitas por miedo». Ahora bien, aquí solo quiero añadir una cosa: la persona que evita no es débil. Es alguien que ha encontrado una manera de no pasar miedo, y funciona tan bien a corto plazo que nadie le ha explicado su coste.",
+      },
+      {
+        type: "paragraph",
+        text: "Hace poco, un paciente me hizo la pregunta que casi nadie se atreve a decir en voz alta: «¿Y si me vuelve a pasar en mitad de la calle y me desmayo?». Te diría lo que le respondí: no es habitual que un ataque de pánico haga perder el conocimiento. Lo que se siente es un mareo y una cabeza rara. Y, aun así, el cuerpo sigue en pie y te sostiene.",
+      },
+      {
+        type: "heading",
+        text: "Respira hondo: por qué el consejo de siempre no llega a todas partes",
+      },
+      {
+        type: "paragraph",
+        text: "¿Cuántas veces te han dicho que respires hondo y te calmes? Seguro que demasiadas, y con toda la buena intención del mundo. El consejo, sin embargo, no es malo, vaya. Respirar despacio baja la activación del cuerpo, y por eso forma parte de los ejercicios de anclaje que muchas personas usan cuando la ansiedad sube.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay un momento, pero, en que ese consejo deja de servir, y conviene entender por qué. Cuando respiras hondo porque necesitas que la sensación se marche ahora mismo, le envías al cuerpo un mensaje muy claro: esto que siento es una amenaza. La respiración se convierte en una urgencia más: algo que tienes que hacer bien, y deprisa. Y el mensaje, repetido semanas, alimenta el mismo miedo que querías apagar.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso, cuando alguien llega a consulta con ese miedo, no empezamos por la respiración. Empezamos, en cambio, por mirar la sensación de frente: ¿qué pasa si, en lugar de hacerla marcharse, la dejas estar durante un minuto? ¿Te suena contradictorio? Un poco lo es. Pero es lo que después se convierte en el trabajo principal, y en la siguiente sección te explico cómo.",
+      },
+      {
+        type: "heading",
+        text: "Cómo se trabaja un ataque de pánico en psicoterapia",
+      },
+      {
+        type: "paragraph",
+        text: "El primer paso no es mío, y lo repito cada vez que hace falta. Si has tenido un episodio así y no has pasado por el médico, empieza por ahí. Siempre. Hace falta una revisión que descarte una causa física, y ningún psicólogo con criterio te pedirá que te la saltes. A veces, la primera recomendación que hacemos desde la consulta es esa, tal cual: ve a tu médico, vuelve, y hacemos el resto juntos.",
+      },
+      {
+        type: "paragraph",
+        text: "El segundo paso tiene que ver con entender la alarma. Hablamos de lo que pasó y le damos nombre. También miramos qué había alrededor: semanas de dormir mal, una pérdida reciente, un trabajo que se ha tragado el resto de la vida. Por ejemplo, muchos primeros ataques llegan después de un periodo largo de tensión que la persona ha ido aguantando como si fuera normal. De hecho, a menudo el cuerpo lleva tiempo avisando por otra vía. Hemos hablado de ello en «Cuando el cuerpo dice lo que la cabeza calla: somatizar la tensión emocional».",
+      },
+      {
+        type: "heading",
+        text: "Subir a propósito para aprender a bajar",
+      },
+      {
+        type: "paragraph",
+        text: "Y la tercera parte es la más concreta, y también la que más preguntas genera. ¿Por qué provocar a propósito una sensación que ya temo? Porque el miedo a la sensación se desactiva con experiencias, no con razones. En la sesión hacemos subir la sensación. Primero lo acordamos contigo; después lo hacemos poco a poco.",
+      },
+      {
+        type: "paragraph",
+        text: "Por ejemplo, subimos y bajamos escaleras, respiramos rápido durante un minuto o giramos sobre nosotros mismos. Después miramos qué has sentido y qué has pensado. También contamos cuánto tiempo ha tardado en bajar.",
+      },
+      {
+        type: "paragraph",
+        text: "El objetivo es que el cuerpo lo compruebe por sí mismo: la sensación sube y también baja. Tú estás ahí mientras sube y mientras baja. El orgullo no tiene nada que ver. El cuerpo aprende, y eso es todo.",
+      },
+      {
+        type: "paragraph",
+        text: "Con el tiempo, y acompañado, se repiten fuera de la sesión las situaciones que se habían dejado de hacer. A medida que la vida recupera sitio, el miedo va perdiendo peso. No porque alguien te haya convencido. Al final, lo has visto con tu cuerpo.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre los ataques de pánico",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Puedo morir durante un ataque de pánico?",
+            answer: "No. Además, es el miedo más frecuente y el que más conviene desmentir. La sensación de infarto es real como sensación, pero la alarma del cuerpo, por intensa que sea, no es letal. Si el médico ha descartado un problema cardíaco, el corazón hace justo lo que debe: bombear fuerte.",
+          },
+          {
+            question: "¿Cómo sé que no es un problema del corazón?",
+            answer: "La primera vez no lo sabes, y por eso conviene ir al médico o a urgencias. Cuando la revisión ha salido bien, la pregunta cambia: ¿por qué sigo revisando el corazón cada semana si ya sé que está bien? Esa segunda pregunta, en cambio, ya es trabajo de psicoterapia.",
+          },
+          {
+            question: "¿Me volverá a pasar?",
+            answer: "Puede que sí. No te lo prometo, porque nadie puede garantizarlo. De hecho, desconfía de quien te lo garantice. Lo que sí se trabaja es otra cosa: que, si vuelve, no se lleve por delante tu semana. Un ataque aislado y una vida organizada alrededor del miedo son dos cosas distintas, y la segunda se puede cambiar.",
+          },
+          {
+            question: "¿Cuándo conviene pedir cita con un psicólogo?",
+            answer: "Cuando notas que evitas lugares o planes por miedo a volver a vivirlo, o cuando el cuerpo se ha convertido en algo que vigilas todo el día. También si el ataque fue hace tiempo y aún piensas en él casi a diario. No hace falta llegar a no salir de casa.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Antes de pedir cita",
+      },
+      {
+        type: "paragraph",
+        text: "Si lo que has leído te ha sonado, haz una cosa esta semana. Por ejemplo, escribe en un papel cómo fue la primera vez: dónde estabas, qué sentías, qué pensabas, cuánto tardó en bajar. Sin adjetivos. Solo lo que pasó.",
+      },
+      {
+        type: "paragraph",
+        text: "Lo digo por una razón práctica. Cuando lo ves escrito, lo que viviste coge forma. La forma, normalmente, es la de un ataque de pánico, y no la de algo raro que no tiene nombre. Además, ese papel es un buen punto de partida para la primera visita, que en Espai Emocions puede ser una sesión informativa de treinta minutos.",
+      },
+      {
+        type: "paragraph",
+        text: "En Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia individual para adultos, terapia de pareja y terapia familiar, con psicólogos colegiados, en consulta o en línea. Así pues, si el miedo a que vuelva empieza a decidir tus días, escríbenos por WhatsApp o pide una primera visita desde la página de contacto. Lo podemos mirar antes de empezar.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/vida-se-hace-pequena-evitacion", label: "«La vida se hace más pequeña: cuando evitas por miedo», el artículo" },
+          { url: "/blog/cuerpo-dice-cabeza-calla-somatizar-tension", label: "«Cuando el cuerpo dice lo que la cabeza calla», el artículo" },
+          { url: "/terapia-ansiedad-barcelona", label: "Terapia para la ansiedad en Barcelona: Espai Emocions" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
+  }
 ];

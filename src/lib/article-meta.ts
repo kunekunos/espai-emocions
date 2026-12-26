@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "ataques-de-panic",
+    "categoryCA": "Ansietat",
+    "categoryES": "Ansiedad",
+    "titleCA": "Atacs de pànic: quan la por més gran és que torni",
+    "titleES": "Ataques de pánico: cuando el miedo más grande es que vuelva",
+    "excerptCA": "Un atac de pànic dura minuts; la por que torni pot durar mesos. Què passa al cos, per què no és perillós i com es treballa en psicoteràpia.",
+    "excerptES": "Un ataque de pánico dura minutos; el miedo a que vuelva, meses. Qué pasa en el cuerpo, por qué no es peligroso y cómo se trabaja en psicoterapia.",
+    "datePublished": "2026-12-26"
+  },
+  {
     "slug": "terapia-individual-o-de-pareja",
     "categoryCA": "Teràpia de parella",
     "categoryES": "Terapia de pareja",
