@@ -2742,5 +2742,267 @@ export const articlesPart22: ArticleContent[] = [
         ],
       },
     ],
+  },
+
+  // --------------------------------------------------------------------------
+  // 9. psicoterapia-y-antidepresivos (Com funciona la teràpia, 2026-12-28)
+  // --------------------------------------------------------------------------
+  {
+    slug: "psicoterapia-y-antidepresivos",
+    categoryCA: "Com funciona la teràpia",
+    categoryES: "Cómo funciona la terapia",
+    titleCA: "Psicoteràpia i antidepressius: què aporta cada tractament",
+    titleES: "Psicoterapia y antidepresivos: qué aporta cada tratamiento",
+    excerptCA: "Prendre antidepressius no impedeix fer psicoteràpia. Què aporta cada tractament, per què sovint es recomanen tots dos i com es coordinen psicòleg i metge.",
+    excerptES: "Tomar antidepresivos no impide hacer psicoterapia. Qué aporta cada uno, por qué se recomiendan los dos y cómo se coordinan psicólogo y médico.",
+    datePublished: "2026-12-28",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "«Jo ja prenc la pastilla. Per a què em cal teràpia, aleshores?». M'ho va preguntar a la primera sessió un home de quaranta-dos anys que havia posat la capsa del medicament sobre la taula, entre els dos, perquè la cita l'havia demanada la seva parella. Ell venia una mica perquè no volia discutir-ho a casa, va dir, i una mica per curiositat.",
+      },
+      {
+        type: "paragraph",
+        text: "No el vaig corregir de seguida. De fet, la pregunta és bona, i la sento sovint a la consulta de psicologia de Barcelona. Per això aquest article va de psicoteràpia i antidepressius. Què aporta cada tractament, per què moltes persones reben la recomanació de fer les dues coses i com es reparteixen la feina el psicòleg i el metge que ha prescrit. Fes-te a la idea des del principi: la pastilla i la teràpia no competeixen. Si tu també prens algun medicament i t'has preguntat si la teràpia encara val la pena, segueix llegint. En definitiva, aquí va tot el que cal saber per decidir-ho.",
+      },
+      {
+        type: "heading",
+        text: "Què fa un antidepressiu (i què no sap fer)",
+      },
+      {
+        type: "paragraph",
+        text: "Un antidepressiu és un fàrmac. Actua sobre els sistemes de neurotransmissors del cervell i, amb les setmanes, sobre la seva capacitat d'adaptar-se, de manera que normalment triga de dues a sis setmanes a notes-se. A més, el metge ajusta la dosi segons la resposta i els efectes secundaris. La seva importància és gran: en una depressió moderada o greu, pot ser el que permet que una persona torni a dormir i torni a menjar.",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta ho comparen amb una muleta, i em sembla honesta. Una muleta bona et deixa caminar mentre la cama es referma. Ningú no discuteix amb la muleta. Jo tampoc. Ara bé, ningú no pregunta per la muleta quan la pregunta és com caminaràs el dia que la deixis.",
+      },
+      {
+        type: "paragraph",
+        text: "Això no vol dir que la medicació sigui una solució menor. Hi ha persones que la necessitaran molt de temps, i això no és cap fracàs: és una decisió mèdica que es revisa. Però el que un antidepressiu no sap fer és una altra cosa. No t'explica per què et vas quedar atrapat en una feina que se t'empasa tot. Tampoc no t'explica per què la relació fa anys que va en buit, ni t'ensenya a dir que no o a mirar què va passar a la teva història. Això s'aprèn. A més, la teràpia és el lloc on s'aprèn amb algú al costat.",
+      },
+      {
+        type: "paragraph",
+        text: "Una por freqüent mereix una resposta clara: «em faré dependent?». Els antidepressius no creen addicció com l'alcohol, per exemple. El que sí que pot passar, si els deixes de cop, és una reacció d'interrupció: mareigs, sensacions estranyes, irritabilitat. Per això es retiren a poc a poc i amb qui els ha prescrit. No perquè «enganxin».",
+      },
+      {
+        type: "heading",
+        text: "Què fa la teràpia mentre la pastilla fa la seva",
+      },
+      {
+        type: "paragraph",
+        text: "La psicoteràpia no actua sobre els neurotransmissors de manera directa. Actua sobre el que fas i el que et dius, i també sobre com et relations; això, al capdavall, deixa marca al cervell. Per exemple, t'hi aprens a aturar la rumiació de la matinada o a posar nom al que sent. També a dir allò que portes anys empassant. De fet, cap d'aquestes coses ve en una capsa.",
+      },
+      {
+        type: "paragraph",
+        text: "Les guies clíniques de referència coincideixen en un punt important: quan la depressió és lleu o moderada, la psicoteràpia és una primera opció plenament vàlida, amb la mateixa consideració que la medicació. Quan és greu, en canvi, el que millor funciona és combinar les dues coses. A més, els estudis de seguiment acostumen a trobar que l'efecte d'una teràpia acabada aguanta més temps després de deixar-la. El que has après t'ho enduses. Encara que no tornis a sessió.",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta, quan algú arriba amb una recepta, no comencem pel passat. Primer mirem el nivell d'energia real: com dorm, a quina hora es lleva, quines coses encara fa durant el dia. Si la persona amb prou feines pot aixecar-se del sofà, la teràpia comença per moviments petits. De fet, el cos necessita proves que encara funciona. El passat hi serà, més endavant o més aviat. A vegades triga, a vegades no. Cada procés decideix.",
+      },
+      {
+        type: "paragraph",
+        text: "«Si ja estic millor amb la pastilla, la teràpia no serà aigües molls?». M'ho va preguntar una dona que portava quatre mesos de tractament. Li vaig dir el que penso. De fet, moltes persones arriben a teràpia precisament quan ja poden aixecar-se. I és un bon moment. Tens el cap disponible per mirar allò que abans no podies mirar sense enfonsar-te.",
+      },
+      {
+        type: "heading",
+        text: "Psicoteràpia i antidepressius: per què sovint es recomanen les dues",
+      },
+      {
+        type: "paragraph",
+        text: "Posar junts psicoteràpia i antidepressius no és fer la mateixa feina dues vegades. Cada una fa una cosa diferent; per tant, les dues juntes es reforcen. Pensa, per exemple, en una casa freda a l'hivern. La calefacció puja la temperatura, i això ja és molt. Però si la finestra és oberta, la casa es torna a refredar en el moment que baixes la calefacció. La teràpia serveix, entre altres coses, per mirar quines finestres queden obertes: la feina que no para o la relació que es desgasta any rere any.",
+      },
+      {
+        type: "paragraph",
+        text: "Hi ha moments en què la medicació va primer, i això no es discuteix. Pensa en una persona que fa dies que no s'aixeca del llit: en aquest estat, la teràpia necessita un mínim d'energia per ser possible. Per tant, en aquests casos la pastilla és el que permet seure a la cadira. Després, amb el cos una mica més ferm, comença l'altra feina.",
+      },
+      {
+        type: "paragraph",
+        text: "Qui decideix aquest ordre? Cap de nosaltres sols. D'una banda, la medicació la prescriu i la retira un metge; de l'altra, la teràpia la fa un psicòleg. Quan cal, i amb el permís de la persona, els dos parlem perquè el pla vagi en una sola direcció. Tanmateix, aquest repartiment té més matís, i n'hem parlat a «Diferències entre psicòleg i psiquiatre: quin necessites?».",
+      },
+      {
+        type: "heading",
+        text: "El repartiment de papers: qui recepta i qui acompanya",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí les coses són clares. A Espanya, la medicació la prescriu un metge: un psiquiatre o el metge de capçalera. Normalment és aquest darrer qui inicia el tractament. El psicòleg no recepta ni ajusta dosis, i tampoc no ho hauria de fer. Així i tot, des de la teràpia sí que hi ha feina a fer amb la medicació.",
+      },
+      {
+        type: "paragraph",
+        text: "Quan algú arriba amb una recepta, la primera pregunta és qui l'ha prescrit. Des de quan la prend, també ho vull saber. I m'interessa quins efectes nota el cos, així com el que s'ha explicat a la consulta mèdica. A vegades arriba el moment de demanar al metge una baixada de dosi; quan passa, preparem junts la visita. Per exemple, quan ho vols fer. I què passarà si tornen els símptomes. Una pregunta ben feta a la consulta mèdica estalvia setmanes de dubtes.",
+      },
+      {
+        type: "paragraph",
+        text: "Fa poc va venir una dona que havia deixat la pastilla pel seu compte tres setmanes abans, perquè s'havia trobat millor, va dir, i li feia por «dependre'n». Va tenir sort, perquè no li va passar res greu. Però el que havia fet no era cap pla. Era una aposta. La pregunta següent era la que importava: què faries, l'any que ve, si tornes a estar com abans?",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre psicoteràpia i antidepressius",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Puc deixar la medicació quan em trobi millor?",
+            answer: "Deixa-la decidir amb qui l'ha prescrit, i no de cop. El metge pot fer una baixada progressiva i mirar com et vas. A més, el psicòleg, des de la teràpia, et pot ajudar a detectar senyals primerenques si alguna cosa torna. En definitiva, trobar-te bé és una bona notícia i també un bon moment per revisar el pla amb calma.",
+          },
+          {
+            question: "La teràpia em servirà si el medicament ja em millora?",
+            answer: "Sí. El medicament treballa sobre el malestar; la teràpia, sobre el que el manté: els hàbits d'un dia qualsevol i el context on vius. De fet, moltes persones arriben a teràpia quan ja poden aixecar-se, i aquest és el moment de treballar amb el cap disponible.",
+          },
+          {
+            question: "El psicòleg pot receptar medicació?",
+            answer: "No. A Espanya la recepta és d'un metge, normalment un psiquiatre o el metge de capçalera. A més, si tu ho autoritzes, el psicòleg es coordina amb qui ha prescrit perquè el pla tingui sentit en una sola direcció.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Abans de demanar cita",
+      },
+      {
+        type: "paragraph",
+        text: "Aquesta setmana tens una tasca concreta, i no és complicada. Si prens algun medicament per a l'ànim, normalment tens una revisió mèdica a la vista. Porta-hi una pregunta escrita al mòbil. Quin és el pla? A sota, afegeix-hi dues línies sobre què havia de canviar el tractament quan el vas començar i què ha canviat de debò. El metge t'ho agrairà. I tu sortiràs amb una idea clara de quant temps continuar i, també, de què passarà després.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això, si vols mirar-ho amb algú, a Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i parelles, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, escriu-nos per WhatsApp o demana una primera visita des de la pàgina de contacte; el primer contacte pot ser una sessió informativa de trenta minuts. Pots venir amb la capsa a la mà i la pregunta sobre psicoteràpia i antidepressius que va fer aquell home. La teràpia encara té sentit. I això ho parlem a la primera sessió.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/diferencias-psicologo-psiquiatra", label: "«Diferències entre psicòleg i psiquiatre: quin necessites?», l'article" },
+          { url: "/blog/empezar-terapia-sentirse-peor", label: "«Començar una teràpia i sentir-se malament: no és un fracàs», l'article" },
+          { url: "/blog/estados-depresivos-edad-adulta-cuando-todo-cuesta-mas", label: "«Quan tot costa més: els estats depressius a l'edat adulta», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "«Yo ya tomo la pastilla. ¿Para qué necesito entonces terapia?». Me lo preguntó en la primera sesión un hombre de cuarenta y dos años que había puesto la caja del medicamento sobre la mesa, entre los dos, porque la cita la había pedido su pareja. Él venía un poco porque no quería discutirlo en casa, me dijo, y un poco por curiosidad.",
+      },
+      {
+        type: "paragraph",
+        text: "No lo corregí enseguida. De hecho, la pregunta es buena, y la oigo a menudo en la consulta de psicología de Barcelona. Por eso este artículo va de psicoterapia y antidepresivos. Qué aporta cada tratamiento, por qué muchas personas reciben la recomendación de hacer las dos cosas y cómo se reparten el trabajo el psicólogo y el médico que ha recetado. Hazte a la idea desde el principio: la pastilla y la terapia no compiten. Si tú también tomas algún medicamento y te has preguntado si la terapia todavía merece la pena, sigue leyendo. En definitiva, aquí va todo lo que hace falta saber para decidirlo.",
+      },
+      {
+        type: "heading",
+        text: "Qué hace un antidepresivo (y qué no sabe hacer)",
+      },
+      {
+        type: "paragraph",
+        text: "Un antidepresivo es un fármaco. Actúa sobre los sistemas de neurotransmisores del cerebro y, con las semanas, sobre su capacidad de adaptarse, de modo que normalmente tarda de dos a seis semanas en notarse. Además, el médico ajusta la dosis según la respuesta y los efectos secundarios. Su importancia es grande: en una depresión moderada o grave, puede ser lo que permite que una persona vuelva a dormir y a comer.",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta lo comparan con una muleta, y me parece una comparación honesta. Una muleta buena te deja caminar mientras la pierna se recompone. Nadie discute con la muleta. Yo tampoco. Ahora bien, nadie pregunta por la muleta cuando la pregunta es cómo caminarás el día que la dejes.",
+      },
+      {
+        type: "paragraph",
+        text: "Eso no significa que la medicación sea una solución menor. Hay personas que la necesitarán mucho tiempo, y eso no es ningún fracaso: es una decisión médica que se revisa y se explica. Pero lo que un antidepresivo no sabe hacer es otra cosa. No te explica por qué te quedaste atrapado en un trabajo que se lo traga todo. Tampoco te explica por qué la relación lleva años yendo en vacío, ni te enseña a decir que no o a mirar lo que pasó en tu historia. Eso se aprende. Además, la terapia es el lugar donde se aprende con alguien al lado.",
+      },
+      {
+        type: "paragraph",
+        text: "Un miedo muy frecuente merece una respuesta clara: «¿me haré dependiente?». Los antidepresivos no crean adicción en el sentido en que la crea, por ejemplo, el alcohol. Lo que sí puede pasar, si los dejas de golpe, es una reacción de interrupción: mareos, sensaciones extrañas, irritabilidad. Por eso se retiran poco a poco y con quien los ha recetado. No porque «enganchen».",
+      },
+      {
+        type: "heading",
+        text: "Qué hace la terapia mientras la pastilla hace lo suyo",
+      },
+      {
+        type: "paragraph",
+        text: "La psicoterapia no actúa sobre los neurotransmisores de manera directa. Actúa sobre lo que haces y lo que te dices, y también sobre cómo te relacionas; eso, al final, deja huella en el cerebro. Por ejemplo, allí aprendes a frenar la rumiación de la mañana o a ponerle nombre a lo que sientes. También a decir aquello que llevas años tragando. De hecho, ninguna de esas cosas viene en una caja.",
+      },
+      {
+        type: "paragraph",
+        text: "Las guías clínicas de referencia coinciden en un punto importante: cuando la depresión es leve o moderada, la psicoterapia es una primera opción plenamente válida, con la misma consideración que la medicación. Cuando es grave, en cambio, lo que mejor funciona es combinar las dos cosas. Además, los estudios de seguimiento suelen encontrar que el efecto de una terapia terminada se mantiene más tiempo después de dejarla. Lo que has aprendido te lo llevas. Aunque no vuelvas a sesión.",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta, cuando alguien llega con una receta, no empezamos por el pasado. Primero miramos el nivel de energía real: cómo duerme, a qué hora se levanta, qué cosas sigue haciendo durante el día. Si la persona apenas puede levantarse del sofá, la terapia empieza por movimientos pequeños. De hecho, el cuerpo necesita pruebas de que todavía funciona. El pasado estará ahí, más adelante o más pronto. A veces tarda, a veces no. Cada proceso decide.",
+      },
+      {
+        type: "paragraph",
+        text: "«Si ya estoy mejor con la pastilla, la terapia no será agua de borrajas?». Me lo preguntó una mujer que llevaba cuatro meses de tratamiento. Le dije lo que pienso. De hecho, muchas personas llegan a terapia precisamente cuando ya pueden levantarse. Y es un buen momento. Tienes la cabeza disponible para mirar aquello que antes no podías mirar sin hundirte.",
+      },
+      {
+        type: "heading",
+        text: "Psicoterapia y antidepresivos: por qué a menudo se recomiendan los dos",
+      },
+      {
+        type: "paragraph",
+        text: "Juntar psicoterapia y antidepresivos no es hacer el mismo trabajo dos veces. Cada uno hace una cosa distinta; por tanto, los dos juntos se refuerzan. Piensa, por ejemplo, en una casa fría en invierno. La calefacción sube la temperatura, y eso ya es mucho. Pero si la ventana está abierta, la casa vuelve a enfriarse en cuanto bajas la calefacción. La terapia sirve, entre otras cosas, para mirar qué ventanas quedan abiertas: el trabajo que no para o la relación que se desgasta año tras año.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay momentos en que la medicación va primero, y eso no se discute. Piensa en una persona que lleva días sin levantarse de la cama: en ese estado, la terapia necesita un mínimo de energía para ser posible. Por tanto, en esos casos la pastilla es lo que permite sentarse en la silla. Después, con el cuerpo algo más firme, empieza el otro trabajo.",
+      },
+      {
+        type: "paragraph",
+        text: "¿Quién decide ese orden? Ninguno de nosotros solos. Por un lado, la medicación la prescribe y la retira un médico; por otro, la terapia la hace un psicólogo. Cuando hace falta, y con el permiso de la persona, los dos hablamos para que el plan vaya en una sola dirección. Sin embargo, este reparto tiene más matices, y hemos hablado de ello en «Diferencias entre Psicólogo y Psiquiatra: ¿cuál necesitas?».",
+      },
+      {
+        type: "heading",
+        text: "El reparto de papeles: quién receta y quién acompaña",
+      },
+      {
+        type: "paragraph",
+        text: "Aquí las cosas son claras. En España, la medicación la prescribe un médico: un psiquiatra o el médico de cabecera. Normalmente es este último quien inicia el tratamiento. El psicólogo no receta ni ajusta dosis, y tampoco debería hacerlo. Aun así, desde la terapia sí que hay trabajo que hacer con la medicación.",
+      },
+      {
+        type: "paragraph",
+        text: "Cuando alguien llega con una receta, la primera pregunta es quién la ha recetado. Desde cuándo la toma, también quiero saberlo. Y me interesa qué efectos nota el cuerpo, así como lo que se ha explicado en la consulta médica. A veces llega el momento de pedir al médico una bajada de dosis; cuando pasa, preparamos juntos la visita. Por ejemplo, cuándo quieres hacerlo. Y qué pasará si vuelven los síntomas. Una pregunta bien hecha en la consulta médica ahorra semanas de dudas.",
+      },
+      {
+        type: "paragraph",
+        text: "Hace poco vino una mujer que había dejado la pastilla por su cuenta tres semanas antes, porque se había encontrado mejor, dijo, y le daba miedo «hacerme dependiente». Tuvo suerte, porque no le pasó nada grave. Pero lo que había hecho no era un plan. Era una apuesta. La pregunta siguiente era la que importaba: ¿qué harás, el año que viene, si vuelves a estar como antes?",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre psicoterapia y antidepresivos",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Puedo dejar la medicación cuando me encuentre mejor?",
+            answer: "Déjala decidir con quien la ha recetado, y no de golpe. El médico puede hacer una bajada progresiva y mirar cómo te va. Además, el psicólogo, desde la terapia, puede ayudarte a detectar señales tempranas si algo vuelve. En definitiva, encontrarte bien es una buena noticia y también un buen momento para revisar el plan con calma.",
+          },
+          {
+            question: "¿Me servirá la terapia si el medicamento ya me mejora?",
+            answer: "Sí. El medicamento trabaja sobre el malestar; la terapia, sobre lo que lo mantiene: los hábitos de un día cualquiera y el contexto en el que vives. De hecho, muchas personas llegan a terapia cuando ya pueden levantarse, y ese es el momento de trabajar con la cabeza disponible.",
+          },
+          {
+            question: "¿Puede el psicólogo recetar medicación?",
+            answer: "No. En España la receta es de un médico, normalmente un psiquiatra o el médico de cabecera. Además, si tú lo autorizas, el psicólogo se coordina con quien ha recetado para que el plan tenga sentido en una sola dirección.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Antes de pedir cita",
+      },
+      {
+        type: "paragraph",
+        text: "Esta semana tienes una tarea concreta, y no es complicada. Si tomas algún medicamento para el ánimo, normalmente tienes una revisión médica a la vista. Lleva una pregunta escrita en el móvil. ¿Cuál es el plan? Debajo, añade dos líneas sobre qué tenía que cambiar el tratamiento cuando lo empezaste y qué ha cambiado de verdad. El médico te lo agradecerá. Y tú saldrás con una idea clara de cuánto tiempo continuar y, también, de qué pasará después.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso, si quieres mirarlo con alguien, en Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y parejas, con psicólogos colegiados, en consulta o en línea. Así pues, escríbenos por WhatsApp o pide una primera visita desde la página de contacto; el primer contacto puede ser una sesión informativa de treinta minutos. Puedes venir con la caja en la mano y la pregunta sobre psicoterapia y antidepresivos que hizo aquel hombre. La terapia todavía tiene sentido. Y de eso hablamos en la primera sesión.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/diferencias-psicologo-psiquiatra", label: "«Diferencias entre Psicólogo y Psiquiatra: ¿cuál necesitas?», el artículo" },
+          { url: "/blog/empezar-terapia-sentirse-peor", label: "«Empezar terapia y sentirse peor: por qué no es un fracaso», el artículo" },
+          { url: "/blog/estados-depresivos-edad-adulta-cuando-todo-cuesta-mas", label: "«Cuando todo cuesta más: los estados depresivos en la edad adulta», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
   }
 ];

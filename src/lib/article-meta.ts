@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "psicoterapia-y-antidepresivos",
+    "categoryCA": "Com funciona la teràpia",
+    "categoryES": "Cómo funciona la terapia",
+    "titleCA": "Psicoteràpia i antidepressius: què aporta cada tractament",
+    "titleES": "Psicoterapia y antidepresivos: qué aporta cada tratamiento",
+    "excerptCA": "Prendre antidepressius no impedeix fer psicoteràpia. Què aporta cada tractament, per què sovint es recomanen tots dos i com es coordinen psicòleg i metge.",
+    "excerptES": "Tomar antidepresivos no impide hacer psicoterapia. Qué aporta cada uno, por qué se recomiendan los dos y cómo se coordinan psicólogo y médico.",
+    "datePublished": "2026-12-28"
+  },
+  {
     "slug": "ataques-de-panic",
     "categoryCA": "Ansietat",
     "categoryES": "Ansiedad",
