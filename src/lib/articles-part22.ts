@@ -3004,5 +3004,300 @@ export const articlesPart22: ArticleContent[] = [
         ],
       },
     ],
+  },
+  // --------------------------------------------------------------------------
+  // 10. ruptura-de-amistad-edad-adulta (Relacions, 2026-12-30)
+  // --------------------------------------------------------------------------
+  {
+    slug: "ruptura-de-amistad-edad-adulta",
+    categoryCA: "Relacions",
+    categoryES: "Relaciones",
+    titleCA: "Ruptura d'una amistat: el dol que ningú reconeix",
+    titleES: "Ruptura de una amistad: el duelo que nadie reconoce",
+    excerptCA: "La ruptura d'una amistat fa mal com un dol i gairebé mai rep reconeixement. Per què fa tant de mal a l'edat adulta i com es treballa en teràpia.",
+    excerptES: "La ruptura de una amistad duele como un duelo y casi nunca recibe reconocimiento. Por qué duele tanto en la edad adulta y cómo se trabaja en terapia.",
+    datePublished: "2026-12-30",
+    blocksCA: [
+      {
+        type: "paragraph",
+        text: "Quan una parella es trenca, hi ha un guió. Els amics pregunten. La família truca. Algú ha de tornar una capsa de coses i, a més, sempre apareix un sopar on et diuen que ja ho superaràs. La ruptura d'una amistat, en canvi, no té guió. Per exemple, ningú no pregunta. I ningú no espera que estiguis trist. I, tanmateix, ho estàs.",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta de psicologia de Barcelona, de fet, ho veig sovint, i gairebé mai arriba pel seu nom. La persona ve per «estrès» o per «baixa moral» i, al cap de tres sessions, surt el de veritat: fa vuit mesos que no parla amb la seva millor amiga. Per això aquest article va de la ruptura d'una amistat a l'edat adulta. Per què fa tant de mal, per què costa tant de reconèixer-la com una pèrdua i, també, com es treballa en psicoteràpia. Així doncs, si et falta algú que no ha mort, aquest article va per a tu.",
+      },
+      {
+        type: "heading",
+        text: "La ruptura d'una amistat és una pèrdua real, amb dol inclòs",
+      },
+      {
+        type: "paragraph",
+        text: "La ruptura d'una amistat és la pèrdua d'una relació que havies triat, i aquesta és la diferència amb moltes altres pèrdues. Ningú no t'hi va obligar, de fet: hi eres perquè volies. Per tant, quan se trenca, el que es perd és una part de la teva història que només aquesta persona coneixia. Les vacances dels vint. El pis del barri. Com eres abans de ser qui ets.",
+      },
+      {
+        type: "paragraph",
+        text: "Els psicòlegs que estudien el dol en diuen dol no reconegut: una pèrdua que no té ni funeral ni baixa laboral ni carta de condol. La importància d'aquest nom és que explica per què et sents tan sol. De fet, no falta el dolor: falta el permís. A vegades, hi ha persones que se'n disculpen a la primera sessió. «Em sap greu venir per això, amb tot el que hi ha al món». Jo no ho sento així.",
+      },
+      {
+        type: "paragraph",
+        text: "A més, una pregunta ajuda a mesurar què s'ha perdut: a qui explicaves el que et passava, abans? Per exemple, la feina del divendres i l'alegria que no gosaves explicar a casa. També la por de la revisió mèdica. Una amistat de anys fa funcions que cap altra relació no fa. Per això el forat queda en lloc, i per això ningú no l'omple amb quatre missatges.",
+      },
+      {
+        type: "heading",
+        text: "Per què no ho expliques a ningú",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta m'ho han dit així, per exemple: «em fa més vergonya explicar això que el meu divorci». Ho repeteixo perquè il·lustra el punt. Quan una parella se trenca, tothom dóna per fet que estàs dolgut. Quan el que has perdut és una amiga, en canvi, el relat que trobes a fora és un altre: que ja en faràs d'altres, que no et capforguis, que són coses de la vida.",
+      },
+      {
+        type: "paragraph",
+        text: "Aquesta diferència té conseqüències. De fet, la persona que viu una ruptura d'una amistat sol explicar-la amb una frase que comença per «només»: només era una amiga, només érem amics. Per tant, el dol es fa en silenci, i un dol callat triga més, perquè ningú no t'ajuda a ordenar-lo.",
+      },
+      {
+        type: "paragraph",
+        text: "També hi ha un patró d'edat que em crida l'atenció. Aquestes ruptures passen sobretot entre els trenta-cinc i els cinquanta anys, quan la vida ja no posa la gent plegada per tu i cada amistat depèn de dues persones que decideixen mantenir-la. A la universitat no calia decidir res. A la quarantena, en canvi, una amistat se sosté perquè algú escriu, i quan deixa de escriure no passa res visible fins que passa.",
+      },
+      {
+        type: "heading",
+        text: "Les dues maneres de trencar-se: de cop o a poc a poc",
+      },
+      {
+        type: "paragraph",
+        text: "A la consulta, la primera pregunta que faig és concreta: quan va ser l'última vegada que vau parlar amb normalitat? La resposta, de fet, ja ho diu gairebé tot: hi ha dues maneres de trencar-se.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera és la porta que es tanca de cop. Hi ha un fet. Per exemple, un comentari en una boda, un dinar on algú va trair un secret o una absència el dia que més comptava. A vegades hi ha diners pel mig, que ho enverina tot. En aquest cas, el dol ve acompanyat d'una lesió de confiança que es pot nombrar i es pot posar data. I això, a la teràpia, ajuda, perquè es pot mirar de cara.",
+      },
+      {
+        type: "paragraph",
+        text: "La segona manera és la deriva, i no hi ha cap fet. La vida us va separant: una mudança, un fill, una feina que se les engoleix. Un dia passes pel costat d'una cafeteria i et fixes en el rètol. De fet, fa un any que no hi entreu juntes. Però ningú no ha fet res dolent, i això ho complica més, perquè no hi ha a qui reclamar. En aquest sentit, la deriva és més difícil de dol que la ruptura, i ho és per una raó simple: sempre queda l'esperança de tornar-hi, i l'esperança manté la ferida oberta.",
+      },
+      {
+        type: "heading",
+        text: "Es pot tornar? Quan val la pena i quan no",
+      },
+      {
+        type: "paragraph",
+        text: "El consell corrent és clar: parla-hi, digues-li el que sents, tanca-ho amb una conversa. A vegades és exactament el que cal. Per exemple, quan la deriva ha estat qüestió de circumstàncies i les dues persones encara es tenen ganes. Ho he vist tornar: dues amigues que portaven quatre anys sense veure's i que van tornar a quedar després d'un missatge de tres línies. No va ser cap gest heroic. Va ser un missatge.",
+      },
+      {
+        type: "paragraph",
+        text: "Tanmateix, mantinc una postura que no és la que circula per allà. La conversa de «tancar», però, no sempre serveix per tancar. A vegades és una manera de demanar un reconeixement que no arribarà: una disculpa, una explicació, la confirmació que tu no vas fer res malament. Per tant, si la necessites per seguir endavant, val la pena demanar-la amb els ulls oberts. Ara bé, si la teva pau depèn que l'altre digui unes paraules concretes, has posat la teva pau a les mans de qui ja no hi és.",
+      },
+      {
+        type: "paragraph",
+        text: "Per això, a la consulta, miro una altra cosa: què et falta, exactament. Et falta la persona, o et falta la funció que feia? No és la mateixa cosa. Hi ha amistats que no tornaran. I hi ha funcions (qui t'escolta sense jutjar-te, qui et coneix de fa vint anys) que sí que es poden tornar a repartir. N'hem parlat a «Fer amics d'adult: per què costa i com es teixeix», perquè fer amics després d'una ruptura té molt a veure amb això.",
+      },
+      {
+        type: "heading",
+        text: "Com es treballa la ruptura d'una amistat en psicoteràpia",
+      },
+      {
+        type: "paragraph",
+        text: "T'ho confesso: no és un treball espectacular. Primer hem de posar nom al que ha passat, i això normalment ja triga. Una persona que arriba amb «baixa moral» pot trigar setmanes a dir que el que li pesa és una amiga. De fet, no ho amagava: no havia tingut mai un lloc on dir-ho.",
+      },
+      {
+        type: "paragraph",
+        text: "Després venen dues coses. D'una banda, mirar quina funció feia aquesta persona a la teva vida, perquè el que més pesa sol ser la desorganització del dia: la tarda del diumenge que no saps com omplir, la notícia que no saps a qui contar. De l'altra, mirar la responsabilitat, amb calma i sense judici. Quina part et toca? I quina part no? L'objectiu no és un culpable. És la coherència entre el que vas fer i el que vols fer d'ara endavant.",
+      },
+      {
+        type: "paragraph",
+        text: "També hi ha lloc per a un ritual, i aquest és el punt on la teràpia i la vida es troben. El dol d'una amistat no té funeral, però un ritual es pot inventar. Per exemple, hi ha persones que escriuen una carta que no enviaran, com vam explicar a «Les cartes que no s'envien: per a què serveixen». D'altres, en canvi, tornen al lloc on van compartir mig any de dissabtes i s'acomiaden. No és màgia. És una manera de dir al cos que la cosa ha acabat, perquè el cos no llegeix WhatsApp.",
+      },
+      {
+        type: "heading",
+        text: "Preguntes freqüents sobre la ruptura d'una amistat",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "És normal que em dolgui més que una ruptura de parella?",
+            answer: "Sí, i passa sovint. Una amistat de anys ho sap tot de tu, i ningú no t'ha preparat per perdre-la. A més, no tens cap ritual que t'ajudi a acomiadar-te'n. Per tant, el dolor no mesura la categoria de la relació: mesura el que aquesta persona feia a la teva vida.",
+          },
+          {
+            question: "He d'intentar recuperar l'amistat?",
+            answer: "No sempre. Pregunta't què et falta, exactament: la persona o la funció que feia. Per exemple, si és la persona i hi ha hagut una circumstància que us ha separat, un missatge sincer pot obrir la porta. Si, en canvi, el que vols és una disculpa, val més demanar-la sabent que potser no vindrà.",
+          },
+          {
+            question: "Quant dura el dol d'una amistat?",
+            answer: "No hi ha termini, i t'ho dic sense embuts. A vegades cedeix en uns mesos; d'altres, es torna una tristor que apareix els dies assenyalats. De fet, si després de molts mesos no pots parlar-ne sense enfonsar-te, o si evites tots els llocs on la veies, val la pena mirar-ho amb un psicòleg.",
+          },
+          {
+            question: "És bona idea escriure-li una carta?",
+            answer: "Sí, encara que no l'enviïs. El que importa és que digui el que no vau arribar a dir. A més, guarda-la uns dies abans de decidir si surt de casa. A vegades la carta canvia de destinatari: acaba sent per a tu.",
+          },
+          {
+            question: "Puc venir a teràpia per això, o és una cosa menor?",
+            answer: "Pots, i no és menor. En una consulta de psicologia atenem adults que viuen pèrdues de tota mena, i la ruptura d'una amistat n'és una de plena. El primer pas, normalment, és posar-hi nom amb calma.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Si et decisions a mirar-ho",
+      },
+      {
+        type: "paragraph",
+        text: "Si et decisions a mirar-ho, aquesta setmana fes una cosa que triga deu minuts. Agafa paper. Escriu-hi tres línies: què et donava aquesta amistat, què et trobes a faltar un diumenge qualsevol i qui, de la gent que tens a prop, podria fer-ne una d'aquestes coses. No cal que enviïs res a ningú. El que compta és que la pèrdua surti del cap i es miri de cara, encara que sigui a la cuina.",
+      },
+      {
+        type: "paragraph",
+        text: "I si vols mirar-ho amb companyia, a Espai Emocions som un centre de psicologia de Barcelona. Fem psicoteràpia per a adults i parelles, amb psicòlegs col·legiats, a la consulta o en línia. Així doncs, escriu-nos per WhatsApp o demana una primera visita des de la pàgina de contacte; el primer contacte pot ser una sessió informativa de trenta minuts. Pots venir amb el dol d'una amistat que no sabies on posar. La ruptura d'una amistat, aquí, ja té lloc. I d'això parlem, amb calma, a la primera sessió.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hacer-amigos-adulto", label: "«Fer amics d'adult: per què costa i com es teixeix», l'article" },
+          { url: "/blog/cartas-que-no-se-envian", label: "«Les cartes que no s'envien: per a què serveixen», l'article" },
+          { url: "/blog/duelo-sin-despedida", label: "«El dol sense acomiadament: quan mor algú amb qui no parlaves», l'article" },
+          { url: "/blog/duelo-ruptura-de-pareja", label: "«El dol d'una ruptura de parella: quan la casa es buida», l'article" },
+          { url: "/psicologo-barcelona", label: "Psicòleg a Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
+    blocksES: [
+      {
+        type: "paragraph",
+        text: "Cuando una pareja se rompe, hay un guion. Los amigos preguntan. La familia llama. Alguien tiene que devolver una caja de cosas y, además, siempre aparece una cena donde te dicen que ya lo superarás. La ruptura de una amistad, en cambio, no tiene guion. Por ejemplo, nadie pregunta. Y nadie espera que estés triste. Y, sin embargo, lo estás.",
+      },
+      {
+        type: "paragraph",
+        text: "En la consulta de psicología de Barcelona, de hecho, lo veo a menudo, y casi nunca llega por su nombre. La persona viene por «estrés» o por «baja moral» y, a las tres sesiones, sale lo de verdad: hace ocho meses que no habla con su mejor amiga. Por eso este artículo va de la ruptura de una amistad en la edad adulta. Por qué duele tanto, por qué cuesta tanto reconocerla como una pérdida y, también, cómo se trabaja en psicoterapia. Así pues, si te falta alguien que no ha muerto, este artículo va por ti.",
+      },
+      {
+        type: "heading",
+        text: "La ruptura de una amistad es una pérdida real, con duelo incluido",
+      },
+      {
+        type: "paragraph",
+        text: "La ruptura de una amistad es la pérdida de una relación que habías elegido, y esa es la diferencia con muchas otras pérdidas. Nadie te obligó, de hecho: estabas ahí porque querías. Por tanto, cuando se rompe, lo que se pierde es una parte de tu historia que solo esa persona conocía. Las vacaciones de los veinte. El piso del barrio. Cómo eras antes de ser quien eres.",
+      },
+      {
+        type: "paragraph",
+        text: "Los psicólogos que estudian el duelo lo llaman duelo no reconocido: una pérdida que no tiene ni funeral ni baja laboral ni carta de pésame. La importancia de este nombre es que explica por qué te sientes tan solo. De hecho, no falta el dolor: falta el permiso. A veces, hay personas que se disculpan en la primera sesión. «Siento venir por esto, con todo lo que hay en el mundo». Yo no lo veo así.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, una pregunta ayuda a medir qué se ha perdido: ¿a quién le contabas lo que te pasaba, antes? Por ejemplo, el trabajo del viernes y la alegría que no te atrevías a contar en casa. También el miedo a la revisión médica. Una amistad de años cumple funciones que ninguna otra relación cumple. Por eso el hueco queda en su sitio, y por eso nadie lo llena con cuatro mensajes.",
+      },
+      {
+        type: "heading",
+        text: "Por qué no se lo cuentas a nadie",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta me lo han dicho así, por ejemplo: «me da más vergüenza explicar esto que mi divorcio». Lo repito porque ilustra el punto. Cuando una pareja se rompe, todo el mundo da por hecho que estás dolido. Cuando lo que has perdido es una amiga, en cambio, el relato que encuentras fuera es otro: que ya harás otras, que no te apures, que son cosas de la vida.",
+      },
+      {
+        type: "paragraph",
+        text: "Esta diferencia tiene consecuencias. De hecho, la persona que vive una ruptura de una amistad suele explicarla con una frase que empieza por «solo»: solo era una amiga, solo éramos amigos. Por tanto, el duelo se hace en silencio, y un duelo callado tarda más, porque nadie te ayuda a ordenarlo.",
+      },
+      {
+        type: "paragraph",
+        text: "También hay un patrón de edad que me llama la atención. Estas rupturas pasan sobre todo entre los treinta y cinco y los cincuenta años, cuando la vida ya no junta a la gente por ti y cada amistad depende de dos personas que deciden mantenerla. En la universidad no había que decidir nada. A los cuarenta, en cambio, una amistad se sostiene porque alguien escribe, y cuando deja de escribir no pasa nada visible hasta que pasa.",
+      },
+      {
+        type: "heading",
+        text: "Las dos maneras de romperse: de golpe o poco a poco",
+      },
+      {
+        type: "paragraph",
+        text: "En consulta, la primera pregunta que hago es concreta: ¿cuándo fue la última vez que hablaron con normalidad? La respuesta, de hecho, ya lo dice casi todo: hay dos maneras de romperse.",
+      },
+      {
+        type: "paragraph",
+        text: "La primera es la puerta que se cierra de golpe. Hay un hecho. Por ejemplo, un comentario en una boda, una comida donde alguien traicionó un secreto o una ausencia el día que más contaba. A veces hay dinero por medio, que lo envenena todo. En este caso, el duelo viene acompañado de una herida de confianza que se puede nombrar y se puede poner fecha. Y eso, en terapia, ayuda, porque se puede mirar de frente.",
+      },
+      {
+        type: "paragraph",
+        text: "La segunda manera es la deriva, y no hay ningún hecho. La vida va separándolos: una mudanza, un hijo, un trabajo que se los traga. Un día pasas por delante de una cafetería y te fijas en el rótulo. De hecho, hace un año que no entraban juntos. Pero nadie ha hecho nada malo, y eso lo complica más, porque no hay a quién reclamar. En este sentido, la deriva es más difícil de duelar que la ruptura, y lo es por una razón simple: siempre queda la esperanza de volver, y la esperanza mantiene la herida abierta.",
+      },
+      {
+        type: "heading",
+        text: "¿Se puede volver? Cuándo vale la pena y cuándo no",
+      },
+      {
+        type: "paragraph",
+        text: "El consejo corriente es claro: habla con ella, dile lo que sientes, ciérralo con una conversación. A veces es exactamente lo que hace falta. Por ejemplo, cuando la deriva ha sido cuestión de circunstancias y las dos personas todavía se tienen ganas. Lo he visto volver: dos amigas que llevaban cuatro años sin verse y que quedaron de nuevo después de un mensaje de tres líneas. No fue un gesto heroico. Fue un mensaje.",
+      },
+      {
+        type: "paragraph",
+        text: "Sin embargo, mantengo una postura que no es la que circula por ahí. La conversación de «cerrar», ahora bien, no siempre sirve para cerrar. A veces es una manera de pedir un reconocimiento que no llegará: una disculpa, una explicación, la confirmación de que tú no hiciste nada mal. Por tanto, si la necesitas para seguir adelante, vale la pena pedirla con los ojos abiertos. Ahora bien, si tu paz depende de que el otro diga unas palabras concretas, has puesto tu paz en manos de quien ya no está.",
+      },
+      {
+        type: "paragraph",
+        text: "Por eso, en consulta, miro otra cosa: qué te falta, exactamente. ¿Te falta la persona, o te falta la función que hacía? No es lo mismo. Hay amistades que no volverán. Y hay funciones (quien te escucha sin juzgarte, quien te conoce desde hace veinte años) que sí se pueden repartir de nuevo. Lo hablamos en «Hacer amigos de adulto: por qué cuesta y cómo se teje», porque hacer amigos después de una ruptura tiene mucho que ver con esto.",
+      },
+      {
+        type: "heading",
+        text: "Cómo se trabaja la ruptura de una amistad en psicoterapia",
+      },
+      {
+        type: "paragraph",
+        text: "Te lo confieso: no es un trabajo espectacular. Primero tenemos que poner nombre a lo que pasó, y eso normalmente ya tarda. Una persona que llega con «baja moral» puede tardar semanas en decir que lo que le pesa es una amiga. De hecho, no lo escondía: no había tenido nunca un lugar donde decirlo.",
+      },
+      {
+        type: "paragraph",
+        text: "Después vienen dos cosas. Por un lado, mirar qué función hacía esa persona en tu vida, porque lo que más pesa suele ser la desorganización del día: la tarde del domingo que no sabes cómo llenar, la noticia que no sabes a quién contar. Por otro, mirar la responsabilidad, con calma y sin juicio. ¿Qué parte te toca? ¿Y qué parte no? El objetivo no es un culpable. Es la coherencia entre lo que hiciste y lo que quieres hacer de ahora en adelante.",
+      },
+      {
+        type: "paragraph",
+        text: "También hay lugar para un ritual, y ese es el punto donde la terapia y la vida se encuentran. El duelo de una amistad no tiene funeral, pero un ritual se puede inventar. Por ejemplo, hay personas que escriben una carta que no enviarán, como explicamos en «Las cartas que no se envían: para qué sirven de verdad». Otras, en cambio, vuelven al lugar donde compartieron media vida de sábados y se despiden. No es magia. Es una manera de decirle al cuerpo que la cosa ha terminado, porque el cuerpo no lee WhatsApp.",
+      },
+      {
+        type: "heading",
+        text: "Preguntas frecuentes sobre la ruptura de una amistad",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "¿Es normal que me duela más que una ruptura de pareja?",
+            answer: "Sí, y pasa a menudo. Una amistad de años lo sabe todo de ti, y nadie te preparó para perderla. Además, no tienes ningún ritual que te ayude a despedirte. Por tanto, el dolor no mide la categoría de la relación: mide lo que esa persona hacía en tu vida.",
+          },
+          {
+            question: "¿Debo intentar recuperar la amistad?",
+            answer: "No siempre. Pregúntate qué te falta, exactamente: la persona o la función que hacía. Por ejemplo, si es la persona y ha habido una circunstancia que los separó, un mensaje sincero puede abrir la puerta. Si, en cambio, lo que quieres es una disculpa, vale más pedirla sabiendo que quizá no llegue.",
+          },
+          {
+            question: "¿Cuánto dura el duelo de una amistad?",
+            answer: "No hay plazo, y te lo digo sin rodeos. A veces cede en unos meses; otras, se vuelve una tristeza que aparece los días señalados. De hecho, si después de muchos meses no puedes hablar de ello sin hundirte, o si evitas todos los lugares donde la veías, vale la pena mirarlo con un psicólogo.",
+          },
+          {
+            question: "¿Es buena idea escribirle una carta?",
+            answer: "Sí, aunque no la envíes. Lo que importa es que diga lo que no llegaron a decirse. Además, guárdala unos días antes de decidir si sale de casa. A veces la carta cambia de destinatario: acaba siendo para ti.",
+          },
+          {
+            question: "¿Puedo ir a terapia por esto, o es algo menor?",
+            answer: "Puedes, y no es menor. En una consulta de psicología atendemos adultos que viven pérdidas de todo tipo, y la ruptura de una amistad es una de pleno derecho. El primer paso, normalmente, es ponerle nombre con calma.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        text: "Si te decides a mirarlo",
+      },
+      {
+        type: "paragraph",
+        text: "Si te decides a mirarlo, esta semana haz una cosa que tarda diez minutos. Toma papel. Escribe tres líneas: qué te daba esta amistad, qué echas de menos un domingo cualquiera y quién, de la gente que tienes cerca, podría hacer una de esas cosas. No hace falta que envíes nada a nadie. Lo que cuenta es que la pérdida salga de tu cabeza y se mire de frente, aunque sea en la cocina.",
+      },
+      {
+        type: "paragraph",
+        text: "Y si quieres mirarlo con compañía, en Espai Emocions somos un centro de psicología de Barcelona. Hacemos psicoterapia para adultos y parejas, con psicólogos colegiados, en consulta o en línea. Así pues, escríbenos por WhatsApp o pide una primera visita desde la página de contacto; el primer contacto puede ser una sesión informativa de treinta minutos. Puedes venir con el duelo de una amistad que no sabías dónde poner. La ruptura de una amistad, aquí, ya tiene lugar. Y de eso hablamos, con calma, en la primera sesión.",
+      },
+      {
+        type: "serviceLinks",
+        links: [
+          { url: "/blog/hacer-amigos-adulto", label: "«Hacer amigos de adulto: por qué cuesta y cómo se teje», el artículo" },
+          { url: "/blog/cartas-que-no-se-envian", label: "«Las cartas que no se envían: para qué sirven de verdad», el artículo" },
+          { url: "/blog/duelo-sin-despedida", label: "«El duelo sin despedida: cuando muere alguien con quien no hablabas», el artículo" },
+          { url: "/blog/duelo-ruptura-de-pareja", label: "«El duelo de una ruptura de pareja: cuando la casa se vacía», el artículo" },
+          { url: "/psicologo-barcelona", label: "Psicólogo en Barcelona: Espai Emocions" },
+        ],
+      },
+    ],
   }
 ];

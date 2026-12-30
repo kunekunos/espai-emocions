@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "ruptura-de-amistad-edad-adulta",
+    "categoryCA": "Relacions",
+    "categoryES": "Relaciones",
+    "titleCA": "Ruptura d'una amistat: el dol que ningú reconeix",
+    "titleES": "Ruptura de una amistad: el duelo que nadie reconoce",
+    "excerptCA": "La ruptura d'una amistat fa mal com un dol i gairebé mai rep reconeixement. Per què fa tant de mal a l'edat adulta i com es treballa en teràpia.",
+    "excerptES": "La ruptura de una amistad duele como un duelo y casi nunca recibe reconocimiento. Por qué duele tanto en la edad adulta y cómo se trabaja en terapia.",
+    "datePublished": "2026-12-30"
+  },
+  {
     "slug": "psicoterapia-y-antidepresivos",
     "categoryCA": "Com funciona la teràpia",
     "categoryES": "Cómo funciona la terapia",
