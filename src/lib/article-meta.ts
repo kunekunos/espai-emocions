@@ -13,6 +13,16 @@ export interface ArticleMeta {
 
 export const articleMeta: ArticleMeta[] = [
   {
+    "slug": "bateria-social",
+    "categoryCA": "Identitat",
+    "categoryES": "Identidad",
+    "titleCA": "La bateria social: quan estar amb gent t'omple o t'esgota",
+    "titleES": "La batería social: cuando estar con gente te llena o te agota",
+    "excerptCA": "La bateria social explica per què estar amb gent omple uns i esgota d'altres. Què diu del teu temperament i quan el cansament avisa d'una altra cosa.",
+    "excerptES": "La batería social explica por qué estar con gente llena a unos y agota a otros. Qué dice de tu temperamento y cuándo el cansancio avisa de otra cosa.",
+    "datePublished": "2027-01-02"
+  },
+  {
     "slug": "ruptura-de-amistad-edad-adulta",
     "categoryCA": "Relacions",
     "categoryES": "Relaciones",
